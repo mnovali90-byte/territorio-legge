@@ -126,7 +126,7 @@
     },
     {
       "regione": "Marche",
-      "pct_abitanti_con_libreria_nel_comune": 64.9,
+      "pct_abitanti_con_libreria_nel_comune": 64.3,
       "pct_abitanti_libreria_entro_15_min": 83.3,
       "pct_abitanti_con_biblioteca_nel_comune": 92.9,
       "reddito_medio_dichiarato": 24592,
@@ -165,7 +165,7 @@
     },
     {
       "regione": "Puglia",
-      "pct_abitanti_con_libreria_nel_comune": 73.7,
+      "pct_abitanti_con_libreria_nel_comune": 73.5,
       "pct_abitanti_libreria_entro_15_min": 94.9,
       "pct_abitanti_con_biblioteca_nel_comune": 92.7,
       "reddito_medio_dichiarato": 20473,

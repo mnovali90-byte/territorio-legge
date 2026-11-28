@@ -1,5 +1,5 @@
 {
- "data": "2026-11-28 06:27 UTC",
+ "data": "2026-11-28 06:44 UTC",
  "esiti": [
   {
    "esito": "OK",
@@ -34,7 +34,7 @@
   {
    "esito": "AVVISO",
    "controllo": "Librerie senza nome",
-   "dettaglio": "69 punti contati senza nome sulle mappe"
+   "dettaglio": "68 punti contati senza nome sulle mappe"
   },
   {
    "esito": "AVVISO",
@@ -55,6 +55,11 @@
    "esito": "OK",
    "controllo": "Numeri della pagina tutti dai dati",
    "dettaglio": "Verifica pagina: 0 errori, 70 segnaposto."
+  },
+  {
+   "esito": "OK",
+   "controllo": "Casi di riferimento delle regole",
+   "dettaglio": "Prova regole: 13 casi, 0 errori"
   }
  ]
 }

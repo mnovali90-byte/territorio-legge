@@ -21,9 +21,9 @@
     {
       "fascia": "3.000-9.999",
       "profilo": "Solo biblioteca",
-      "comuni": 1625,
-      "abitanti": 8772095,
-      "reddito_medio": 24249,
+      "comuni": 1626,
+      "abitanti": 8781868,
+      "reddito_medio": 24246,
       "pct_0_14": 11.8,
       "pct_65_piu": 25.1,
       "affidabile": true
@@ -41,11 +41,11 @@
     {
       "fascia": "3.000-9.999",
       "profilo": "Libreria e biblioteca",
-      "comuni": 363,
-      "abitanti": 2373144,
-      "reddito_medio": 24815,
+      "comuni": 362,
+      "abitanti": 2363371,
+      "reddito_medio": 24826,
       "pct_0_14": 11.3,
-      "pct_65_piu": 26.2,
+      "pct_65_piu": 26.3,
       "affidabile": true
     },
     {
@@ -91,9 +91,9 @@
     {
       "fascia": "3.000-9.999",
       "profilo": "Nessuna delle due",
-      "comuni": 208,
-      "abitanti": 1074537,
-      "reddito_medio": 20926,
+      "comuni": 209,
+      "abitanti": 1079675,
+      "reddito_medio": 20915,
       "pct_0_14": 12.2,
       "pct_65_piu": 24.1,
       "affidabile": true
@@ -151,11 +151,11 @@
     {
       "fascia": "3.000-9.999",
       "profilo": "Solo libreria",
-      "comuni": 35,
-      "abitanti": 200481,
-      "reddito_medio": 21056,
-      "pct_0_14": 11.2,
-      "pct_65_piu": 26.1,
+      "comuni": 34,
+      "abitanti": 195343,
+      "reddito_medio": 21120,
+      "pct_0_14": 11.3,
+      "pct_65_piu": 26.0,
       "affidabile": true
     },
     {
@@ -190,9 +190,9 @@
     }
   ],
   "reddito_standardizzato_per_grandezza": {
-    "Libreria e biblioteca": 26105,
-    "Solo biblioteca": 23808,
-    "Solo libreria": 21056,
-    "Nessuna delle due": 21122
+    "Libreria e biblioteca": 26108,
+    "Solo biblioteca": 23807,
+    "Solo libreria": 21120,
+    "Nessuna delle due": 21114
   }
 }

@@ -1,14 +1,14 @@
 {
  "abitanti_totali": 58942828,
- "librerie_totali": 5654,
- "comuni_con_libreria": 1348,
+ "librerie_totali": 5632,
+ "comuni_con_libreria": 1346,
  "lontani_libreria_30": 966406,
  "lontani_biblioteca_30": 24021,
  "pct_entro_15_libreria": 87.9,
  "comuni_senza_tempi": 9,
  "abitanti_senza_tempi": 32730,
- "comuni_senza_nulla": 2109,
- "abitanti_senza_nulla": 3155314,
+ "comuni_senza_nulla": 2110,
+ "abitanti_senza_nulla": 3160452,
  "italia_lettori_tempo_libero": 40.5,
  "italia_legge_qualsiasi_motivo": 57.1,
  "legami": {
