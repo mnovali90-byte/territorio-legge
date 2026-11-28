@@ -48,7 +48,7 @@
     },
     {
       "regione": "Campania",
-      "pct_abitanti_con_libreria_nel_comune": 64.9,
+      "pct_abitanti_con_libreria_nel_comune": 65.1,
       "pct_abitanti_libreria_entro_15_min": 90.1,
       "pct_abitanti_con_biblioteca_nel_comune": 81.8,
       "reddito_medio_dichiarato": 21346,
@@ -61,8 +61,8 @@
     },
     {
       "regione": "Emilia-Romagna",
-      "pct_abitanti_con_libreria_nel_comune": 69.4,
-      "pct_abitanti_libreria_entro_15_min": 87.4,
+      "pct_abitanti_con_libreria_nel_comune": 69.3,
+      "pct_abitanti_libreria_entro_15_min": 87.3,
       "pct_abitanti_con_biblioteca_nel_comune": 98.3,
       "reddito_medio_dichiarato": 28112,
       "pct_laureati_25_64": 24.9,
@@ -88,7 +88,7 @@
     {
       "regione": "Lazio",
       "pct_abitanti_con_libreria_nel_comune": 82.7,
-      "pct_abitanti_libreria_entro_15_min": 90.9,
+      "pct_abitanti_libreria_entro_15_min": 91.1,
       "pct_abitanti_con_biblioteca_nel_comune": 93.7,
       "reddito_medio_dichiarato": 27673,
       "pct_laureati_25_64": 28.3,
@@ -113,8 +113,8 @@
     },
     {
       "regione": "Lombardia",
-      "pct_abitanti_con_libreria_nel_comune": 56.2,
-      "pct_abitanti_libreria_entro_15_min": 93.8,
+      "pct_abitanti_con_libreria_nel_comune": 56.1,
+      "pct_abitanti_libreria_entro_15_min": 93.4,
       "pct_abitanti_con_biblioteca_nel_comune": 97.4,
       "reddito_medio_dichiarato": 30142,
       "pct_laureati_25_64": 23.9,
@@ -126,7 +126,7 @@
     },
     {
       "regione": "Marche",
-      "pct_abitanti_con_libreria_nel_comune": 63.9,
+      "pct_abitanti_con_libreria_nel_comune": 64.9,
       "pct_abitanti_libreria_entro_15_min": 83.3,
       "pct_abitanti_con_biblioteca_nel_comune": 92.9,
       "reddito_medio_dichiarato": 24592,
@@ -165,8 +165,8 @@
     },
     {
       "regione": "Puglia",
-      "pct_abitanti_con_libreria_nel_comune": 73.4,
-      "pct_abitanti_libreria_entro_15_min": 94.8,
+      "pct_abitanti_con_libreria_nel_comune": 73.7,
+      "pct_abitanti_libreria_entro_15_min": 94.9,
       "pct_abitanti_con_biblioteca_nel_comune": 92.7,
       "reddito_medio_dichiarato": 20473,
       "pct_laureati_25_64": 18.0,
@@ -178,8 +178,8 @@
     },
     {
       "regione": "Sardegna",
-      "pct_abitanti_con_libreria_nel_comune": 61.3,
-      "pct_abitanti_libreria_entro_15_min": 80.0,
+      "pct_abitanti_con_libreria_nel_comune": 61.2,
+      "pct_abitanti_libreria_entro_15_min": 79.8,
       "pct_abitanti_con_biblioteca_nel_comune": 98.4,
       "reddito_medio_dichiarato": 21961,
       "pct_laureati_25_64": 19.0,
@@ -191,8 +191,8 @@
     },
     {
       "regione": "Sicilia",
-      "pct_abitanti_con_libreria_nel_comune": 68.7,
-      "pct_abitanti_libreria_entro_15_min": 80.5,
+      "pct_abitanti_con_libreria_nel_comune": 69.1,
+      "pct_abitanti_libreria_entro_15_min": 81.3,
       "pct_abitanti_con_biblioteca_nel_comune": 96.2,
       "reddito_medio_dichiarato": 20599,
       "pct_laureati_25_64": 17.8,
@@ -204,8 +204,8 @@
     },
     {
       "regione": "Toscana",
-      "pct_abitanti_con_libreria_nel_comune": 76.4,
-      "pct_abitanti_libreria_entro_15_min": 91.0,
+      "pct_abitanti_con_libreria_nel_comune": 76.1,
+      "pct_abitanti_libreria_entro_15_min": 90.6,
       "pct_abitanti_con_biblioteca_nel_comune": 97.2,
       "reddito_medio_dichiarato": 26381,
       "pct_laureati_25_64": 23.3,
@@ -256,7 +256,7 @@
     },
     {
       "regione": "Veneto",
-      "pct_abitanti_con_libreria_nel_comune": 55.4,
+      "pct_abitanti_con_libreria_nel_comune": 55.3,
       "pct_abitanti_libreria_entro_15_min": 93.9,
       "pct_abitanti_con_biblioteca_nel_comune": 98.3,
       "reddito_medio_dichiarato": 27025,
@@ -283,7 +283,7 @@
     },
     {
       "cosa": "libreria entro 15 minuti ~ lettori",
-      "valore": 0.3
+      "valore": 0.31
     },
     {
       "cosa": "libreria entro 15 minuti ~ lettori, a parità di reddito e laureati",
