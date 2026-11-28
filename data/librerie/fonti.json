@@ -1,5 +1,5 @@
 {
-  "estrazione": "2026-11-28T06:13:21+00:00",
+  "estrazione": "2026-11-28T06:25:47+00:00",
   "fonti": {
     "istat_confini": {
       "anno": 2026,
@@ -13,9 +13,9 @@
       "attribuzione": "© Overture Maps Foundation"
     },
     "openstreetmap": {
-      "endpoint": "https://overpass-api.de/api/interpreter",
+      "endpoint": "https://overpass.kumi.systems/api/interpreter",
       "filtro": "shop=books",
-      "data_dati": "2026-11-28T06:18:20Z",
+      "data_dati": "2026-06-01T08:52:28Z",
       "licenza": "ODbL 1.0",
       "attribuzione": "© OpenStreetMap contributors"
     }
