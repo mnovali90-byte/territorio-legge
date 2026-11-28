@@ -1,11 +1,11 @@
 {
-  "calcolato": "2026-11-09T19:04:54+00:00",
+  "calcolato": "2026-11-28T06:19:06+00:00",
   "comuni": 7896,
   "abitanti": 58942828,
   "biblioteche_aperte": 6910,
   "comuni_con_biblioteca": 5688,
-  "librerie_note": 5522,
-  "comuni_con_libreria": 1343,
+  "librerie_note": 5597,
+  "comuni_con_libreria": 1348,
   "distanza_biblioteca": [
     {
       "fascia": "nel proprio comune",
@@ -36,23 +36,23 @@
   "distanza_libreria": [
     {
       "fascia": "nel proprio comune",
-      "comuni": 1343,
-      "abitanti": 38098577
+      "comuni": 1348,
+      "abitanti": 38163231
     },
     {
       "fascia": "1-15 minuti",
-      "comuni": 3444,
-      "abitanti": 13679138
+      "comuni": 3450,
+      "abitanti": 13671855
     },
     {
       "fascia": "16-30 minuti",
-      "comuni": 2457,
-      "abitanti": 6186240
+      "comuni": 2449,
+      "abitanti": 6144182
     },
     {
       "fascia": "oltre 30 minuti",
-      "comuni": 643,
-      "abitanti": 946143
+      "comuni": 640,
+      "abitanti": 930830
     },
     {
       "fascia": "non calcolabile",
