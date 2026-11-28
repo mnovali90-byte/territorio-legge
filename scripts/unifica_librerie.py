@@ -62,6 +62,8 @@ NON_NEGOZI = [
     (r"^amazon(?!.*counter)", "altro"),
 ]
 NOMI_DA_LIBRERIA = r"librer|mondadori|feltrinelli|giunti|ubik|libraccio|rizzoli|arion|bookstore|\blibri\b"
+NOMI_RECUPERO = r"librer|mondadori|feltrinelli|giunti al punto|ubik|libraccio|rizzoli|bookstore|book ?shop"
+NEGOZI_DA_RECUPERARE = ("edicola", "fumetteria", "musica e video", "videogiochi", "giocattoli e giochi")
 
 
 def gruppo(r):
@@ -78,6 +80,17 @@ def gruppo(r):
                     return nuovo
         if base != "libreria" and re.search(NOMI_DA_LIBRERIA, nome):
             return "libreria"
+    # Recupero dal nome: Overture a volte mette una libreria tra edicole, fumetterie o negozi di musica.
+    # Se il nome dice «libreria» (o è una catena di librerie) il punto si sposta: tra le cartolibrerie se il nome
+    # dice cartoleria, in «negozio misto con libri» se dice edicola o tabacchi, altrimenti in «libreria».
+    elif base in NEGOZI_DA_RECUPERARE and re.search(NOMI_RECUPERO, nome):
+        if re.search(r"fumett|comix|comic|manga", nome):
+            return base
+        if re.search(r"cartol", nome):
+            return "cartolibreria o cartoleria"
+        if re.search(r"edicol|giornal|tabacch", nome):
+            return "negozio misto con libri"
+        return "libreria"
     return base
 
 
@@ -161,6 +174,14 @@ for r in righe:
         osm = r["fonte"] == "OSM" or r.get("anche_in_osm") == "sì"
         if not osm and not NOME_CERTO.search((r["nome"] or "").lower()):
             r["gruppo"] = "possibile libreria (non verificabile dal nome)"
+
+# Correzioni verificate a mano (registro pubblico data/librerie/correzioni.csv): ogni riga dice quale punto
+# cambia gruppo, con quale prova e in che data. Vincono sulle regole automatiche.
+CORRETTE = {c["id"]: c for c in csv.DictReader(open(f"{D}/correzioni.csv", encoding="utf-8"))}
+for r in righe:
+    if r["id"] in CORRETTE:
+        r["gruppo"] = CORRETTE[r["id"]]["gruppo_corretto"]
+print("Correzioni a mano applicate:", sum(1 for r in righe if r["id"] in CORRETTE), "su", len(CORRETTE))
 
 # Doppioni: stesso nome (senza maiuscole e punteggiatura) a meno di RAGGIO_M metri. Si tiene il primo,
 # gli altri restano nel file con stato «doppione» e non vengono contati.
