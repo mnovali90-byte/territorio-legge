@@ -121,3 +121,21 @@ ENTI_PUBBLICI = {"Comune", "Provincia", "Città metropolitana", "Regione", "Mini
 # Regola D1. Soglie dei minuti in auto (matrici ISTAT, municipio-municipio, feriale ore 8:30).
 VICINO_MIN = 15
 LONTANO_MIN = 30
+
+
+# ------------------------------------------------------------------ scrittura (regole S3, S4, S7)
+# Parole da istituto di statistica o che giudicano: vietate nel racconto (tutto quello che sta prima del Metodo).
+# Accanto, la parola di tutti i giorni da usare. Nel Metodo i nomi tecnici sono ammessi, spiegati.
+PAROLE_VIETATE = {
+    r"\bindicator[ei]\b": "misura, numero",
+    r"\bcorrelazion[ei]\b": "vanno insieme, legame",
+    r"\bunità territorial[ei]\b": "comuni, paesi",
+    r"\bpopolazione residente\b": "persone, abitanti",
+    r"\bsi rileva\b|\bsi evidenzia\b|\bsi registra\b": "dire il fatto",
+    r"\bincidenza\b": "quanti su cento",
+    r"\btasso di\b": "quanti su cento",
+    r"\bvariabil[ei]\b": "misura",
+    r"\bstatisticamente\b|\bsignificativ[oaie]\b": "dire il numero",
+    r"\bpertanto\b|\bnonché\b|\bsuddett[oaie]\b": "quindi, e",
+    r"\bdrammatic|\bpreoccupant|\ballarmant|\bsconvolgent|\bincredibil": "lasciare parlare il numero",
+}

@@ -68,6 +68,19 @@ for sc in re.findall(r"<script>(.*?)</script>", m, flags=re.S):
         if re.search(r"\b(su cento|su dieci|su due|su tre|su quattro|meno di una|più di una|la maggioranza|quasi tutt)", riga) and "{{" not in riga:
             errori.append("quantità a parole scritta a mano nello script: " + riga.strip()[:120])
 
+# 5. scrittura: niente parole da istituto di statistica o che giudicano nel racconto (docs/criteri.md, S3, S4, S7).
+#    Si controlla la pagina già riempita, prima della sezione del Metodo, compresi i testi presi dai dati.
+sys.path.insert(0, "scripts")
+from regole import PAROLE_VIETATE  # noqa: E402
+pag = open("sito/index.html", encoding="utf-8").read()
+racconto = pag[pag.index("<body"):pag.index('id="metodo"')] if 'id="metodo"' in pag else pag
+racconto = re.sub(r"<script.*?</script>|<style.*?</style>", " ", racconto, flags=re.S)
+racconto = " ".join(re.sub(r"<[^>]+>", " ", racconto).split())
+for parola, invece in PAROLE_VIETATE.items():
+    for t in re.finditer(parola, racconto, flags=re.I):
+        a = max(0, t.start() - 50)
+        errori.append(f"parola vietata nel racconto («{t.group(0)}», meglio: {invece}): «…{racconto[a:t.end() + 40]}…»")
+
 rapporto = {"errori": errori, "segnaposto": len(set(re.findall(r"\{\{([a-z0-9_]+)\}\}", m)))}
 json.dump(rapporto, open("sito/verifica_pagina.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for e in errori:

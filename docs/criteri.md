@@ -64,4 +64,21 @@ gruppo e la regola che lo ha deciso (colonna `regola`).
 | P1 | 09/11/2026 | Nessun numero scritto a mano nella pagina: ogni numero viene dai dati (`scripts/prepara_sito.py`) e `scripts/verifica_pagina.py` blocca la pubblicazione se ne trova uno. |
 | P2 | 09/11/2026 | I numeri presi da studi esterni stanno in `sito/citazioni.json`, ciascuno con il link alla fonte. |
 | P3 | 09/11/2026 | Ogni dato mostra fonte, licenza e data dell'ultimo aggiornamento. |
-| P4 | 09/11/2026 | Scrittura semplice, non da istituto di statistica. |
+| P4 | 09/11/2026 | Scrittura semplice, non da istituto di statistica: regole di dettaglio nella sezione «Scrittura». |
+
+## Scrittura
+
+Si scrive come un giornalista, non come un rapporto statistico. I testi non li inventa nessuno durante la visita:
+sono scritti una volta, con i numeri lasciati in bianco, e lo script li riempie dai dati ogni mese (regola P1).
+
+| Regola | Data | Che cosa fa | Controllo |
+|---|---|---|---|
+| S1 | 28/11/2026 | Prima la notizia, poi la spiegazione: ogni blocco si apre con il fatto, non con il contesto | rilettura |
+| S2 | 28/11/2026 | Un numero per frase, al massimo due, detto anche a parole quando aiuta («quasi 9 italiani su 10») | rilettura |
+| S3 | 28/11/2026 | Frasi corte, verbi attivi: «mancano le librerie», non «si rileva un'assenza di punti vendita» | automatico in parte (parole vietate) |
+| S4 | 28/11/2026 | Parole di tutti i giorni: niente «indicatore», «correlazione», «unità territoriale», «popolazione residente», «incidenza», «tasso di», «variabile», «pertanto», «nonché» | automatico: `PAROLE_VIETATE` in `scripts/regole.py`, controllate da `scripts/verifica_pagina.py` su tutto il racconto prima del Metodo |
+| S5 | 28/11/2026 | Comuni con nome e cognome: un esempio vero vale più di una media | rilettura |
+| S6 | 28/11/2026 | Il dubbio si dice una volta, chiaro, nel punto giusto; non sparso in ogni frase | rilettura |
+| S7 | 28/11/2026 | Niente aggettivi che giudicano («drammatico», «preoccupante», «allarmante»): il giudizio lo dà il numero | automatico: parole vietate |
+| S8 | 28/11/2026 | Ogni frase deve reggere da sola: condivisa senza il resto della pagina non deve diventare falsa | rilettura |
+| S9 | 28/11/2026 | Nel Metodo i nomi tecnici sono ammessi (per esempio «correlazione per ranghi»), sempre spiegati a parole | — |
