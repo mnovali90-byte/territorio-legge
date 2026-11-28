@@ -5,10 +5,14 @@ on:
   push:
     paths:
       - "scripts/librerie_mappe_aperte.py"
-      - "scripts/unifica_librerie.py"
       - ".github/workflows/librerie.yml"
   schedule:
     - cron: "17 4 3 * *"   # il 3 di ogni mese
+
+# un giro alla volta sui dati: evita due salvataggi in contemporanea
+concurrency:
+  group: dati
+  cancel-in-progress: false
 
 permissions:
   contents: write

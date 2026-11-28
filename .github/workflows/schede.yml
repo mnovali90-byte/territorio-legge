@@ -20,6 +20,11 @@ on:
     workflows: ["Scarica fonti ufficiali", "Librerie dalle mappe aperte"]
     types: [completed]
 
+# un giro alla volta sui dati: evita due salvataggi in contemporanea
+concurrency:
+  group: dati
+  cancel-in-progress: false
+
 permissions:
   contents: write
 

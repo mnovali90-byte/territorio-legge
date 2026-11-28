@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "37 4 2 * *"   # il 2 di ogni mese
 
+# un giro alla volta sui dati: evita due salvataggi in contemporanea
+concurrency:
+  group: dati
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
