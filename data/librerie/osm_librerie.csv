@@ -8,7 +8,6 @@ node/12211790227,Mondadori,Mondadori,,14.1388975,42.3573582,069022,Chieti,Abruzz
 node/11493956521,Nuova Libreria Bosio,,,14.1668688,42.3499526,069022,Chieti,Abruzzo
 node/12357920513,Piccin,,,14.1435275,42.3716005,069022,Chieti,Abruzzo
 node/12355343645,Piccio Pancia - Libreria per bambini,,,14.1393593,42.3581532,069022,Chieti,Abruzzo
-node/11323349319,Giunti al Punto,Giunti al Punto,,14.1205166,42.512198,068012,Città Sant'Angelo,Abruzzo
 node/9902077955,Giunti al Punto,Giunti al Punto,,14.1306859,42.5189156,068012,Città Sant'Angelo,Abruzzo
 way/1096729200,Mondadori,Mondadori,,13.8926195,42.8370381,067019,Colonnella,Abruzzo
 node/5426573946,Mondadori,Mondadori,,14.2918846,42.4204576,069035,Francavilla al Mare,Abruzzo
@@ -41,6 +40,7 @@ node/7020756672,Libreria Primo Moroni,,,14.2172625,42.4592212,068028,Pescara,Abr
 node/7661759397,Libreria Ubik,,,14.2094634,42.4694642,068028,Pescara,Abruzzo
 node/7045922001,Libreria dell'Università,,,14.2240365,42.4526498,068028,Pescara,Abruzzo
 node/7035188113,Mondadori,Mondadori,,14.20814,42.4696319,068028,Pescara,Abruzzo
+node/14112083542,Piccola libreria Origami,,,14.1960797,42.4771048,068028,Pescara,Abruzzo
 node/11500124491,San Paolo La Libreria,,,14.2087174,42.4677151,068028,Pescara,Abruzzo
 node/13195887094,,,,14.2108154,42.4734378,068028,Pescara,Abruzzo
 node/2956905974,Edicola,,,14.0657214,41.8903646,066070,Pescocostanzo,Abruzzo
@@ -56,15 +56,15 @@ node/7395806157,Libreria Tempo Libero,,,13.7056497,42.6583268,067041,Teramo,Abru
 node/2477540753,Libreria dell'università,,,13.6933316,42.6585986,067041,Teramo,Abruzzo
 node/12860794335,Mondadori,Mondadori,,13.7010457,42.6600508,067041,Teramo,Abruzzo
 node/12860849063,Tempo libero,,,13.7005661,42.6602889,067041,Teramo,Abruzzo
-node/8305661076,Mondadori Bookstore,Mondadori,,14.7017385,42.1075294,069099,Vasto,Abruzzo
+node/8305661076,Mondadori,Mondadori,,14.7017385,42.1075294,069099,Vasto,Abruzzo
 node/8293979899,Nuova Libreria,,,14.708387,42.1122006,069099,Vasto,Abruzzo
 node/8293979873,Pensieri Belli,Pensieri Belli,,14.7097187,42.1116696,069099,Vasto,Abruzzo
 node/8293979871,,,yes,14.7084198,42.1107967,069099,Vasto,Abruzzo
 node/7374597385,Fantaghió e Marpidò,,,15.8244336,40.3555872,076046,Marsicovetere,Basilicata
 node/9944938404,365 storie,,,16.6084839,40.6681868,077014,Matera,Basilicata
-node/2505822496,Libreria Dell'Arco,,,16.608412,40.6659189,077014,Matera,Basilicata
+node/2505822496,Libreria Dell'Arco,,,16.6085648,40.6659613,077014,Matera,Basilicata
 node/2508495147,Libreria Di Giulio,,,16.5935843,40.6723979,077014,Matera,Basilicata
-node/4510351142,Libreria Mondadori,,,16.6061425,40.6666553,077014,Matera,Basilicata
+node/4510351142,Libreria Mondadori,,,16.6061363,40.666638,077014,Matera,Basilicata
 node/2595071631,The Sassi Book Store,,,16.6084912,40.6629758,077014,Matera,Basilicata
 node/13057624107,Il LIbro,,only,15.6535129,40.9952955,076048,Melfi,Basilicata
 node/3486470801,,,,15.640015,40.9957954,076048,Melfi,Basilicata
@@ -92,13 +92,14 @@ node/9945497538,Libreria Nisticò,,,16.5879896,38.915586,079023,Catanzaro,Calabr
 node/9945795848,Libreria Punto e a capo,,,16.5874462,38.914219,079023,Catanzaro,Calabria
 node/1794725248,Ubik,Ubik,,16.615243,38.8212363,079023,Catanzaro,Calabria
 node/11415472365,Giunti al Punto,Giunti al Punto,,16.5053009,39.6737802,078157,Corigliano-Rossano,Calabria
+node/14068572533,Mondadori,Mondadori,,16.6392893,39.596346,078157,Corigliano-Rossano,Calabria
 node/13605727514,Giunti al Punto,Giunti al Punto,,16.2540575,39.2981733,078045,Cosenza,Calabria
 node/5221238089,La Casa del Libro,,,16.2531632,39.3052592,078045,Cosenza,Calabria
 node/11741824706,La Feltrinelli,La Feltrinelli,,16.254932,39.2961634,078045,Cosenza,Calabria
 node/11152758338,Mondadori,Mondadori,,16.254183,39.2979065,078045,Cosenza,Calabria
 node/11889434191,Ubik,Ubik,,16.2552206,39.2983962,078045,Cosenza,Calabria
-node/12153504015,,,,16.253624,39.3039567,078045,Cosenza,Calabria
 node/12412832214,,,,16.2500114,39.2981305,078045,Cosenza,Calabria
+node/12153504015,,,,16.253624,39.3039567,078045,Cosenza,Calabria
 node/1347608474,Cerrelli,,,17.1284194,39.0806614,101010,Crotone,Calabria
 node/9505386885,Giunti al Punto,Giunti al Punto,,17.0960097,39.1057597,101010,Crotone,Calabria
 node/1662145986,Mondadori,Mondadori,,17.1253901,39.0790378,101010,Crotone,Calabria
@@ -122,6 +123,7 @@ node/12872896377,Giunti al Punto,Giunti al Punto,,16.2424081,39.3277914,078102,R
 node/11042322735,Giunti al Punto,Giunti al Punto,,15.9404726,38.3957725,080065,Rizziconi,Calabria
 node/1855588956,Cartolibreria La Moderna,,,15.7898585,39.8098499,078138,Scalea,Calabria
 node/1835079392,Libreria Scripta -  Basile,,,15.7903024,39.8148984,078138,Scalea,Calabria
+node/14101520710,ubik,,,15.7915406,39.8146656,078138,Scalea,Calabria
 node/9948642425,Mondadori,Mondadori,,16.3149333,38.2881598,080088,Siderno,Calabria
 node/1903930707,Incontro,,,16.5498303,38.6865823,079137,Soverato,Calabria
 node/4887268826,Il Pensiero Meridiano,,,15.8970554,38.6784024,102044,Tropea,Calabria
@@ -129,8 +131,8 @@ node/8296863428,La Feltrinelli Village,La Feltrinelli,,14.3582229,40.934468,0630
 node/1504376711,Libreria Flora,,,14.3102703,40.9184013,063002,Afragola,Campania
 node/9893020597,Libreria L'Argolibro,,,14.9874022,40.3510923,065002,Agropoli,Campania
 node/9656368516,Mondadori,Mondadori,,14.9894138,40.3504309,065002,Agropoli,Campania
-node/5363374464,,,,14.2175389,40.5540066,063004,Anacapri,Campania
 way/556430936,,,,14.2175363,40.5539695,063004,Anacapri,Campania
+node/5363374464,,,,14.2175389,40.5540066,063004,Anacapri,Campania
 node/12512492301,Libreria Cartoleria di Raimondo Ciccone,,,15.0857073,41.1515188,064005,Ariano Irpino,Campania
 node/11403271257,Giunti al Punto,Giunti al Punto,,14.7834295,40.9133502,064008,Avellino,Campania
 node/9953902637,L'Angolo delle Storie,,,14.7964429,40.9141115,064008,Avellino,Campania
@@ -155,8 +157,8 @@ node/9231219922,Pacifico Libri,,,14.3375254,41.0749757,061022,Caserta,Campania
 node/13745620628,Mondadori,Mondadori,,14.2901098,40.9081897,063023,Casoria,Campania
 node/12246199502,Mondadori,,,14.9490922,40.28892,065031,Castellabate,Campania
 node/3134760195,Cartolibreria Europa,,,14.7035572,40.7057633,065037,Cava de' Tirreni,Campania
-node/8974832630,Giunti al Punto,Giunti al Punto,,14.9906756,40.5616845,065050,Eboli,Campania
 node/9998495792,Giunti al Punto,Giunti al Punto,,15.0577573,40.6064203,065050,Eboli,Campania
+node/8974832630,Giunti al Punto,Giunti al Punto,,14.9906756,40.5616845,065050,Eboli,Campania
 node/13444828084,Nara Libreria,,,15.055251,40.6181339,065050,Eboli,Campania
 node/7105314285,Libreria del Borbone,,,14.3504398,40.8065249,063064,Ercolano,Campania
 node/5591969041,,,,13.8580231,40.7365515,063031,Forio,Campania
@@ -169,8 +171,8 @@ node/2993481325,G. Riccio,,,13.9509768,40.7397529,063037,Ischia,Campania
 node/4841264198,Giunti al Punto,,,13.9449051,40.7429478,063037,Ischia,Campania
 node/6516575114,Imagaenaria,,,13.9591266,40.7320821,063037,Ischia,Campania
 node/10083382259,Mondadori,Mondadori,,13.9501798,40.7398308,063037,Ischia,Campania
-way/313042532,,,,13.9418943,40.7332887,063037,Ischia,Campania
 node/4841264208,,,,13.9460166,40.7429588,063037,Ischia,Campania
+way/313042532,,,,13.9418943,40.7332887,063037,Ischia,Campania
 node/11738741611,Libreria Romano,,yes,14.1883042,40.8986466,063041,Marano di Napoli,Campania
 node/10928093468,Funside,,,14.3266113,41.0034878,061049,Marcianise,Campania
 node/10300303191,Giunti al Punto,Giunti al Punto,,14.3204291,41.0060555,061049,Marcianise,Campania
@@ -183,20 +185,22 @@ node/9101763522,Mondadori,Mondadori,,14.6511189,41.058833,062043,Montesarchio,Ca
 node/5342998913,L'Acrobata,,,14.2072872,40.9029956,063048,Mugnano di Napoli,Campania
 node/9850333532,Adriano Gallina Editore,,,14.2470131,40.8480213,063049,Napoli,Campania
 node/7228081369,Alastor,,,14.2570036,40.845012,063049,Napoli,Campania
-node/7150695841,Cartolibreria Giorgio Lieto di Lieto Gianfranco,,,14.2027183,40.826359,063049,Napoli,Campania
+node/7150695841,Cartolibreria Giorgio Lieto,,,14.2027183,40.826359,063049,Napoli,Campania
 node/2351250880,Cartolibreria Rizzo,,,14.2647731,40.8904952,063049,Napoli,Campania
 node/10877920481,Dante & Descartes,,,14.2522352,40.846949,063049,Napoli,Campania
 node/5405280823,Dante e Descartes,,,14.2562691,40.8461909,063049,Napoli,Campania
 node/13176675762,Editrice Brunetti,,,14.2437434,40.841131,063049,Napoli,Campania
+node/14252384501,Fumetti & Gadgets,,,14.2511675,40.8457331,063049,Napoli,Campania
 node/7080560274,Il Mattoncino,,,14.2111719,40.8173383,063049,Napoli,Campania
+node/14296888616,Il libro ritrovato,,,14.2376936,40.8516361,063049,Napoli,Campania
 node/12806771422,IoCiSto,,,14.2336702,40.8428934,063049,Napoli,Campania
 node/9697812242,L'Ecolibri,,yes,14.2512171,40.8494513,063049,Napoli,Campania
-node/9727321393,La Feltrinelli,La Feltrinelli,,14.2833006,40.8782563,063049,Napoli,Campania
-node/5256543423,La Feltrinelli,La Feltrinelli,,14.2492644,40.8416415,063049,Napoli,Campania
 node/9370349307,La Feltrinelli,La Feltrinelli,,14.2423469,40.8345962,063049,Napoli,Campania
+node/5256543423,La Feltrinelli,La Feltrinelli,,14.2492644,40.8416415,063049,Napoli,Campania
+node/9727321393,La Feltrinelli,La Feltrinelli,,14.2833006,40.8782563,063049,Napoli,Campania
 node/2231525788,La Feltrinelli Express,La Feltrinelli,,14.2723098,40.8520352,063049,Napoli,Campania
 node/7228081366,La Matricola,,,14.25662,40.8456218,063049,Napoli,Campania
-node/6982408051,Legami,,,14.2724897,40.8535295,063049,Napoli,Campania
+node/6982408051,Legami,,,14.2725968,40.8533181,063049,Napoli,Campania
 node/9697812241,Libreria Bellini,,yes,14.2516471,40.8494698,063049,Napoli,Campania
 node/10873599646,Libreria Beriso,,,14.2510742,40.8493379,063049,Napoli,Campania
 node/10883866601,Libreria Colonnese,,no,14.2585866,40.8494372,063049,Napoli,Campania
@@ -206,8 +210,8 @@ node/10873599648,Libreria Langella,,yes,14.2512662,40.8494525,063049,Napoli,Camp
 node/4818706056,Libreria Martino,,,14.2569541,40.8450769,063049,Napoli,Campania
 node/12259617706,Libreria Neapolis,,yes,14.2579276,40.8539832,063049,Napoli,Campania
 node/7228081371,Libreria P&B,,,14.2566917,40.8454659,063049,Napoli,Campania
-node/3259577853,Libreria Pacifico,,yes,14.2506128,40.8492672,063049,Napoli,Campania
 node/10873699707,Libreria Pacifico,,yes,14.2507674,40.8494741,063049,Napoli,Campania
+node/3259577853,Libreria Pacifico,,yes,14.2506128,40.8492672,063049,Napoli,Campania
 node/9697812239,Libreria Port'Alba,,,14.2513873,40.8494532,063049,Napoli,Campania
 node/11472824718,Libreria Raffaele,,,14.2326894,40.8435647,063049,Napoli,Campania
 node/7105362985,Libreria Scarlatti,,,14.2341575,40.8442071,063049,Napoli,Campania
@@ -217,18 +221,19 @@ node/13197324776,Libriciclando,,,14.252499,40.8500571,063049,Napoli,Campania
 node/7230611147,L‘Orientale Editrice,,,14.2554655,40.8460765,063049,Napoli,Campania
 node/7230611153,Macondo,,,14.2572946,40.8445245,063049,Napoli,Campania
 node/12093746942,Mondadori,Mondadori,no,14.2493916,40.8388823,063049,Napoli,Campania
-node/7108044365,Mondadori,,,14.2547236,40.8436807,063049,Napoli,Campania
 node/8502888080,Mondadori,Mondadori,,14.2277195,40.8451535,063049,Napoli,Campania
-node/5258115865,Mondadori Bookstore,,,14.2497162,40.8392142,063049,Napoli,Campania
+node/7108044365,Mondadori,Mondadori,,14.2547236,40.8436807,063049,Napoli,Campania
 node/12271995331,Musica Semeoli,,,14.2524675,40.8496087,063049,Napoli,Campania
+node/14323335575,Piccin,,,14.252022,40.8504456,063049,Napoli,Campania
 node/10873572281,Pironti a Port'Alba,,,14.2508992,40.8493751,063049,Napoli,Campania
 node/3507625248,Pisanti,,,14.2570228,40.8448546,063049,Napoli,Campania
 node/3276377429,Star Shop,,,14.2521683,40.844036,063049,Napoli,Campania
 node/7179565927,Ubik,Ubik,,14.2542874,40.8481123,063049,Napoli,Campania
-node/7110624348,,,,14.2507351,40.8490025,063049,Napoli,Campania
-node/10837559382,,,,14.2474093,40.8650832,063049,Napoli,Campania
-node/4922619009,,,,14.2607292,40.8432771,063049,Napoli,Campania
 node/10300768046,,,,14.2503501,40.8532952,063049,Napoli,Campania
+node/10837559382,,,,14.2474093,40.8650832,063049,Napoli,Campania
+node/7110624348,,,,14.2507351,40.8490025,063049,Napoli,Campania
+node/14245055816,,,,14.250879,40.8468498,063049,Napoli,Campania
+node/4922619009,,,,14.2607292,40.8432771,063049,Napoli,Campania
 node/8538618006,Mondadori,Mondadori,,14.4885829,40.9487958,063050,Nola,Campania
 node/12809268329,Mondadori,Mondadori,,14.5990899,40.7491758,065088,Pagani,Campania
 node/3520613778,Mondadori Bookstore,,,14.4110145,40.6330744,063053,Piano di Sorrento,Campania
@@ -247,6 +252,7 @@ node/3664370529,Forlù,,,14.0780217,40.8642193,063060,Pozzuoli,Campania
 node/4172143045,Libreria Medea,,,14.1273272,40.8246987,063060,Pozzuoli,Campania
 node/9936569944,Phlegraea Socialbookbar,Mondadori,,14.1199554,40.8229592,063060,Pozzuoli,Campania
 node/1813827646,,,,15.1086472,40.3135442,065103,Prignano Cilento,Campania
+node/14204052240,Nutrimenti,,,14.0294514,40.7653433,063061,Procida,Campania
 node/9073719620,Librerie.coop,Coop,,14.1109384,40.879348,063063,Quarto,Campania
 node/3711523838,Agenzia Giuffrè di Salerno,,,14.7670697,40.6778775,065116,Salerno,Campania
 node/1104667168,Aldebaran,,,14.762555,40.67867,065116,Salerno,Campania
@@ -255,6 +261,7 @@ node/1395936610,Cartolibreria 80,,,14.7659053,40.6834519,065116,Salerno,Campania
 node/11741883477,Imagine's Book,,,14.7684449,40.6755346,065116,Salerno,Campania
 node/3250009976,La Feltrinelli,La Feltrinelli,,14.7632,40.6780117,065116,Salerno,Campania
 node/5103723121,Mondadori,Mondadori,,14.7701067,40.6756859,065116,Salerno,Campania
+node/14240023978,Mondadori MA,Mondadori,,14.776598,40.7031025,065116,Salerno,Campania
 node/13652599465,Casa Naima,,,14.8552923,41.0621373,062058,San Giorgio del Sannio,Campania
 node/12776858791,Mondadori Point,Mondadori,,14.856165,41.0739113,062058,San Giorgio del Sannio,Campania
 node/4393208391,,,,15.4516032,40.0496831,065119,San Giovanni a Piro,Campania
@@ -265,7 +272,7 @@ node/1116111633,Libreria del Castello,,,14.5508215,41.1932033,062073,Solopaca,Ca
 node/9955673113,Libreria Controvento,,,14.5236415,41.2175395,062074,Telese Terme,Campania
 node/11556726756,Mondadori,Mondadori,,14.2245596,41.0168217,061092,Teverola,Campania
 node/4097562349,Giuffrè Editore,,,14.4439889,40.7595116,063083,Torre Annunziata,Campania
-node/8754750977,Mondadori,Mondadori,,14.1712991,40.9683465,061094,Trentola Ducenta,Campania
+node/8754750977,Mondadori,Mondadori,,14.1715808,40.9684584,061094,Trentola Ducenta,Campania
 node/13307087911,Ubik,Ubik,,14.4274901,40.6613046,063086,Vico Equense,Campania
 node/4799094128,Fini,,,10.9762133,44.1563193,037062,Alto Reno Terme,Emilia-Romagna
 node/13136994232,Libreria Ubik Bellaria,,,12.4605752,44.1500615,099001,Bellaria-Igea Marina,Emilia-Romagna
@@ -275,6 +282,7 @@ node/5732156722,Artebambini,,,11.3397502,44.4999921,037006,Bologna,Emilia-Romagn
 node/7552378748,At Work Office srl,,,11.3603756,44.4816111,037006,Bologna,Emilia-Romagna
 node/4268817190,Bookstop,,,11.346845,44.4969164,037006,Bologna,Emilia-Romagna
 node/13537357940,Cagliostro libri e fumetti,,,11.3711077,44.4888,037006,Bologna,Emilia-Romagna
+node/14296978766,Canicola Edizioni,,,11.3578305,44.5003115,037006,Bologna,Emilia-Romagna
 node/10720768555,Giunti al Punto,Giunti al Punto,,11.3418889,44.505988,037006,Bologna,Emilia-Romagna
 node/13021275378,I Tesori di Carta,,,11.336737,44.4967232,037006,Bologna,Emilia-Romagna
 node/13452637288,IGOR Libreria Commissionaria Internazionale,,,11.3290313,44.4962566,037006,Bologna,Emilia-Romagna
@@ -283,18 +291,19 @@ node/11329748710,La Confraternita dell'Uva,,,11.3533316,44.4955881,037006,Bologn
 node/516265289,La Feltrinelli,La Feltrinelli,,11.3460759,44.4945582,037006,Bologna,Emilia-Romagna
 node/11778258372,La Feltrinelli,La Feltrinelli,,11.346416,44.4943798,037006,Bologna,Emilia-Romagna
 node/11952027022,Le stanze di Verdi - cooperativa culturale,,,11.3507838,44.4960569,037006,Bologna,Emilia-Romagna
-node/4594439890,Libraccio,,yes,11.3455832,44.4947446,037006,Bologna,Emilia-Romagna
-node/1704734711,Libraccio Bologna Martiri,,,11.3391416,44.5021656,037006,Bologna,Emilia-Romagna
+node/1704734711,Libraccio,Libraccio,,11.3391416,44.5021656,037006,Bologna,Emilia-Romagna
+node/4594439890,Libraccio,Libraccio,yes,11.3455832,44.4947446,037006,Bologna,Emilia-Romagna
 node/10895470650,"Libreria ""Il cerchio verde""",,,11.3423783,44.5183219,037006,Bologna,Emilia-Romagna
 node/3606710677,Libreria Aldrovandi,,yes,11.3520839,44.493792,037006,Bologna,Emilia-Romagna
 node/3096420694,Libreria Antiquaria Seab,,,11.3371858,44.4935439,037006,Bologna,Emilia-Romagna
-node/7484344211,Libreria Attraverso,,,11.3527147,44.4877041,037006,Bologna,Emilia-Romagna
+node/7484344211,Libreria Attraverso,,,11.3526937,44.487708,037006,Bologna,Emilia-Romagna
 node/5226760626,Libreria Ceccherelli,,,11.3564002,44.490288,037006,Bologna,Emilia-Romagna
 node/3645848578,Libreria Coop Zanichelli,,,11.3433963,44.4918991,037006,Bologna,Emilia-Romagna
 node/3361785579,Libreria Einaudi,,,11.3493752,44.4984305,037006,Bologna,Emilia-Romagna
 node/5951019490,Libreria F. Veronese,,,11.3448041,44.4924145,037006,Bologna,Emilia-Romagna
 node/13627048014,Libreria I Capolavori,,,11.4073111,44.5182142,037006,Bologna,Emilia-Romagna
 node/4265181388,Libreria Nanni,,,11.3441163,44.4930359,037006,Bologna,Emilia-Romagna
+node/14068876535,Libreria Naturista,,,11.344963,44.4954614,037006,Bologna,Emilia-Romagna
 node/5501264781,Libreria Novissima,,,11.346376,44.4933222,037006,Bologna,Emilia-Romagna
 node/10197576551,Libreria Paoline,,,11.3444611,44.4953562,037006,Bologna,Emilia-Romagna
 node/7484435867,Libreria Pavoniana,,,11.3393,44.491,037006,Bologna,Emilia-Romagna
@@ -305,8 +314,8 @@ node/7473664570,Libreria delle donne di Bologna,,,11.3353733,44.4962697,037006,B
 node/11458251765,Libreria di Cinema Teatro Musica,,,11.3473528,44.4969777,037006,Bologna,Emilia-Romagna
 node/3247425711,Libreria per Ragazzi,,,11.3432836,44.4945464,037006,Bologna,Emilia-Romagna
 node/11591410936,Libreria universitaria Tinarelli,,,11.3530626,44.4956674,037006,Bologna,Emilia-Romagna
-node/3645888438,Librerie Coop,,,11.3449905,44.4937718,037006,Bologna,Emilia-Romagna
 node/4810043924,Librerie Coop,,,11.3288837,44.5139745,037006,Bologna,Emilia-Romagna
+node/3645888438,Librerie Coop,,,11.3449905,44.4937718,037006,Bologna,Emilia-Romagna
 node/1576821072,Librerie Coop,,,11.2642428,44.519752,037006,Bologna,Emilia-Romagna
 node/11482860858,Libri Seab,,,11.2904692,44.5103256,037006,Bologna,Emilia-Romagna
 node/13386131514,Libri su Misura,,,11.3201589,44.4912788,037006,Bologna,Emilia-Romagna
@@ -325,8 +334,8 @@ node/1196822430,Ulisse,,,11.3666112,44.4788939,037006,Bologna,Emilia-Romagna
 node/4652812393,ibis libreria esoterica e filosofica,,,11.3464366,44.4911863,037006,Bologna,Emilia-Romagna
 node/10731016072,La Terza Stanza,,,11.5360163,44.5390561,037008,Budrio,Emilia-Romagna
 node/4771357268,Funside,Funside,,10.8841055,44.7808684,036005,Carpi,Emilia-Romagna
+node/11901090828,La fenice libreria,,,10.8853883,44.7817243,036005,Carpi,Emilia-Romagna
 node/11900992718,Mondadori,Mondadori,,10.8846561,44.7829647,036005,Carpi,Emilia-Romagna
-node/11901090828,,,,10.8853883,44.7817243,036005,Carpi,Emilia-Romagna
 node/4472649092,La Feltrinelli,La Feltrinelli,,11.2484502,44.4885379,037011,Casalecchio di Reno,Emilia-Romagna
 node/4460491390,Mondadori,Mondadori,,11.2693584,44.4836002,037011,Casalecchio di Reno,Emilia-Romagna
 node/3099362529,Cartoleria,,,11.678052,44.4322419,037016,Castel Guelfo di Bologna,Emilia-Romagna
@@ -335,17 +344,20 @@ node/4770998994,Libreria Tre Lune,,,11.0509209,44.5954711,036006,Castelfranco Em
 node/2656282920,,,,10.4566333,44.4511611,035016,Castelnovo ne' Monti,Emilia-Romagna
 node/13130486603,Libraccio Store,,,11.4224004,44.4971016,037021,Castenaso,Emilia-Romagna
 node/4535817107,Librerie Coop,,,11.4226422,44.4901006,037021,Castenaso,Emilia-Romagna
+node/14203540901,Libreria Semola snc,,,10.5275377,44.6950352,035017,Cavriago,Emilia-Romagna
 node/4619332587,Albatros,,,11.2921509,44.7287736,038004,Cento,Emilia-Romagna
 node/4952326079,Gokuraku Fumetteria,,,11.2906678,44.7253891,038004,Cento,Emilia-Romagna
 node/4619334333,Guercino,,,11.2898804,44.7262886,038004,Cento,Emilia-Romagna
 node/4321955731,Bubusettete,,,12.3500755,44.2614473,039007,Cervia,Emilia-Romagna
 node/13885680684,Libridine,,,12.3497036,44.2610115,039007,Cervia,Emilia-Romagna
 node/13713301013,Mondadori bookstore,,,12.3649711,44.2422244,039007,Cervia,Emilia-Romagna
+node/14111917483,Ubik,Ubik,,12.3522365,44.2622111,039007,Cervia,Emilia-Romagna
 node/11733947748,Giunti al Punto,Giunti al Punto,,12.2449191,44.1377257,040007,Cesena,Emilia-Romagna
 node/3181249417,Libreria Mondadori,,,12.4017392,44.2044262,040008,Cesenatico,Emilia-Romagna
 node/7040079813,Mondadori Bookstore,,,10.2236211,44.7543624,034009,Collecchio,Emilia-Romagna
 node/10262429134,Giunti al Punto,Giunti al Punto,,12.2196187,44.694327,038006,Comacchio,Emilia-Romagna
 node/9053954774,Mondadori Bookstore,Mondadori,,12.2437164,44.6649043,038006,Comacchio,Emilia-Romagna
+node/14383172234,Fuori dal comune,,,10.7817168,44.7716688,035020,Correggio,Emilia-Romagna
 node/11007296485,Libreria Ligabue,,,10.7808702,44.772503,035020,Correggio,Emilia-Romagna
 node/11007296488,Moby Dick,,,10.7795212,44.7698004,035020,Correggio,Emilia-Romagna
 node/4751582057,Bottega Bertaccini,,,11.8843599,44.2865826,039010,Faenza,Emilia-Romagna
@@ -391,24 +403,27 @@ node/4485445790,Libreria .Coop,,,11.9089623,44.4232884,039012,Lugo,Emilia-Romagn
 node/3858865458,,,,10.8668166,44.5258012,036019,Maranello,Emilia-Romagna
 node/4771297808,FantAsia,,,11.0663101,44.8883234,036022,Mirandola,Emilia-Romagna
 node/11057576130,,,,12.6988132,43.9790239,099005,Misano Adriatico,Emilia-Romagna
+node/14183078090,Artestampa Edizioni srl,,,10.9371793,44.6468516,036023,Modena,Emilia-Romagna
 node/4712522343,Christian Book Shop,,,10.9320271,44.653295,036023,Modena,Emilia-Romagna
 node/13426579316,ERE,,,10.9266164,44.6453545,036023,Modena,Emilia-Romagna
 node/3027830330,Emily Bookshop,,,10.9276089,44.6480616,036023,Modena,Emilia-Romagna
 way/474693521,Giunti al Punto,Giunti al Punto,,10.9566778,44.6442319,036023,Modena,Emilia-Romagna
-node/4712518370,Giunti al Punto,,,10.9238469,44.6475494,036023,Modena,Emilia-Romagna
 way/416724539,Giunti al Punto,Giunti al Punto,,10.9260751,44.6205786,036023,Modena,Emilia-Romagna
+node/4712518370,Giunti al Punto,,,10.9238469,44.6475494,036023,Modena,Emilia-Romagna
 node/4794033848,Il Cercalibro,,yes,10.929132,44.6392767,036023,Modena,Emilia-Romagna
 node/4392409213,Iori,,,10.9296994,44.6438739,036023,Modena,Emilia-Romagna
+node/14183078083,La Bottega Di Merlino,,,10.9343938,44.6437654,036023,Modena,Emilia-Romagna
 way/571399095,La Feltrinelli,La Feltrinelli,,10.8537349,44.6473298,036023,Modena,Emilia-Romagna
 node/13364295091,Librerie.Coop Modena,,,10.9249591,44.6460448,036023,Modena,Emilia-Romagna
 node/4712475970,Libri su Misura,,,10.9356651,44.6506013,036023,Modena,Emilia-Romagna
 node/4712420534,Mondadori,Mondadori,,10.9205108,44.6587341,036023,Modena,Emilia-Romagna
 node/4712531478,Salvo Libri,,,10.9268988,44.6443223,036023,Modena,Emilia-Romagna
+node/14274392927,San Paolo | laLibreria,,,10.924293,44.6459971,036023,Modena,Emilia-Romagna
 node/4712443119,Tanzi snc,,,10.9338635,44.6362376,036023,Modena,Emilia-Romagna
 way/416724530,Tesori di Carta,,,10.9272479,44.6207028,036023,Modena,Emilia-Romagna
 node/4712449695,Ubik,Ubik,,10.9270507,44.6444027,036023,Modena,Emilia-Romagna
-node/11889160191,,,,10.9180286,44.6516282,036023,Modena,Emilia-Romagna
 node/4712541250,,La Feltrinelli,,10.9262649,44.6470352,036023,Modena,Emilia-Romagna
+node/11889160191,,,,10.9180286,44.6516282,036023,Modena,Emilia-Romagna
 node/4712489608,,,,10.9274001,44.6468586,036023,Modena,Emilia-Romagna
 node/12883805618,,,,11.7937868,44.1572414,040022,Modigliana,Emilia-Romagna
 way/157628867,,,,11.1711103,44.4138204,037042,Monte San Pietro,Emilia-Romagna
@@ -430,9 +445,9 @@ node/4690724129,Libreria,,,10.3218016,44.8003078,034027,Parma,Emilia-Romagna
 node/4690763735,Libreria dello studente,,,10.321996,44.8026781,034027,Parma,Emilia-Romagna
 node/4690724162,Libreria universitaria medico-scientifica,,,10.3173754,44.8036756,034027,Parma,Emilia-Romagna
 node/4690714450,Libri e Formiche,,,10.3292625,44.8018698,034027,Parma,Emilia-Romagna
+node/4690737133,Mondadori,Mondadori,,10.3315135,44.7976727,034027,Parma,Emilia-Romagna
 node/4690730494,Mondadori,,,10.3251702,44.8025969,034027,Parma,Emilia-Romagna
 node/4690726319,Mondadori,,,10.3248452,44.8027008,034027,Parma,Emilia-Romagna
-node/4690737133,Mondadori,Mondadori,,10.3315135,44.7976727,034027,Parma,Emilia-Romagna
 node/4690647897,Monte universitaria Parma editore,,,10.3303129,44.8017615,034027,Parma,Emilia-Romagna
 node/4690641331,Olivieri Libreria,,,10.3266926,44.7991215,034027,Parma,Emilia-Romagna
 node/4690659864,Pop store,,,10.3210035,44.7995003,034027,Parma,Emilia-Romagna
@@ -440,6 +455,7 @@ node/4690647963,Prospero Libri antichi,,,10.3347158,44.8022499,034027,Parma,Emil
 node/9364098860,Tuttolibri,,,10.3078224,44.81185,034027,Parma,Emilia-Romagna
 node/4690755365,Universitas,,,10.3197966,44.8037231,034027,Parma,Emilia-Romagna
 node/4690626064,Voltapagina,,,10.3256336,44.8015931,034027,Parma,Emilia-Romagna
+node/14377915806,,,,10.3281774,44.7998087,034027,Parma,Emilia-Romagna
 node/4690649195,,,,10.3293874,44.8003342,034027,Parma,Emilia-Romagna
 node/2057424846,Cartoleria La Coccinella,,,12.2840011,43.8427632,099024,Pennabilli,Emilia-Romagna
 node/4484364610,40GB,,,9.6993332,45.0529348,033032,Piacenza,Emilia-Romagna
@@ -456,10 +472,15 @@ node/4761696807,,,,9.6957012,45.052207,033032,Piacenza,Emilia-Romagna
 node/1901174573,Ferlandia,,,11.9810888,44.1093492,040032,Predappio,Emilia-Romagna
 node/9677111090,Giunti al Punto,Giunti al Punto,no,12.1982976,44.4188894,039014,Ravenna,Emilia-Romagna
 node/2585157686,La Feltrinelli,La Feltrinelli,,12.2013265,44.4181227,039014,Ravenna,Emilia-Romagna
+node/14015606699,Liberamente libri,,,12.1859185,44.4011141,039014,Ravenna,Emilia-Romagna
+node/13920965325,Libreria S.Paolo,,,12.1982776,44.4148433,039014,Ravenna,Emilia-Romagna
 node/11027742847,Libreria Scattisparsi,,only,12.2025447,44.4148767,039014,Ravenna,Emilia-Romagna
-node/3808192505,Libreria Universitaria,,,12.1998176,44.4163632,039014,Ravenna,Emilia-Romagna
 node/5173021624,Librerie Coop,,,12.1801891,44.396543,039014,Ravenna,Emilia-Romagna
+node/13918104418,Modernissima,,,12.1999013,44.4158703,039014,Ravenna,Emilia-Romagna
+node/13918099915,Momo,,,12.2007745,44.414356,039014,Ravenna,Emilia-Romagna
+node/13918157343,Mondadori,,,12.1998638,44.4162669,039014,Ravenna,Emilia-Romagna
 node/9832759498,Mondadori,Mondadori,,12.3449991,44.3030741,039014,Ravenna,Emilia-Romagna
+node/14189282005,Apristorie,,,10.6298626,44.6966802,035033,Reggio nell'Emilia,Emilia-Romagna
 node/1794519230,Bizzocchi 1893,,,10.6314862,44.6980516,035033,Reggio nell'Emilia,Emilia-Romagna
 way/1246017796,Feltrinelli Village,,,10.6056242,44.7103947,035033,Reggio nell'Emilia,Emilia-Romagna
 node/11525233237,Giunti al Punto,Giunti al Punto,,10.63136,44.6985051,035033,Reggio nell'Emilia,Emilia-Romagna
@@ -474,6 +495,7 @@ node/11546972013,Libreria del Portone,,,10.6287649,44.6991667,035033,Reggio nell
 node/8647787255,Libreria del Teatro,,,10.6309792,44.6991779,035033,Reggio nell'Emilia,Emilia-Romagna
 way/760614991,Librerie Coop,,,10.6375155,44.715927,035033,Reggio nell'Emilia,Emilia-Romagna
 node/11578883021,Libri Di Sam,,,10.6311525,44.6969661,035033,Reggio nell'Emilia,Emilia-Romagna
+node/14189282004,Libri Risorti,,,10.6298404,44.6966499,035033,Reggio nell'Emilia,Emilia-Romagna
 node/11590352488,Mavida,,,10.6350316,44.6994323,035033,Reggio nell'Emilia,Emilia-Romagna
 node/9348707960,Miskatonic University,,,10.6301134,44.6964995,035033,Reggio nell'Emilia,Emilia-Romagna
 way/760001974,Mondadori,Mondadori,,10.6507114,44.7149522,035033,Reggio nell'Emilia,Emilia-Romagna
@@ -485,9 +507,9 @@ node/4495194569,Mago 2,,,12.654196,44.0055859,099013,Riccione,Emilia-Romagna
 node/4495195080,Mondadori,Mondadori,,12.6579678,44.0028224,099013,Riccione,Emilia-Romagna
 node/4495193823,Rexi Comix,,,12.6374544,44.0067073,099013,Riccione,Emilia-Romagna
 node/4960556808,Booklet,,,12.6015262,44.0480131,099014,Rimini,Emilia-Romagna
-node/2718158692,Caimi Store,,,12.5659913,44.0566087,099014,Rimini,Emilia-Romagna
-node/13428878477,Il giardino dei libri,,,12.5631558,44.0648585,099014,Rimini,Emilia-Romagna
+node/2718212558,Il giardino dei libri,,,12.563153,44.0649109,099014,Rimini,Emilia-Romagna
 node/4358976703,La Feltrinelli,La Feltrinelli,,12.5707891,44.0574206,099014,Rimini,Emilia-Romagna
+node/2718158692,Libreria Omnia,,,12.5659913,44.0566087,099014,Rimini,Emilia-Romagna
 node/12715368601,Libreria Riminese,,,12.5669271,44.0601642,099014,Rimini,Emilia-Romagna
 node/10836771260,Libreria Riminese,,,12.5669135,44.0602519,099014,Rimini,Emilia-Romagna
 node/2718191655,Libreria dei ragazzi,,,12.5685374,44.0579519,099014,Rimini,Emilia-Romagna
@@ -504,10 +526,11 @@ node/12177827803,Libreria Romagnosi,,,9.9794875,44.8150133,034032,Salsomaggiore 
 node/4361772993,Libreria degli orsi,,,11.1871394,44.6382226,037053,San Giovanni in Persiceto,Emilia-Romagna
 node/4782380429,Squilibrai a San Lazzaro di Savena,,,11.4101956,44.4688485,037054,San Lazzaro di Savena,Emilia-Romagna
 node/1991086436,"Cartolibreria ""Mazzotti""",,,12.4146303,44.1068056,040041,San Mauro Pascoli,Emilia-Romagna
+node/13901352521,Libreria 80 di Anselmi,,,10.2294433,44.9203864,034033,San Secondo Parmense,Emilia-Romagna
 node/604320210,Carta e Matita,,,11.9100342,43.9461932,040043,Santa Sofia,Emilia-Romagna
 node/12098420445,,,,11.7935511,43.9252901,040043,Santa Sofia,Emilia-Romagna
 node/1660833535,Libreria Mondadori,,,10.7826811,44.5411409,036040,Sassuolo,Emilia-Romagna
-node/10586735248,Mondadori,Mondadori,,12.4290342,44.1581035,040045,Savignano sul Rubicone,Emilia-Romagna
+node/10586735248,Mondadori,Mondadori,,12.4292518,44.1582476,040045,Savignano sul Rubicone,Emilia-Romagna
 node/8006188588,Libreria Marco Polo,,,10.6858857,44.5992475,035040,Scandiano,Emilia-Romagna
 node/11264419512,B G Cartoleria,,,11.0250691,44.5325606,036045,Spilamberto,Emilia-Romagna
 node/7459180668,Libreria Carta Bianca a Bazzano,,,11.08388,44.504402,037061,Valsamoggia,Emilia-Romagna
@@ -516,11 +539,10 @@ node/11377379397,JacaBook,,,12.4175807,43.9946764,099020,Verucchio,Emilia-Romagn
 node/12453174928,Saphira,,,9.6714521,44.9334632,033045,Vigolzone,Emilia-Romagna
 node/9271991212,Giunti al Punto,Giunti al Punto,,13.3443896,45.8856367,030001,Aiello del Friuli,Friuli-Venezia Giulia
 node/12100545547,Giunti al Punto,Giunti al Punto,,13.2017385,46.182578,030019,Cassacco,Friuli-Venezia Giulia
-node/8628579297,Libreria Mariuz - MARBOOKS SRL,,,13.3363185,45.8221505,030023,Cervignano del Friuli,Friuli-Venezia Giulia
+node/13945077633,Libreria Mariuz - MARBOOKS SRL,,,13.3362526,45.8221615,030023,Cervignano del Friuli,Friuli-Venezia Giulia
 node/424863732,La Libreria,,,13.4295976,46.0942345,030026,Cividale del Friuli,Friuli-Venezia Giulia
 node/12860863393,Libri Muner,,,13.4309751,46.0947449,030026,Cividale del Friuli,Friuli-Venezia Giulia
 node/1586852368,Giunti al Punto,Giunti al Punto,,12.7266481,45.9452212,093021,Fiume Veneto,Friuli-Venezia Giulia
-node/6291970512,Books and read,,,13.6197277,45.9390988,031007,Gorizia,Friuli-Venezia Giulia
 node/1850675648,Cartolibreria Antonini,,,13.622244,45.9419107,031007,Gorizia,Friuli-Venezia Giulia
 node/3800034284,Libreria Editrice Goriziana,,,13.6218441,45.9449428,031007,Gorizia,Friuli-Venezia Giulia
 node/3282464901,Libreria Paoline,,,13.6232651,45.94557,031007,Gorizia,Friuli-Venezia Giulia
@@ -530,7 +552,7 @@ node/1749461119,Giunti al Punto,Giunti al Punto,,13.389603,45.675959,031009,Grad
 node/10161850858,Ubik,Ubik,,13.3871118,45.6769408,031009,Grado,Friuli-Venezia Giulia
 node/11033786490,Il Papiro,,,12.9954324,45.7759206,030046,Latisana,Friuli-Venezia Giulia
 node/10010261468,Fabulinus,,,13.1445807,45.6904858,030049,Lignano Sabbiadoro,Friuli-Venezia Giulia
-node/9991746455,Il Compralibro,,,13.1066064,45.6679501,030049,Lignano Sabbiadoro,Friuli-Venezia Giulia
+node/9991746455,Il Compralibro,,,13.1066162,45.6679666,030049,Lignano Sabbiadoro,Friuli-Venezia Giulia
 node/11161561326,Libreria Pineta,,,13.107611,45.666924,030049,Lignano Sabbiadoro,Friuli-Venezia Giulia
 node/9964486303,Libreria Pineta junior,,,13.1075947,45.6663181,030049,Lignano Sabbiadoro,Friuli-Venezia Giulia
 node/3893849165,La naf spazial,,,12.7071668,46.1699774,093025,Maniago,Friuli-Venezia Giulia
@@ -540,10 +562,11 @@ relation/8766320,Mondadori,Mondadori,,13.5132168,45.8178178,031012,Monfalcone,Fr
 node/7862973934,Giunti al Punto,Giunti al Punto,,13.8078371,45.5940459,032003,Muggia,Friuli-Venezia Giulia
 node/7862973936,Luglio Editore,,,13.8072135,45.5932477,032003,Muggia,Friuli-Venezia Giulia
 node/529574502,La Porta sul borgo,,,13.311425,45.9057861,030070,Palmanova,Friuli-Venezia Giulia
+node/14316057708,Giavedoni,,,12.6591674,45.9576616,093033,Pordenone,Friuli-Venezia Giulia
 node/13765787070,Giunti al punto,,,12.6598956,45.9560218,093033,Pordenone,Friuli-Venezia Giulia
 node/3243238731,Libreria Centro Studi,,no,12.657353,45.9632074,093033,Pordenone,Friuli-Venezia Giulia
 node/1675124020,Libreria al Segno,,,12.6604696,45.9564265,093033,Pordenone,Friuli-Venezia Giulia
-node/13784934307,Quo vadis,,,12.6584557,45.9590284,093033,Pordenone,Friuli-Venezia Giulia
+node/13784934307,Quo vadis,,,12.6585157,45.9589612,093033,Pordenone,Friuli-Venezia Giulia
 node/11398662998,Ubik,Ubik,,12.6592932,45.9574432,093033,Pordenone,Friuli-Venezia Giulia
 node/9806926731,Giunti al Punto,Giunti al Punto,,13.2744997,46.0215648,030080,Pradamano,Friuli-Venezia Giulia
 node/4804758542,Libreria Leonardo Srl,,,13.2231085,46.1441035,030090,Reana del Rojale,Friuli-Venezia Giulia
@@ -552,6 +575,7 @@ node/3314472525,Libreria Al Segno,,,12.50057,45.95257,093037,Sacile,Friuli-Venez
 node/3314475603,Libreria Brunetta,,,12.50016,45.95384,093037,Sacile,Friuli-Venezia Giulia
 node/3314479322,Nascere Alberi,,,12.50095,45.95342,093037,Sacile,Friuli-Venezia Giulia
 node/2068277882,Cartolibreria Kennedy,,,13.0042676,46.1487324,030099,San Daniele del Friuli,Friuli-Venezia Giulia
+node/14423650437,Cartolibreria Ravì,,,13.2073268,45.8320931,030100,San Giorgio di Nogaro,Friuli-Venezia Giulia
 node/839150142,Al Segno,,,12.8570437,45.9148422,093041,San Vito al Tagliamento,Friuli-Venezia Giulia
 node/12201074056,Moderna,,,12.9001199,46.1112613,093044,Spilimbergo,Friuli-Venezia Giulia
 node/1960281961,Zuzzi Liliana Cartolibreria,,,13.5774489,46.5052337,030117,Tarvisio,Friuli-Venezia Giulia
@@ -560,8 +584,8 @@ node/6306939887,Friulibris,,,13.0183857,46.4035444,030121,Tolmezzo,Friuli-Venezi
 node/270124810,Caffè San Marco,,,13.7802784,45.6528187,032006,Trieste,Friuli-Venezia Giulia
 node/8960397851,FantasyLandia,,,13.7752623,45.6530973,032006,Trieste,Friuli-Venezia Giulia
 node/7702650904,Fumetteria Neapolis,,,13.7701301,45.6494203,032006,Trieste,Friuli-Venezia Giulia
-node/9361088131,Giunti al Punto,Giunti al Punto,,13.7804515,45.634904,032006,Trieste,Friuli-Venezia Giulia
 node/9105683680,Giunti al Punto,Giunti al Punto,,13.7755629,45.6495266,032006,Trieste,Friuli-Venezia Giulia
+node/9361088131,Giunti al Punto,Giunti al Punto,,13.7804515,45.634904,032006,Trieste,Friuli-Venezia Giulia
 node/1620381481,La Feltrinelli,La Feltrinelli,no,13.7748534,45.6502474,032006,Trieste,Friuli-Venezia Giulia
 node/1612997197,La Libreria del Centro Borsatti,Libreria Mondadori,no,13.7749761,45.6511671,032006,Trieste,Friuli-Venezia Giulia
 node/3633926027,Librarna,,,13.7909182,45.6882522,032006,Trieste,Friuli-Venezia Giulia
@@ -582,7 +606,7 @@ node/3620305193,ts360 Tržaško knjižno središče / ts360 Centro triestino del
 node/12835219240,,,,13.7817391,45.653718,032006,Trieste,Friuli-Venezia Giulia
 node/5985140165,C.L.U.F. Udine,,,13.2333742,46.0670033,030129,Udine,Friuli-Venezia Giulia
 node/6047084026,Giunti al Punto,Giunti al Punto,,13.2333326,46.0626531,030129,Udine,Friuli-Venezia Giulia
-node/4861896674,KOBO SHOP,,,13.233194,46.0660805,030129,Udine,Friuli-Venezia Giulia
+node/4861896674,KOBO SHOP,,,13.2332542,46.0660412,030129,Udine,Friuli-Venezia Giulia
 node/1105343638,La Feltrinelli,La Feltrinelli,,13.232923,46.0619559,030129,Udine,Friuli-Venezia Giulia
 node/5764024414,Libreria Friuli,,,13.2324441,46.0646778,030129,Udine,Friuli-Venezia Giulia
 node/1151945011,Libreria Gaspari,,,13.2388451,46.0619784,030129,Udine,Friuli-Venezia Giulia
@@ -596,7 +620,6 @@ node/5985140166,Perlanima,,,13.2330175,46.0692206,030129,Udine,Friuli-Venezia Gi
 node/5758271026,Tarantola,,,13.2375482,46.0628553,030129,Udine,Friuli-Venezia Giulia
 node/6523399434,Utet,,,13.2371165,46.0611066,030129,Udine,Friuli-Venezia Giulia
 way/461916946,Giunti al Punto,Giunti al Punto,,13.4296188,45.8649263,031025,Villesse,Friuli-Venezia Giulia
-node/12926619101,Le Promesse,,,12.6598469,41.7282021,058003,Albano Laziale,Lazio
 node/9466465835,Libreria Caracuzzo,,,12.6600872,41.7274532,058003,Albano Laziale,Lazio
 node/11702015205,Mondadori,Mondadori,,12.6602889,41.7272667,058003,Albano Laziale,Lazio
 node/12915111790,Multiverso Store,,no,12.6246624,41.4513242,058007,Anzio,Lazio
@@ -606,18 +629,19 @@ node/8169912927,Giunti al Punto,Giunti al Punto,,12.1546312,42.0988673,058013,Br
 node/3230646527,Lo Zainetto Pratico di Heward,,,12.1733215,42.1016109,058013,Bracciano,Lazio
 node/13745153423,Mondadori,Mondadori,,12.1679067,42.0992543,058013,Bracciano,Lazio
 node/6959246593,Mondadori,Mondadori,,12.5983347,41.802976,058118,Ciampino,Lazio
-node/11800314435,Giunti al Punto,Giunti al Punto,,11.7699126,42.1243292,058032,Civitavecchia,Lazio
 node/11041995415,Giunti al Punto,Giunti al Punto,,11.7952285,42.0921271,058032,Civitavecchia,Lazio
+node/11800314435,Giunti al Punto,Giunti al Punto,,11.7699126,42.1243292,058032,Civitavecchia,Lazio
 node/10829429034,Mondadori,Mondadori,,11.7941712,42.0898569,058032,Civitavecchia,Lazio
 node/4518986485,Segnalibro,,,11.800949,42.0929512,058032,Civitavecchia,Lazio
 node/13412972584,Catena,,,13.0074057,41.7263541,058034,Colleferro,Lazio
 way/231964949,Il Messaggero,,,12.1571288,41.9026152,058120,Fiumicino,Lazio
+node/14345473892,La Feltrinelli,La Feltrinelli,,12.2547362,41.795711,058120,Fiumicino,Lazio
 node/4599990598,La Feltrinelli,La Feltrinelli,,12.242577,41.7954966,058120,Fiumicino,Lazio
 node/5112630423,La Feltrinelli Express,La Feltrinelli,,12.2520723,41.7958543,058120,Fiumicino,Lazio
 node/11778524773,Mondadori,Mondadori,,12.2985483,41.7983329,058120,Fiumicino,Lazio
 node/8440767221,Il Pavone,,,13.429993,41.35574,059007,Fondi,Lazio
 node/11892188412,Il mondo di Alice,,,13.4293415,41.3563109,059007,Fondi,Lazio
-node/11892213151,Mondadori,,,13.4281837,41.3581769,059007,Fondi,Lazio
+node/11892213151,Mondadori,,,13.4281788,41.3581808,059007,Fondi,Lazio
 node/2890047173,,,,13.4278646,41.3566971,059007,Fondi,Lazio
 node/12452870901,Fuori Quadro,,,13.6015299,41.2539172,059008,Formia,Lazio
 node/9062928407,Giunti al Punto,Giunti al Punto,,13.6714415,41.2673123,059008,Formia,Lazio
@@ -628,18 +652,19 @@ node/4406913310,Ombrellino delle Fiabe,,,12.6823048,41.8075431,058039,Frascati,L
 node/9983477627,Ubik,Ubik,,12.6809849,41.8089426,058039,Frascati,Lazio
 node/4406959004,,Mondadori,,12.6802225,41.8080876,058039,Frascati,Lazio
 way/182934249,Giuffrè Editore,,,13.3275265,41.6408291,060038,Frosinone,Lazio
-node/5637448546,Mondadori,Mondadori,,13.3460587,41.6432431,060038,Frosinone,Lazio
 node/5645671501,Mondadori,Mondadori,,13.3426519,41.6528225,060038,Frosinone,Lazio
+node/5637448546,Mondadori,Mondadori,,13.3460587,41.6432431,060038,Frosinone,Lazio
 node/5748713540,Ubik,Ubik,,13.3460142,41.643903,060038,Frosinone,Lazio
+node/14323102630,Libreria Il Sole e la Cometa,,,13.5679576,41.2139357,059009,Gaeta,Lazio
 node/11704267720,Mondadori,Mondadori,,12.6874619,41.7081355,058043,Genzano di Roma,Lazio
 node/11146164765,Bancolibri Latina,,,12.9004921,41.4648777,059011,Latina,Lazio
-node/10797106199,La Feltrinelli,La Feltrinelli,,12.9044708,41.4667601,059011,Latina,Lazio
+node/14247459566,La Feltrinelli,La Feltrinelli,,12.9050318,41.4692662,059011,Latina,Lazio
 node/13152824331,Libreria Manzoni,,,12.9046436,41.4634122,059011,Latina,Lazio
 node/8173969927,Mondadori,Mondadori,,12.1260557,42.1172623,058054,Manziana,Lazio
 node/11530332644,Cartacanta,,,12.6157557,42.0550191,058065,Monterotondo,Lazio
 node/8600595897,Fumetto & company,,,12.6243355,42.0544217,058065,Monterotondo,Lazio
 node/1981741075,Ubik,Ubik,,12.6201707,42.0549315,058065,Monterotondo,Lazio
-node/11775278119,Mondadori,Mondadori,,12.6576467,41.4587862,058072,Nettuno,Lazio
+node/11775278119,Mondadori,Mondadori,,12.657667,41.4587767,058072,Nettuno,Lazio
 way/1245934080,"Biblioteca Comunale ""A. Tomassini""",,,12.9731237,41.5825278,059016,Norma,Lazio
 node/5896053215,I libri di Telemaco,,,12.8912125,41.838941,058074,Palestrina,Lazio
 node/4585312443,Ubik,Ubik,,12.8881102,41.8350829,058074,Palestrina,Lazio
@@ -658,6 +683,7 @@ node/11748913462,Aurelia Books,,,12.4258836,41.8816361,058091,Roma,Lazio
 node/10103054458,Aviolibri,,,12.5148339,41.8959753,058091,Roma,Lazio
 node/7022646785,Bancolibri,,,12.2890515,41.7382484,058091,Roma,Lazio
 node/11384524908,Bancolibri Cinecittà,,,12.5728591,41.8597572,058091,Roma,Lazio
+node/14382913390,Bibliolibró Bimbi,,,12.2769618,41.7323225,058091,Roma,Lazio
 node/13839293788,Book T Que,,,12.4774918,41.8996569,058091,Roma,Lazio
 node/13839275772,Book T Que,,,12.4692846,41.9004816,058091,Roma,Lazio
 node/12905680701,Book-Cycle,,,12.5411328,41.8780455,058091,Roma,Lazio
@@ -677,9 +703,10 @@ node/11795518206,Edizioni Paoline,,,12.5064672,41.8877149,058091,Roma,Lazio
 node/11975362898,Eldorado Comics,,,12.4699403,41.86552,058091,Roma,Lazio
 node/3835629868,Equi Libri,,,12.5124926,41.8969258,058091,Roma,Lazio
 node/13345676636,Feltrinelli,,,12.5200509,41.9322071,058091,Roma,Lazio
-node/11937404269,Funside,Funside,,12.2782295,41.7347996,058091,Roma,Lazio
+node/11937404269,Funside,Funside,,12.2782288,41.7347637,058091,Roma,Lazio
 node/12139760957,Galactus,,,12.5279345,41.8768062,058091,Roma,Lazio
 node/4181782647,Giufà,,,12.5149742,41.8963192,058091,Roma,Lazio
+node/14244129074,Giunti al Punto,Giunti al Punto,,12.5305519,41.9103792,058091,Roma,Lazio
 node/11772119558,Giunti al Punto,Giunti al Punto,,12.5600888,41.8818349,058091,Roma,Lazio
 node/11263276285,Il BrucoTondo,,,12.2995417,41.7343703,058091,Roma,Lazio
 node/13001355051,Il Giardino Incartato,,,12.537523,41.885978,058091,Roma,Lazio
@@ -687,21 +714,22 @@ node/552579747,Il Tiaso,,,12.5256948,41.8898116,058091,Roma,Lazio
 node/2054155914,Il seme,,,12.4636571,41.9168271,058091,Roma,Lazio
 node/10758445613,Jaku Toys Fumetteria,,,12.487321,41.8659084,058091,Roma,Lazio
 node/13703040299,Karma Komix,,,12.4730932,41.8641281,058091,Roma,Lazio
-node/13444702173,L'Angolo di Pampuelo - Angolo Letterario Autogestito,,,12.2883331,41.729265,058091,Roma,Lazio
+node/13444702173,L'Angolo di Pampuelo - Angolo Letterario Autogestito,,,12.2883614,41.7292516,058091,Roma,Lazio
 node/2339542764,L'Emporio alla Pace,,,12.4712155,41.8991505,058091,Roma,Lazio
-node/4497960475,La Feltrinelli,La Feltrinelli,,12.4951202,41.9035496,058091,Roma,Lazio
-node/6726992580,La Feltrinelli,La Feltrinelli,,12.5383189,41.9703215,058091,Roma,Lazio
-node/1141104517,La Feltrinelli,La Feltrinelli,,12.4765058,41.8962528,058091,Roma,Lazio
-relation/1906769,La Feltrinelli,La Feltrinelli,,12.4684695,41.8654341,058091,Roma,Lazio
-way/1204398861,La Feltrinelli,La Feltrinelli,,12.4585281,41.8175014,058091,Roma,Lazio
-way/1132719846,La Feltrinelli,La Feltrinelli,,12.4852281,41.807744,058091,Roma,Lazio
-node/745968416,La Feltrinelli,La Feltrinelli,,12.4567059,41.9092502,058091,Roma,Lazio
-node/13140775145,La Feltrinelli,La Feltrinelli,,12.2785049,41.7349157,058091,Roma,Lazio
 node/1641654459,La Feltrinelli,La Feltrinelli,,12.5159118,41.9274155,058091,Roma,Lazio
-node/6747186440,La Feltrinelli,La Feltrinelli,,12.4286814,41.9300823,058091,Roma,Lazio
-node/1800052935,La Feltrinelli,La Feltrinelli,,12.524406,41.8738648,058091,Roma,Lazio
-node/12123791337,La Feltrinelli,La Feltrinelli,,12.4485183,41.9074106,058091,Roma,Lazio
+node/4497960475,La Feltrinelli,La Feltrinelli,,12.4951202,41.9035496,058091,Roma,Lazio
+node/1141104517,La Feltrinelli,La Feltrinelli,,12.4765058,41.8962528,058091,Roma,Lazio
 node/12222380646,La Feltrinelli,La Feltrinelli,,12.5206458,41.9146794,058091,Roma,Lazio
+node/12123791337,La Feltrinelli,La Feltrinelli,,12.4485183,41.9074106,058091,Roma,Lazio
+way/1132719846,La Feltrinelli,La Feltrinelli,,12.4852281,41.807744,058091,Roma,Lazio
+node/1800052935,La Feltrinelli,La Feltrinelli,,12.524406,41.8738648,058091,Roma,Lazio
+node/6726992580,La Feltrinelli,La Feltrinelli,,12.5383189,41.9703215,058091,Roma,Lazio
+node/6747186440,La Feltrinelli,La Feltrinelli,,12.4286814,41.9300823,058091,Roma,Lazio
+node/13140775145,La Feltrinelli,La Feltrinelli,,12.2785384,41.7348837,058091,Roma,Lazio
+way/1204398861,La Feltrinelli,La Feltrinelli,,12.4585281,41.8175014,058091,Roma,Lazio
+node/745968416,La Feltrinelli,La Feltrinelli,,12.4567059,41.9092502,058091,Roma,Lazio
+relation/1906769,La Feltrinelli,La Feltrinelli,,12.468456,41.8654918,058091,Roma,Lazio
+node/14188717444,La Feltrinelli,La Feltrinelli,,12.5713208,41.8532792,058091,Roma,Lazio
 node/8387143265,La Fenice,,yes,12.5020811,41.8920407,058091,Roma,Lazio
 node/13238428767,La Leoniana,,,12.4592017,41.9029999,058091,Roma,Lazio
 node/5435192235,La Libreria Cisu,,,12.5172545,41.9066062,058091,Roma,Lazio
@@ -713,17 +741,18 @@ node/10871514662,La Testa Di Ferro,,,12.4979775,41.8953403,058091,Roma,Lazio
 node/9016976877,La mia libreria,,,12.5384513,41.8876385,058091,Roma,Lazio
 node/9299676814,Le Petre,,,12.447789,41.867737,058091,Roma,Lazio
 node/6267724979,Le Storie,,,12.4797542,41.8628148,058091,Roma,Lazio
-node/1315999043,Libraccio,,,12.4949415,41.9019886,058091,Roma,Lazio
+node/1315999043,Libraccio,Libraccio,,12.4949415,41.9019886,058091,Roma,Lazio
 node/3878100133,Libreria,,,12.4957356,41.8973994,058091,Roma,Lazio
 node/4393291406,Libreria A.R. Edizioni,,,12.5027568,41.8976252,058091,Roma,Lazio
 node/7161119104,Libreria Antiquaria Borromini al Pantheon,,,12.4774177,41.8996716,058091,Roma,Lazio
+node/14356610518,Libreria Antiquaria Giulio Cesare,,,12.4641759,41.9107074,058091,Roma,Lazio
 node/4274909432,Libreria Boccea,,,12.4184045,41.9059389,058091,Roma,Lazio
 node/7023476494,Libreria Book Felix,,,12.271734,41.7340613,058091,Roma,Lazio
 node/4181798454,Libreria Caffè Tomo,,,12.5142508,41.8981329,058091,Roma,Lazio
 node/7900365888,Libreria Cesaretti al Collegio Romano,,only,12.4793392,41.8976049,058091,Roma,Lazio
 node/13476081169,Libreria Cicerone,,,12.4804354,41.9013416,058091,Roma,Lazio
 node/4823743621,Libreria Coletti,,,12.4628096,41.9021525,058091,Roma,Lazio
-node/9784529426,Libreria Cristiana,,,12.5009569,41.9046518,058091,Roma,Lazio
+node/9784529426,Libreria Cristiana,,,12.5009452,41.9046456,058091,Roma,Lazio
 node/11446648815,Libreria Dias,,,12.5171152,41.9064889,058091,Roma,Lazio
 node/3233715025,Libreria Efesto,,,12.4715753,41.8547528,058091,Roma,Lazio
 node/5488564606,Libreria Errante,,,12.5565321,41.8932158,058091,Roma,Lazio
@@ -732,7 +761,10 @@ node/4324251492,Libreria Europa,,,12.4528049,41.9075413,058091,Roma,Lazio
 node/13716775901,Libreria Farenheit 451,,,12.4725262,41.8955953,058091,Roma,Lazio
 node/11778306004,Libreria GRIOT,,,12.4773005,41.8875858,058091,Roma,Lazio
 node/12402799180,Libreria I Granai,,,12.5025164,41.8373192,058091,Roma,Lazio
+node/14184787619,Libreria IV Fontane,,,12.4962697,41.9073608,058091,Roma,Lazio
 node/1786192229,Libreria Il BrucaLibro,,,12.5111836,41.9248356,058091,Roma,Lazio
+node/13925792692,Libreria Il Mare,,,12.4875064,41.8789654,058091,Roma,Lazio
+node/14410446101,Libreria Le Torri,,,12.6314374,41.8681746,058091,Roma,Lazio
 node/2583422856,Libreria Libri Necessari,,yes,12.4925316,41.8953848,058091,Roma,Lazio
 node/11845202490,Libreria Mondadori,,,12.4984998,41.9084545,058091,Roma,Lazio
 node/1689251963,Libreria Mondadori,,,12.4420126,41.9197964,058091,Roma,Lazio
@@ -747,7 +779,6 @@ node/12487900901,Libreria Stendhal,,,12.4747697,41.8998096,058091,Roma,Lazio
 node/13363040945,Libreria Tara,,,12.4726947,41.8960635,058091,Roma,Lazio
 node/5090066036,Libreria Teatro Tlon,,,12.4819577,41.8710293,058091,Roma,Lazio
 node/5578903423,Libreria Testaccio,,,12.4758613,41.8800601,058091,Roma,Lazio
-node/11456598906,Libreria Universitaria,,,12.5164429,41.906584,058091,Roma,Lazio
 node/9835480160,Libreria Willy's,,,12.2698752,41.7343404,058091,Roma,Lazio
 node/12994840472,Libreria claudiana,,,12.4705986,41.9062487,058091,Roma,Lazio
 node/12988226543,Libreria del Senato della Repubblica Italiana,,no,12.4765267,41.9007684,058091,Roma,Lazio
@@ -764,19 +795,19 @@ node/1793395338,Lo Yeti libreria-caffé,,,12.5252749,41.8898403,058091,Roma,Lazi
 way/1132982095,Mabook Store,Mondadori,,12.4863937,41.8073715,058091,Roma,Lazio
 node/11446850294,Mercatone Del Libro,,,12.5170141,41.9079979,058091,Roma,Lazio
 node/11915812794,Meucci,,,12.2738516,41.7388511,058091,Roma,Lazio
-node/2021729373,Mondadori,Mondadori,,12.4669259,41.9086647,058091,Roma,Lazio
-node/1542636118,Mondadori,Mondadori,,12.467499,41.8680629,058091,Roma,Lazio
-way/211927685,Mondadori,Mondadori,,12.5999523,41.8508204,058091,Roma,Lazio
-node/11478760849,Mondadori,Mondadori,,12.5037643,41.8938788,058091,Roma,Lazio
 node/8971681491,Mondadori,Mondadori,,12.5323036,41.8991076,058091,Roma,Lazio
+node/1542636118,Mondadori,Mondadori,,12.467499,41.8680629,058091,Roma,Lazio
+node/2021729373,Mondadori,Mondadori,,12.4669259,41.9086647,058091,Roma,Lazio
+node/11478760849,Mondadori,Mondadori,,12.5037643,41.8938788,058091,Roma,Lazio
 node/4847967975,Mondadori,Mondadori,,12.5113075,41.8843865,058091,Roma,Lazio
+way/211927685,Mondadori,Mondadori,,12.5999523,41.8508204,058091,Roma,Lazio
 node/2628531881,Mondadori,Mondadori,,12.5563896,41.8603767,058091,Roma,Lazio
 node/7659482500,Mondadori,Mondadori,,12.2798555,41.7390575,058091,Roma,Lazio
 node/13144326053,NoteBook,,,12.4741852,41.9295618,058091,Roma,Lazio
 node/4758239973,ONEROOM Books,,,12.4741477,41.8951873,058091,Roma,Lazio
 node/3836425557,Odradek,,,12.4665679,41.8989647,058091,Roma,Lazio
 node/4622082938,Olimpo Del Fumetto,,,12.5564648,41.8612683,058091,Roma,Lazio
-node/13716440601,Open Door Bookshop,,,12.4721147,41.8895755,058091,Roma,Lazio
+node/13716440601,Open Door Bookshop,,,12.4754581,41.8893363,058091,Roma,Lazio
 node/4823135421,Paulina Multimedia,,,12.4588675,41.9046098,058091,Roma,Lazio
 node/3831586958,Piuma di Mare,,,12.4787837,41.8662064,058091,Roma,Lazio
 node/8563169351,Pocket 2000,,yes,12.4563342,41.9097653,058091,Roma,Lazio
@@ -800,42 +831,42 @@ node/7089327861,Ubik,Ubik,,12.5372404,41.9085776,058091,Roma,Lazio
 node/10720883246,Universitalia,,,12.6267157,41.8512854,058091,Roma,Lazio
 node/1641654218,Vitali,,,12.5194872,41.9284492,058091,Roma,Lazio
 node/7157112488,di Libro in Libro,,,12.5309266,41.8687749,058091,Roma,Lazio
-node/13495818501,laFeltrinelli Libri e Musica,,,12.4686488,41.8654864,058091,Roma,Lazio
 node/248733730,rgb46 - relax gallery books,,,12.4748965,41.880572,058091,Roma,Lazio
 node/4313272998,卤粉家,,,12.5576479,41.8563956,058091,Roma,Lazio
-node/1410731219,,,,12.4737398,41.8993105,058091,Roma,Lazio
-node/1447439099,,,,12.4379534,41.9250722,058091,Roma,Lazio
-way/1194710153,,,,12.5174758,41.9016867,058091,Roma,Lazio
-node/9739796233,,,,12.4788291,41.8531264,058091,Roma,Lazio
-node/1591545115,,,,12.4498577,41.8554827,058091,Roma,Lazio
-node/5313787102,,,,12.5090943,41.881406,058091,Roma,Lazio
-way/1311011034,,,,12.5582819,41.8901484,058091,Roma,Lazio
-node/1641654449,,,,12.5235226,41.9296375,058091,Roma,Lazio
-node/7093015900,,,,12.5200889,41.9108517,058091,Roma,Lazio
-node/1641666413,,,,12.512293,41.9229894,058091,Roma,Lazio
-node/2513695276,,,,12.483783,41.899935,058091,Roma,Lazio
 node/13670115976,,,,12.4646574,41.9369217,058091,Roma,Lazio
+node/2513695276,,,,12.483783,41.899935,058091,Roma,Lazio
+node/7093015900,,,,12.5200889,41.9108517,058091,Roma,Lazio
+node/1641654449,,,,12.5235226,41.9296375,058091,Roma,Lazio
+node/5313787102,,,,12.5090943,41.881406,058091,Roma,Lazio
 node/11459349448,,,,12.5198156,41.9130881,058091,Roma,Lazio
-node/6241263518,,,,12.4746776,41.8555058,058091,Roma,Lazio
-node/1511874399,,,,12.4402538,41.9208093,058091,Roma,Lazio
-node/8124837505,,,,12.4240437,41.9384495,058091,Roma,Lazio
+node/9739796233,,,,12.4788291,41.8531264,058091,Roma,Lazio
 node/6897263483,,,,12.4762281,41.8582503,058091,Roma,Lazio
-node/1641654429,,,,12.5177141,41.930696,058091,Roma,Lazio
+node/1591545115,,,,12.4498577,41.8554827,058091,Roma,Lazio
+node/1641666413,,,,12.512293,41.9229894,058091,Roma,Lazio
+node/1447439099,,,,12.4379534,41.9250722,058091,Roma,Lazio
 node/11193054138,,,,12.5134537,41.8969378,058091,Roma,Lazio
+node/1410731219,,,,12.4737398,41.8993105,058091,Roma,Lazio
+way/1194710153,,,,12.5174758,41.9016867,058091,Roma,Lazio
+way/1311011034,,,,12.5582819,41.8901484,058091,Roma,Lazio
+node/8124837505,,,,12.4240437,41.9384495,058091,Roma,Lazio
+node/1511874399,,,,12.4402538,41.9208093,058091,Roma,Lazio
+node/1641654429,,,,12.5177141,41.930696,058091,Roma,Lazio
+node/6241263518,,,,12.4746776,41.8555058,058091,Roma,Lazio
 way/106276284,Libreria,,,11.9529126,42.0222893,058097,Santa Marinella,Lazio
 node/4350184751,,,,11.869101,42.0351777,058097,Santa Marinella,Lazio
 node/6154438573,negozio di libri,,,13.6353181,41.6027968,060069,Santopadre,Lazio
 node/1028844104,Punto Einaudi,,,12.9504713,41.5395271,059027,Sermoneta,Lazio
 node/9975333558,Cartolibreria Mattiucci,,,13.6040985,41.7130465,060074,Sora,Lazio
-node/6389074278,Cartolibreria Sarra,,,13.6152609,41.7167767,060074,Sora,Lazio
+node/6389074278,Cartolibreria Sarra,,,13.6152727,41.7167415,060074,Sora,Lazio
+node/14088061012,Mondadori,Mondadori,,13.6138891,41.7196848,060074,Sora,Lazio
 node/1241843274,Bookstore Necropolis,,,11.767858,42.2499429,056050,Tarquinia,Lazio
 node/7801429903,Bookart,,,13.2513717,41.2898865,059032,Terracina,Lazio
 node/7838141090,Mondadori Bookstore,,,13.2547195,41.2881423,059032,Terracina,Lazio
 node/5955313557,Negozio di Villa Adriana,,,12.7728984,41.9460794,058104,Tivoli,Lazio
 node/829664021,Biblioteca comunale,,,12.9162144,41.7776166,058110,Valmontone,Lazio
-node/2187746076,Libreria Mondadori,,,12.7786949,41.6909236,058111,Velletri,Lazio
 node/3057261041,L'Angolo di Giò,,no,13.4320814,40.796363,059033,Ventotene,Lazio
 node/5143163603,Davide Ghaleb Editore,,,12.0571478,42.3193624,056057,Vetralla,Lazio
+node/14076250345,Borri Books,,,12.1058938,42.4189836,056059,Viterbo,Lazio
 node/13273727685,Giunti al Punto,Giunti al Punto,,12.0969205,42.4271456,056059,Viterbo,Lazio
 node/5519120311,Libreria Fernandez,,,12.1081687,42.4183436,056059,Viterbo,Lazio
 node/12823179630,Libreria dei Salici,,,12.1036402,42.4203647,056059,Viterbo,Lazio
@@ -857,27 +888,30 @@ node/3938198118,Ultima Spiaggia,,,9.1541958,44.3495103,010007,Camogli,Liguria
 node/1390072655,Assolibro,,,8.5456078,44.3423904,009022,Celle Ligure,Liguria
 node/11075205457,Giunti al Punto,Giunti al Punto,,9.3277818,44.3161288,010015,Chiavari,Liguria
 node/2905522177,Libraccio,,,9.3222442,44.3157488,010015,Chiavari,Liguria
+node/14222034201,Mondadori,,,9.3249964,44.3174248,010015,Chiavari,Liguria
 node/8639957301,Mondadori,Mondadori,,8.6427361,44.3878504,010017,Cogoleto,Liguria
-node/2452954287,Libreria Tempo Libero,,,8.0825809,43.9095462,008027,Diano Marina,Liguria
+node/2452954287,Libreria Tempo Libero,,,8.0825829,43.9095593,008027,Diano Marina,Liguria
 node/1326424550,Areccho Libreria,,,8.3537665,44.1726379,009029,Finale Ligure,Liguria
-node/4420182790,Cento fiori,,,8.3454138,44.1695282,009029,Finale Ligure,Liguria
+node/4420182790,Cento fiori 2,,,8.3454138,44.1695282,009029,Finale Ligure,Liguria
 node/1688393795,Come un romanzo,,,8.3284529,44.1761243,009029,Finale Ligure,Liguria
 node/1569562697,Libreria Cento fiori,,,8.3422986,44.1690489,009029,Finale Ligure,Liguria
+node/13983856356,Mondadori Bookstore,,,8.3446401,44.1693065,009029,Finale Ligure,Liguria
 node/5777438528,Agenzia libraria Petrini,,,8.9382191,44.4070644,010025,Genova,Liguria
 node/1512608803,Antica Libreria Bozzi,,,8.9300785,44.4120349,010025,Genova,Liguria
 node/5163964339,Book Morning Libreria degli Indipendenti,,,8.9314871,44.4106752,010025,Genova,Liguria
 node/1982825539,Book Shop Palazzo Tursi,,,8.9322339,44.4113417,010025,Genova,Liguria
 node/5169144321,Bookowski,,yes,8.931059,44.4070268,010025,Genova,Liguria
+node/14220720101,Books in the Piazza,,,8.9291174,44.407494,010025,Genova,Liguria
 node/11118595544,Comics Corner,,,8.9438272,44.4076749,010025,Genova,Liguria
 node/1745235737,Cooperativa Libraria Universitaria,,,8.9288366,44.4137953,010025,Genova,Liguria
 node/1712348876,Ex Libris,,,8.9331032,44.410963,010025,Genova,Liguria
 node/2153097425,Fahreneit 451,,,8.9296147,44.4142498,010025,Genova,Liguria
 node/4954785842,Giunti,,,8.9307889,44.4090787,010025,Genova,Liguria
-node/10125652212,Giunti al Punto,Giunti al Punto,,8.9355024,44.4084968,010025,Genova,Liguria
-node/2821829318,Giunti al Punto,Giunti al Punto,,8.8832758,44.4124247,010025,Genova,Liguria
-node/5343654376,Giunti al Punto,Giunti al Punto,,8.9209928,44.4170826,010025,Genova,Liguria
+node/5343654376,Giunti al Punto,Giunti al Punto,,8.9209479,44.4171018,010025,Genova,Liguria
 node/3862971198,Giunti al Punto,Giunti al Punto,,8.9089336,44.4104243,010025,Genova,Liguria
+node/2821829318,Giunti al Punto,Giunti al Punto,,8.8832758,44.4124247,010025,Genova,Liguria
 node/7126308335,Giunti al Punto,Giunti al Punto,,8.9470542,44.4065889,010025,Genova,Liguria
+node/10125652212,Giunti al Punto,Giunti al Punto,,8.9355024,44.4084968,010025,Genova,Liguria
 node/904089854,Il Libraccio,,,8.9447771,44.3963174,010025,Genova,Liguria
 node/2381658737,Kyuu Manga & Japan Shop,,,8.9422831,44.4045343,010025,Genova,Liguria
 node/5270788674,L'Antico Portale,,,8.9263073,44.4141308,010025,Genova,Liguria
@@ -901,19 +935,20 @@ node/5086201072,Librerie Coop,,no,8.8995157,44.4730036,010025,Genova,Liguria
 node/9461165162,Libro Più,,,8.9036123,44.4986208,010025,Genova,Liguria
 node/1463002332,Maratonda,,,8.8174625,44.4250372,010025,Genova,Liguria
 node/4291465969,Mondadori,Mondadori,,8.94363,44.4050412,010025,Genova,Liguria
-node/9757907695,Mondadori,Mondadori,,8.954374,44.408653,010025,Genova,Liguria
+node/14090621266,Mondadori book store,,,8.941798,44.3959111,010025,Genova,Liguria
+node/9757907695,Mondadori bookstore,Mondadori,,8.954374,44.408653,010025,Genova,Liguria
 node/3802647568,Newton Compton Editori,,,8.9359737,44.4069405,010025,Genova,Liguria
 node/1464971155,Punto di Vista,,,8.9311921,44.4042275,010025,Genova,Liguria
 node/3396674581,Sagep Editori,,,8.9328729,44.4085998,010025,Genova,Liguria
 node/3757004030,Touring Club Italiano,,,8.9335464,44.4074712,010025,Genova,Liguria
-node/1491244187,,,,8.9328738,44.4088834,010025,Genova,Liguria
 node/10243405315,,,,8.9432533,44.4061386,010025,Genova,Liguria
 node/10227389995,,,,8.9429091,44.4065255,010025,Genova,Liguria
+node/1491244187,,,,8.9328738,44.4088834,010025,Genova,Liguria
 node/10116440470,Dante,,,8.038899,43.8899227,008031,Imperia,Liguria
 node/11584895580,L'officilla,,,8.015144,43.8765512,008031,Imperia,Liguria
 node/3379811084,Libreria L'Armadilla,,,8.0153194,43.8777933,008031,Imperia,Liguria
 node/1315100281,Libreria Ragazzi,,,8.0426219,43.889055,008031,Imperia,Liguria
-node/11635266925,Mi- No,,,8.0407494,43.8890542,008031,Imperia,Liguria
+node/11635266925,Mi- No,,,8.0407629,43.8890564,008031,Imperia,Liguria
 node/3319637388,Mondadori,Mondadori,,8.0411049,43.8892827,008031,Imperia,Liguria
 node/10120632661,Ubik,Ubik,,8.0423014,43.8884029,008031,Imperia,Liguria
 node/13198603405,La Feltrinelli,La Feltrinelli,,9.8321441,44.1188017,011015,La Spezia,Liguria
@@ -941,6 +976,7 @@ node/12785575459,Giunti al Punto,Giunti al Punto,,9.9465466,44.1173152,011027,Sa
 node/11112717023,Il mulino dei libri,,,9.9607098,44.1125911,011027,Sarzana,Liguria
 node/11115817766,La Libreria Dei Ragazzi,,,9.9600834,44.112268,011027,Sarzana,Liguria
 node/10937311794,,,,9.9608737,44.1124858,011027,Sarzana,Liguria
+node/14247751301,Comics Corner,,,8.4805556,44.3068438,009056,Savona,Liguria
 node/3423362279,La Feltrinelli,La Feltrinelli,,8.4802319,44.3077454,009056,Savona,Liguria
 node/3448263413,Libraccio,,,8.4817578,44.3053181,009056,Savona,Liguria
 node/6283578883,Libreria GB Moneta,,,8.4772758,44.3105529,009056,Savona,Liguria
@@ -948,7 +984,7 @@ node/5755342389,Libreria Paoline,,,8.4818703,44.308187,009056,Savona,Liguria
 node/4670539348,Librerie.Coop,,no,8.4725904,44.3131069,009056,Savona,Liguria
 node/3421375645,Tabacchino,,,8.4540145,44.2954214,009056,Savona,Liguria
 node/3423362280,Ubik,Ubik,,8.4803862,44.3081279,009056,Savona,Liguria
-node/2460534187,Guerisoli,,,9.3977408,44.2726005,010059,Sestri Levante,Liguria
+node/5581832275,momo comics,,,8.4778476,44.3098778,009056,Savona,Liguria
 node/11009726518,Mondadori,Mondadori,,9.3952611,44.2708548,010059,Sestri Levante,Liguria
 node/13039668150,Ubik,Ubik,,9.3935508,44.2700691,010059,Sestri Levante,Liguria
 node/1891508557,Edicola Massimo Gallo,,,9.1049277,44.3726401,010060,Sori,Liguria
@@ -958,6 +994,7 @@ node/4499976089,Giunti al Punto,Giunti al Punto,no,8.5740721,44.365706,009065,Va
 node/7822740573,Libreria Mondadori,Mondadori,,8.5798929,44.3600204,009065,Varazze,Liguria
 node/8235947881,,,,8.574329,44.3590581,009065,Varazze,Liguria
 node/5801193629,Pinocchio,Mondadori,,7.6112406,43.7894522,008065,Ventimiglia,Liguria
+node/14293094656,L'altra Libreria,,,8.9151097,45.3975568,015002,Abbiategrasso,Lombardia
 node/11755106748,La Bottega Del Fumetto,,,9.7991566,45.7611726,016004,Albino,Lombardia
 node/10211671241,Sandit Libri,,,9.7976712,45.7605215,016004,Albino,Lombardia
 node/5695831945,Mondadori Bookstore,,,8.5794326,45.773632,012003,Angera,Lombardia
@@ -967,23 +1004,23 @@ node/9931760741,Mondadori,Mondadori,,9.0535261,45.5632951,015009,Arese,Lombardia
 node/9465612949,Giunti al Punto,Giunti al Punto,,10.8584432,45.0876625,020003,Bagnolo San Vito,Lombardia
 node/4440215125,Il Segnalibro,,,9.0030142,45.48511,015012,Bareggio,Lombardia
 node/8513093642,Perego libri,,,9.3145473,45.738931,097006,Barzanò,Lombardia
-node/1848307325,Mondadori,Mondadori,,9.4542984,45.5458282,015016,Bellinzago Lombardo,Lombardia
 node/10180993013,Mondadori,Mondadori,,9.4540685,45.5453221,015016,Bellinzago Lombardo,Lombardia
+node/1848307325,Mondadori,Mondadori,,9.4542984,45.5458282,015016,Bellinzago Lombardo,Lombardia
 node/4744927250,Ars,,,9.672452,45.702981,016024,Bergamo,Lombardia
 node/4243012509,Buonastampa Libreria,,,9.6721107,45.6917249,016024,Bergamo,Lombardia
 node/5358459301,Cartuns,,,9.6597426,45.7201165,016024,Bergamo,Lombardia
 node/4745269863,Cooperativa libraria Il quartiere,,,9.6645895,45.7035918,016024,Bergamo,Lombardia
 node/12455922401,Fumetteria eclissi,,,9.673072,45.699249,016024,Bergamo,Lombardia
-node/4243010394,IBS,,,9.6658886,45.6928832,016024,Bergamo,Lombardia
 node/4243012558,Incrocio Quarenghi,,,9.6668578,45.691207,016024,Bergamo,Lombardia
 node/4242990315,L'era cartacea,,,9.6625005,45.6908594,016024,Bergamo,Lombardia
 node/4243015696,La Feltrinelli,La Feltrinelli,,9.6671672,45.6933057,016024,Bergamo,Lombardia
+node/4243010394,Libraccio,,,9.6658886,45.6928832,016024,Bergamo,Lombardia
 node/4243012570,Libraccio,,,9.6634998,45.6907158,016024,Bergamo,Lombardia
 node/4242979804,Libreria Arnoldi,,,9.6681687,45.6941746,016024,Bergamo,Lombardia
 node/4243009922,Libreria San Paolo,,,9.6680444,45.692592,016024,Bergamo,Lombardia
 node/4744927331,Libreria universitaria Bergamo,,,9.6726633,45.7025251,016024,Bergamo,Lombardia
 node/4243009949,Oblomov,,,9.6770632,45.698453,016024,Bergamo,Lombardia
-node/4243019543,Palomar Libreria,,,9.6757127,45.6936351,016024,Bergamo,Lombardia
+node/4242988104,Palomar Libreria,,,9.6755221,45.6935571,016024,Bergamo,Lombardia
 node/4745269933,Punto a capo Libreria,,,9.6610141,45.7050381,016024,Bergamo,Lombardia
 node/11890995848,L'antro dei Fumetti,,,9.2754927,45.6303458,108009,Biassono,Lombardia
 node/9588577828,"Il Labirinto - Comics, Cards and Games",,,9.1133738,45.541362,015027,Bollate,Lombardia
@@ -991,8 +1028,8 @@ node/10015732619,Ikigai Comics,,,9.1617181,45.6134692,108010,Bovisio-Masciago,Lo
 node/12823394900,Florville Giardino Letterario,,,10.2228918,45.5358131,017029,Brescia,Lombardia
 node/5371203151,Fumetteria Comics League of Brixia,,,10.2116112,45.5282078,017029,Brescia,Lombardia
 node/13356656956,Fumetteria in Corso,,,10.2136017,45.5361709,017029,Brescia,Lombardia
+node/5387986621,Giunti al Punto,Giunti al Punto,,10.2203043,45.538098,017029,Brescia,Lombardia
 node/11813597558,Giunti al Punto,Giunti al Punto,,10.2203507,45.5382133,017029,Brescia,Lombardia
-node/5387986621,Giunti al Punto,Giunti al Punto,,10.2202876,45.5381058,017029,Brescia,Lombardia
 node/1461396533,Il Libraccio,,,10.2254549,45.5360109,017029,Brescia,Lombardia
 node/13468007691,Iolibrocarmine,,,10.21628,45.5452977,017029,Brescia,Lombardia
 node/733047939,La Feltrinelli,La Feltrinelli,,10.2203817,45.5369542,017029,Brescia,Lombardia
@@ -1020,11 +1057,12 @@ node/9308452308,Libraccio,,,9.4708096,45.6195744,108051,Busnago,Lombardia
 node/3361667315,BL Bustolibri,,,8.8529025,45.6118118,012026,Busto Arsizio,Lombardia
 node/4213918016,Fumettolandia,,,8.8544666,45.6148996,012026,Busto Arsizio,Lombardia
 node/4551276622,Il Passalibro,,,8.8556258,45.6115981,012026,Busto Arsizio,Lombardia
-node/3851848507,Libraccio,,,8.852505,45.6110082,012026,Busto Arsizio,Lombardia
+node/3851848507,Libraccio,Libraccio,yes,8.852505,45.6110082,012026,Busto Arsizio,Lombardia
 node/3738251342,Libreria San Giovanni,,,8.8456528,45.6123044,012026,Busto Arsizio,Lombardia
 node/3851721298,Libreria della Basilica,,,8.8520653,45.6123866,012026,Busto Arsizio,Lombardia
 node/1433594929,Ubik,Ubik,,8.852078,45.6117483,012026,Busto Arsizio,Lombardia
 node/7023190665,Libreria Torriani,,,9.2724557,45.8481771,013042,Canzo,Lombardia
+node/14336304601,,,,10.342611,46.0305777,017035,Capo di Ponte,Lombardia
 node/7244941385,Come un fiore di loto,,yes,9.6447609,45.4966756,016053,Caravaggio,Lombardia
 node/12852862079,Mutty,,,10.4862007,45.3877523,020017,Castiglione delle Stiviere,Lombardia
 node/6511531244,Bottega del Libro,,,9.3297145,45.5251302,015070,Cernusco sul Naviglio,Lombardia
@@ -1033,8 +1071,9 @@ node/4027391889,Edicol'è Mondadori point,,,9.9283781,45.5367688,017052,Chiari,L
 node/4859703987,,Mondadori Bookstore,,9.2147519,45.5573005,015077,Cinisello Balsamo,Lombardia
 node/3195188650,Canova,,,9.9461024,45.8901205,016077,Clusone,Lombardia
 node/12299399861,L'Omino d'Inchiostro,,,9.3717209,46.1346646,097023,Colico,Lombardia
+node/14175654915,Libraccio,Libraccio,yes,9.2652894,45.5285848,015081,Cologno Monzese,Lombardia
 node/3659278621,Feltrinelli Como,Feltrinelli,,9.0842051,45.8079747,013075,Como,Lombardia
-node/7826350030,Giunti al Punto,Giunti al Punto,,9.0641069,45.8370593,013075,Como,Lombardia
+node/7826350030,Giunti al Punto,Giunti al Punto,,9.0641066,45.8370543,013075,Como,Lombardia
 node/3660442792,Il Libraccio,,,9.0867659,45.8051853,013075,Como,Lombardia
 node/11943107125,La Ciurma,,,9.0876923,45.8090084,013075,Como,Lombardia
 node/2664348075,Libreria Andreoli,,,9.0840893,45.8083628,013075,Como,Lombardia
@@ -1052,12 +1091,13 @@ node/1422475889,Mondadori,Mondadori,,9.68978,45.3632463,019035,Crema,Lombardia
 node/10578912967,Ubik,Ubik,,9.6854194,45.3622951,019035,Crema,Lombardia
 node/1450599270,,,,9.6886091,45.363124,019035,Crema,Lombardia
 node/13833413933,Feltrinelli,,,10.0253318,45.13519,019036,Cremona,Lombardia
-node/13851253801,Mondadori,,,10.0238509,45.1336274,019036,Cremona,Lombardia
+node/13851253801,Mondadori,Mondadori,,10.0238509,45.1336274,019036,Cremona,Lombardia
 node/13855942621,Timpetill Cremona,,,10.0261987,45.1342889,019036,Cremona,Lombardia
 node/3887273169,Il Libraccio,,,9.6058272,45.6806547,016089,Curno,Lombardia
 node/12713760483,La Feltrinelli,,,9.6107978,45.6823874,016089,Curno,Lombardia
 node/5516223121,I libri di Mauro,,,9.5992384,45.6469292,016091,Dalmine,Lombardia
 node/2348531131,Edicola Anni,,,10.0755303,45.4179665,017066,Dello,Lombardia
+node/14191338870,Giunti al Punto,Giunti al Punto,,10.527455,45.4644802,017067,Desenzano del Garda,Lombardia
 node/2616208250,La Feltrinelli,La Feltrinelli,,10.5393098,45.4710022,017067,Desenzano del Garda,Lombardia
 node/4061248959,Desio libri,,,9.2106877,45.6201476,108023,Desio,Lombardia
 node/4318638989,,,,9.2826943,46.1275713,013090,Dongo,Lombardia
@@ -1100,8 +1140,8 @@ node/3800210893,Il Libraccio,,,9.5046458,45.3119145,098031,Lodi,Lombardia
 node/1797439849,Mondadori,Mondadori,,9.5018283,45.3139522,098031,Lodi,Lombardia
 node/6876064894,Paoline,,,9.5042685,45.3140513,098031,Lodi,Lombardia
 node/3800222569,Sommaruga,,,9.5002714,45.3129131,098031,Lodi,Lombardia
-node/4317007193,,,,9.488239,45.3210321,098031,Lodi,Lombardia
 node/3383715993,,,,9.5046234,45.3121951,098031,Lodi,Lombardia
+node/4317007193,,,,9.488239,45.3210321,098031,Lodi,Lombardia
 node/2852869949,Edicolé,Mondadori,no,9.0395168,45.6982491,013133,Lomazzo,Lombardia
 node/9970246271,Sottobosco,,,9.0354967,45.6980697,013133,Lomazzo,Lombardia
 node/670228570,Mondadori,,,10.074587,45.8164478,016128,Lovere,Lombardia
@@ -1126,6 +1166,7 @@ node/1619132887,Mondadori,Mondadori,,9.4172483,45.6984468,097048,Merate,Lombardi
 node/10841669264,Bloom,,yes,9.4419631,45.6310178,108031,Mezzago,Lombardia
 node/10745412469,Alfea libreria antiquaria,,,9.1797704,45.4542315,015146,Milano,Lombardia
 node/1965042062,American Bookstore,,,9.1826296,45.4676372,015146,Milano,Lombardia
+node/10757256980,Anarres,,,9.2207644,45.4930125,015146,Milano,Lombardia
 node/7266122301,Ancora,,,9.1856019,45.5012171,015146,Milano,Lombardia
 node/13228367256,Anteo,,,9.187704,45.4797388,015146,Milano,Lombardia
 node/11366903023,Antigone,Antigone,,9.2086695,45.4709736,015146,Milano,Lombardia
@@ -1144,11 +1185,10 @@ node/9170386214,Covo della ladra,,,9.2324801,45.4987077,015146,Milano,Lombardia
 node/11976454469,Dadi e Mattoncini,,,9.0974264,45.5134995,015146,Milano,Lombardia
 node/9481652795,Demetra,,,9.18806,45.4724491,015146,Milano,Lombardia
 node/13597657273,Editoria Professionale,,,9.2233968,45.4830532,015146,Milano,Lombardia
-node/10137737859,Feltrinelli,,,9.1750041,45.4570002,015146,Milano,Lombardia
 node/13360021002,Fiera del Libro,,,9.2110697,45.4623556,015146,Milano,Lombardia
 node/12913974142,Francesco Brioschi librerie,,,9.1777002,45.4633399,015146,Milano,Lombardia
-node/11935094268,Fumetteria,,,9.1965289,45.4462298,015146,Milano,Lombardia
-node/4294302832,Funside Navigli,,,9.1710313,45.4511323,015146,Milano,Lombardia
+node/11935094268,Fumetteria,,,9.1964491,45.446227,015146,Milano,Lombardia
+node/4294302832,Funside,Funside,,9.1710313,45.4511323,015146,Milano,Lombardia
 node/3848620465,Giunti al Punto,Giunti al Punto,,9.2050468,45.4831429,015146,Milano,Lombardia
 node/11745902355,Giunti al Punto Niguarda,Giunti al Punto,no,9.1868023,45.5084573,015146,Milano,Lombardia
 node/10814430791,Guido Tommasi Editore,,,9.1925878,45.4594073,015146,Milano,Lombardia
@@ -1156,15 +1196,19 @@ node/5122196439,Hellisbook,,,9.1620612,45.4847178,015146,Milano,Lombardia
 node/2412679790,Hoepli,,,9.1923858,45.4664571,015146,Milano,Lombardia
 node/5999727443,Il Libro,,,9.2128502,45.4804941,015146,Milano,Lombardia
 node/13657174055,Il fumetto,,,9.1714608,45.4545964,015146,Milano,Lombardia
+node/14314683118,In cerca di guai Libreria e Atelier,,,9.1414163,45.4647488,015146,Milano,Lombardia
 node/4895862731,Kasa dei Libri,,,9.1945712,45.4858312,015146,Milano,Lombardia
 node/4444299063,L'atalante,,,9.208725,45.4800505,015146,Milano,Lombardia
+node/9543080603,L'ippocampo,,,9.1706397,45.4656661,015146,Milano,Lombardia
 node/13359542603,LATO D,,,9.1736752,45.4814336,015146,Milano,Lombardia
+node/2409688070,La Feltrinelli,La Feltrinelli,,9.1871354,45.4842566,015146,Milano,Lombardia
 node/13646339298,La Feltrinelli,La Feltrinelli,,9.1624879,45.488665,015146,Milano,Lombardia
 node/4552642977,La Feltrinelli,La Feltrinelli,,9.1842262,45.4814608,015146,Milano,Lombardia
-node/4326846891,La Feltrinelli,La Feltrinelli,,9.155852,45.466972,015146,Milano,Lombardia
 node/13001316571,La Feltrinelli,La Feltrinelli,,9.1901336,45.4653377,015146,Milano,Lombardia
-node/7622905707,La Feltrinelli,La Feltrinelli,,9.2086617,45.4620846,015146,Milano,Lombardia
 node/1944410723,La Feltrinelli,La Feltrinelli,,9.1462721,45.4901788,015146,Milano,Lombardia
+node/7622905707,La Feltrinelli,La Feltrinelli,,9.2086617,45.4620846,015146,Milano,Lombardia
+node/10137737859,La Feltrinelli,La Feltrinelli,,9.1750041,45.4570002,015146,Milano,Lombardia
+node/4326846891,La Feltrinelli,La Feltrinelli,,9.155852,45.466972,015146,Milano,Lombardia
 node/2411123337,La Feltrinelli,La Feltrinelli,,9.2098675,45.4794612,015146,Milano,Lombardia
 node/2403719014,La Feltrinelli Express,La Feltrinelli,no,9.2038763,45.4859737,015146,Milano,Lombardia
 node/10201640030,La Giuridica,,,9.2052478,45.4624453,015146,Milano,Lombardia
@@ -1174,17 +1218,17 @@ node/2973096921,La libreria del mare,,,9.185844,45.4674764,015146,Milano,Lombard
 node/13359531401,Les Mots,,,9.1867969,45.4860277,015146,Milano,Lombardia
 node/11463425470,Liberia Tadino,,,9.2072829,45.478519,015146,Milano,Lombardia
 node/4537486495,Libet,,,9.175582,45.4647853,015146,Milano,Lombardia
-node/4294302831,Libraccio,Libraccio,yes,9.1738053,45.4517365,015146,Milano,Lombardia
 node/13108707212,Libraccio,Libraccio,,9.1736867,45.451965,015146,Milano,Lombardia
-node/2104097151,Libraccio,,yes,9.185439,45.4943677,015146,Milano,Lombardia
-node/4496390360,Libraccio,,yes,9.2002982,45.4770914,015146,Milano,Lombardia
+node/4294302831,Libraccio,Libraccio,yes,9.1738053,45.4517365,015146,Milano,Lombardia
 node/4170004089,Libraccio,Libraccio,yes,9.1935289,45.4627655,015146,Milano,Lombardia
+node/2104097151,Libraccio,,yes,9.185439,45.4943677,015146,Milano,Lombardia
+node/1790677540,Libraccio,Libraccio,yes,9.167298,45.4452536,015146,Milano,Lombardia
+node/4496390360,Libraccio,,yes,9.2002982,45.4770914,015146,Milano,Lombardia
+node/13112546401,Libraccio,Libraccio,,9.2170571,45.4881048,015146,Milano,Lombardia
 node/2446726398,Libraccio,Libraccio,yes,9.1645476,45.5036679,015146,Milano,Lombardia
 node/7080187776,Libraccio,Libraccio,,9.2188248,45.4576818,015146,Milano,Lombardia
 node/11230010248,Libraccio,Libraccio,yes,9.1734027,45.4516442,015146,Milano,Lombardia
-node/1790677540,Libraccio,Libraccio,yes,9.167298,45.4452536,015146,Milano,Lombardia
 node/4294302830,Libraccio,Libraccio,yes,9.1736054,45.4517005,015146,Milano,Lombardia
-node/13112546401,Libraccio,Libraccio,,9.2170571,45.4881048,015146,Milano,Lombardia
 node/13392450986,Librairie WIlliam Crocodile,,,9.1373748,45.4752321,015146,Milano,Lombardia
 node/5643309278,Libreria Adelphi,,,9.1799182,45.4662253,015146,Milano,Lombardia
 node/9280537865,Libreria Alaska,,,9.1703477,45.5227128,015146,Milano,Lombardia
@@ -1193,16 +1237,16 @@ node/9795321130,Libreria Baravaj,,,9.1492685,45.5006419,015146,Milano,Lombardia
 node/13001316576,Libreria Bocca,,,9.1901354,45.4650984,015146,Milano,Lombardia
 node/4851406434,Libreria Celuc,,,9.1775376,45.4632648,015146,Milano,Lombardia
 node/12907891951,Libreria Centofiori,,,9.2165934,45.4686081,015146,Milano,Lombardia
+node/1721606904,Libreria Città Possibile,,,9.1757642,45.4598285,015146,Milano,Lombardia
 node/8867471386,Libreria Claudiana,,,9.1968387,45.461392,015146,Milano,Lombardia
 node/4756745040,Libreria Commerciale,,,9.1719465,45.4553484,015146,Milano,Lombardia
 node/1735769933,Libreria Cortina,,yes,9.225117,45.4764883,015146,Milano,Lombardia
 node/3991745677,Libreria Cortina,,,9.1937795,45.4604206,015146,Milano,Lombardia
 node/13545327339,Libreria Don Durito,,yes,9.1452675,45.4782539,015146,Milano,Lombardia
-node/479346089,Libreria Egea,,,9.189746,45.4509208,015146,Milano,Lombardia
+node/479346089,Libreria Egea,,,9.1898613,45.450908,015146,Milano,Lombardia
 node/4424656510,Libreria Emmedue,,,9.2099489,45.5174832,015146,Milano,Lombardia
 node/6763575195,Libreria Esoterica Ecumenica,,,9.1875657,45.4614785,015146,Milano,Lombardia
 node/7958865033,Libreria Evangelica,,,9.2209301,45.4905893,015146,Milano,Lombardia
-node/2409688070,Libreria Feltrinelli,,,9.1871354,45.4842566,015146,Milano,Lombardia
 node/2356406776,Libreria Giuffré,,,9.1943644,45.4625267,015146,Milano,Lombardia
 node/5486065950,Libreria Il Domani,,,9.1765505,45.4675769,015146,Milano,Lombardia
 node/7243592654,Libreria Il Trittico,,,9.1731796,45.462388,015146,Milano,Lombardia
@@ -1212,7 +1256,6 @@ node/7283489019,Libreria Menabò,,,9.1686789,45.4577461,015146,Milano,Lombardia
 node/2485511086,Libreria Parole e Pagine,,,9.1917245,45.4768538,015146,Milano,Lombardia
 node/13506936865,Libreria Partipilo,,,9.1467872,45.4579739,015146,Milano,Lombardia
 node/3446545599,Libreria Partipilo,,,9.2063768,45.477061,015146,Milano,Lombardia
-node/10269627209,Libreria Popolare,,,9.2074461,45.4787079,015146,Milano,Lombardia
 node/3106082751,Libreria Scientifica,,,9.1997612,45.4640968,015146,Milano,Lombardia
 node/9212265666,Libreria del Convegno,,,9.229945,45.4660142,015146,Milano,Lombardia
 node/2140392473,Libreria del Touring Club,,,9.1877823,45.4592163,015146,Milano,Lombardia
@@ -1226,18 +1269,19 @@ node/10081525707,Libri e fumetti,,,9.1777731,45.45859,015146,Milano,Lombardia
 node/5209880720,Librosteria,,,9.176977,45.4782279,015146,Milano,Lombardia
 node/5567294414,Linea d'Ombra,,,9.1718881,45.4577046,015146,Milano,Lombardia
 node/5569930021,Linea di confine,,,9.0891831,45.4621349,015146,Milano,Lombardia
+node/14231972774,L’échappée close,,,9.2224597,45.4901252,015146,Milano,Lombardia
 node/5695984800,Mamì Libri & Birra,,,9.2352332,45.471108,015146,Milano,Lombardia
 node/4600102606,MiCamera,,,9.1856355,45.4896941,015146,Milano,Lombardia
+node/2411123346,Mondadori,Mondadori,,9.188732,45.4636079,015146,Milano,Lombardia
 node/12431719123,Mondadori,Mondadori,,9.26503,45.5055114,015146,Milano,Lombardia
+node/3991745675,Mondadori,Mondadori,,9.1949258,45.4564031,015146,Milano,Lombardia
 node/13171437461,Mondadori,Mondadori,no,9.2124308,45.4842095,015146,Milano,Lombardia
 node/1932768256,Mondadori,Mondadori,,9.2376519,45.4856551,015146,Milano,Lombardia
-node/3991745675,Mondadori,Mondadori,,9.1949258,45.4564031,015146,Milano,Lombardia
-node/6186187777,Mondadori,Mondadori,,9.2092387,45.485787,015146,Milano,Lombardia
-node/2411123346,Mondadori,Mondadori,,9.188732,45.4636079,015146,Milano,Lombardia
 node/6910530506,Mondadori,Mondadori,,9.1796145,45.4490823,015146,Milano,Lombardia
-node/4339006285,Mondadori,,,9.2113756,45.4805621,015146,Milano,Lombardia
-node/12060634566,Mondadori Bookstore,,,9.098982,45.5131393,015146,Milano,Lombardia
+node/6186187777,Mondadori,Mondadori,,9.2092387,45.485787,015146,Milano,Lombardia
+node/4339006285,Mondadori,Mondadori,,9.2113756,45.4805621,015146,Milano,Lombardia
 node/12618281116,Mondadori Bookstore,,,9.1519934,45.466712,015146,Milano,Lombardia
+node/12060634566,Mondadori Bookstore,,,9.098982,45.5131393,015146,Milano,Lombardia
 node/9211797532,Monti in Città,,,9.2035899,45.4544347,015146,Milano,Lombardia
 node/10892257957,NOI,,,9.2172808,45.4925179,015146,Milano,Lombardia
 node/13359537301,Prospero's Books,,,9.175791,45.5051313,015146,Milano,Lombardia
@@ -1258,14 +1302,14 @@ node/4457565806,Tempo Ritrovato Libri,,,9.1836643,45.4726949,015146,Milano,Lomba
 node/11982427068,Ubik,Ubik,,9.1503129,45.4542529,015146,Milano,Lombardia
 node/10090637879,Verso,,,9.1808275,45.4572267,015146,Milano,Lombardia
 node/13140876642,Volumebk,,,9.1847611,45.4935785,015146,Milano,Lombardia
-node/2073347891,Waste of Time,,,9.2054514,45.4488586,015146,Milano,Lombardia
+node/2073347891,Waste of Time,,,9.2054197,45.4487944,015146,Milano,Lombardia
 node/2478217293,Zazà,,,9.2025891,45.4966199,015146,Milano,Lombardia
 node/7590305256,gogol&company,,,9.1507659,45.4497344,015146,Milano,Lombardia
 way/653403160,laFeltrinelli Village,laFeltrinelli,,9.1494528,45.5195044,015146,Milano,Lombardia
+node/9888148695,,,,9.1934466,45.4640575,015146,Milano,Lombardia
 node/5033959514,,,,9.1810177,45.464292,015146,Milano,Lombardia
 node/4164035213,,,,9.2035067,45.4527771,015146,Milano,Lombardia
 node/9234038004,,,,9.1572212,45.4417331,015146,Milano,Lombardia
-node/9888148695,,,,9.1934466,45.4640575,015146,Milano,Lombardia
 node/2488812955,Missaglia Libri,,,9.3402286,45.7072095,097049,Missaglia,Lombardia
 node/12766054740,Giunti al Punto,Giunti al Punto,,9.0480135,45.7865111,013154,Montano Lucino,Lombardia
 node/10178757645,Mondadori,Mondadori,,9.0743076,44.9988763,018095,Montebello della Battaglia,Lombardia
@@ -1273,8 +1317,8 @@ node/2218762528,,,,9.8014399,45.6709886,016139,Montello,Lombardia
 node/12581824474,Giunti Al Punto,,,9.2602977,45.601151,108033,Monza,Lombardia
 node/2448173939,Hemingway & Co.,,,9.2827351,45.5837834,108033,Monza,Lombardia
 node/2751468221,Korte's Comics,,,9.2841921,45.5865809,108033,Monza,Lombardia
-node/2359245885,Libraccio,,yes,9.2786224,45.5840424,108033,Monza,Lombardia
 node/2388841151,Libraccio,,yes,9.2696851,45.5789133,108033,Monza,Lombardia
+node/2359245885,Libraccio,,yes,9.2786224,45.5840424,108033,Monza,Lombardia
 node/2362304271,Libreria Duomo,,,9.2746351,45.5834052,108033,Monza,Lombardia
 node/3060976884,Libreria Istituti Nuovi,,,9.2658954,45.5808415,108033,Monza,Lombardia
 node/2381746578,Libreria dell'Arengario,,,9.2755794,45.5847199,108033,Monza,Lombardia
@@ -1295,7 +1339,7 @@ node/901146906,Novecento,,,9.88811,45.5925833,017133,Palazzolo sull'Oglio,Lombar
 node/6968592799,meme libri,,,8.9481791,45.5577222,015168,Parabiago,Lombardia
 node/10698237255,La Feltrinelli,La Feltrinelli,,9.1534646,45.1862691,018110,Pavia,Lombardia
 node/11736428163,Libreria il delfino,,,9.1537856,45.1841097,018110,Pavia,Lombardia
-node/9326687565,Giunti al Punto,Giunti al Punto,,9.2936526,45.4229016,015171,Peschiera Borromeo,Lombardia
+node/9326687565,Giunti al Punto,Giunti al Punto,,9.2897673,45.4223645,015171,Peschiera Borromeo,Lombardia
 node/2845419827,,,,9.8810296,45.8636578,016168,Ponte Nossa,Lombardia
 node/6117051544,,,,10.5099381,46.2602918,017148,Ponte di Legno,Lombardia
 node/6802069842,Il Parnaso libri e natura,,,9.6519464,45.7258087,016169,Ponteranica,Lombardia
@@ -1316,7 +1360,8 @@ node/13640776733,Kaioken,,,9.2879097,45.3972727,015195,San Giuliano Milanese,Lom
 node/5213235850,Libropoli,,,9.2822052,45.3959459,015195,San Giuliano Milanese,Lombardia
 node/763451669,Tuttolibri,,,10.2145985,45.4944197,017173,San Zeno Naviglio,Lombardia
 node/12850567726,Libreria Vittoria,,,9.4084635,45.2393816,098050,Sant'Angelo Lodigiano,Lombardia
-node/3226113972,Libraccio Saronno,Libraccio,,9.0325232,45.6262307,012119,Saronno,Lombardia
+node/3226113972,Libraccio Saronno,Libraccio,,9.0325239,45.6262537,012119,Saronno,Lombardia
+node/13951328671,Librerie Giunti al Punto,,,9.0339254,45.6257913,012119,Saronno,Lombardia
 node/1178990665,Mondadori,Mondadori,,9.0374927,45.6262392,012119,Saronno,Lombardia
 node/13848366766,Giunti al Punto,Giunti al Punto,,8.9774907,45.4843132,015204,Sedriano,Lombardia
 node/1430536413,Edicola,,,9.293298,45.4995382,015205,Segrate,Lombardia
@@ -1324,21 +1369,18 @@ node/5091201790,Area Libri,,,9.2035934,45.6500498,108039,Seregno,Lombardia
 node/4986334747,Libreria Pestuggia,,,9.2064169,45.6498506,108039,Seregno,Lombardia
 node/3541037431,Non solo libri,,,9.1971349,45.6561788,108039,Seregno,Lombardia
 node/5596403959,La Feltrinelli,La Feltrinelli,,9.2174832,45.528605,015209,Sesto San Giovanni,Lombardia
-node/3192301646,Libreria LUMI,,,9.2320626,45.521978,015209,Sesto San Giovanni,Lombardia
 node/3320678183,Libreria Presenza,,,9.2375045,45.5345568,015209,Sesto San Giovanni,Lombardia
 node/3949540266,Libreria Santelli,,,9.2378273,45.5371558,015209,Sesto San Giovanni,Lombardia
-node/3834922667,Libreria per ragazzi,,,9.2312501,45.5338126,015209,Sesto San Giovanni,Lombardia
-node/2891648612,Tarantola,,,9.2307978,45.5337547,015209,Sesto San Giovanni,Lombardia
 node/9540393519,Libreria Paolo VI,,,9.054427,45.4795238,015211,Settimo Milanese,Lombardia
-node/11920191398,Feltrinelli,,,8.724209,45.6472891,012123,Somma Lombardo,Lombardia
+node/11920191398,La Feltrinelli,La Feltrinelli,,8.724209,45.6472891,012123,Somma Lombardo,Lombardia
 node/2164026302,Libreria Mondadori,,,8.7073422,45.6836453,012123,Somma Lombardo,Lombardia
 node/5177042686,Il Faro,,,9.8751505,46.1697251,014061,Sondrio,Lombardia
 node/2575940000,Libreria Mondadori,,,9.8732646,46.1693307,014061,Sondrio,Lombardia
 node/2575939949,Libreria San Paolo,,,9.8760657,46.1708183,014061,Sondrio,Lombardia
-node/13716759289,,,,9.8713903,46.1720208,014061,Sondrio,Lombardia
-node/2575912490,,,,9.8690702,46.1673828,014061,Sondrio,Lombardia
-node/2575912484,,,,9.8734337,46.1709115,014061,Sondrio,Lombardia
 node/12471464819,,,,9.8707014,46.170554,014061,Sondrio,Lombardia
+node/13716759289,,,,9.8713903,46.1720208,014061,Sondrio,Lombardia
+node/2575912484,,,,9.8734337,46.1709115,014061,Sondrio,Lombardia
+node/2575912490,,,,9.8690702,46.1673828,014061,Sondrio,Lombardia
 node/2575955925,,,,9.8707339,46.1705382,014061,Sondrio,Lombardia
 node/6103271045,Mondadori,Mondadori,,9.8556602,45.2843316,019098,Soresina,Lombardia
 node/13645372945,Mondadori,Mondadori,,9.3002927,45.0760624,018153,Stradella,Lombardia
@@ -1347,21 +1389,23 @@ node/11143302682,Tiralistori,,,10.1731043,46.2160157,014066,Tirano,Lombardia
 node/11219411253,Libraccio,Libraccio,yes,8.9122852,45.6983389,012127,Tradate,Lombardia
 node/8118172435,Libreria San Carlo,,,8.9051498,45.7148004,012127,Tradate,Lombardia
 node/6855273192,Funside,Funside,no,9.5889455,45.5245458,016219,Treviglio,Lombardia
+node/13967319531,Libreria Fonte Viva,,,9.591208,45.5215503,016219,Treviglio,Lombardia
+node/13134669497,Libreria La storia,,,9.5936957,45.5204096,016219,Treviglio,Lombardia
 node/13168035865,Ronin - Il covo del samurai,,,9.5947058,45.5203854,016219,Treviglio,Lombardia
-node/10291746342,Ubik,Ubik,,9.5924404,45.5215948,016219,Treviglio,Lombardia
+node/10291746342,Ubik,Ubik,,9.5922656,45.5216315,016219,Treviglio,Lombardia
 node/8733594168,il Gabbiano,,no,9.5159212,45.6085554,015221,Trezzo sull'Adda,Lombardia
 way/1507818445,Casetta dei Libri,,,8.7934013,45.8597467,012133,Varese,Lombardia
 node/2160159994,Don Bosco,,,8.824435,45.8208766,012133,Varese,Lombardia
 node/1254449738,Il Libraccio,Il Libraccio,,8.8303242,45.8178157,012133,Varese,Lombardia
 node/2806066015,L'alchimista,,,8.828995,45.8207169,012133,Varese,Lombardia
 node/938109564,La Feltrinelli,La Feltrinelli,,8.8271283,45.8174905,012133,Varese,Lombardia
+node/12222221516,Libraccio,Libraccio,yes,8.7976382,45.833785,012133,Varese,Lombardia
 node/13784774501,Libreria degli Asinelli,,,8.8299313,45.815822,012133,Varese,Lombardia
 node/962401495,Mondadori,Mondadori,no,8.8317659,45.817449,012133,Varese,Lombardia
 node/1852852553,Touring Club,,,8.8255927,45.82006,012133,Varese,Lombardia
 node/12290391065,Ubik Varese,Ubik,,8.8260097,45.8185587,012133,Varese,Lombardia
 node/938109614,Varese Dischi,,,8.8279263,45.8168419,012133,Varese,Lombardia
-node/12222221516,,Libraccio,yes,8.7976382,45.833785,012133,Varese,Lombardia
-node/8293275868,Libreria San Giorgio e il drago,,,8.8990713,45.755139,012137,Venegono Superiore,Lombardia
+node/8293275868,Libreria San Giorgio e il Drago,,,8.8990713,45.755139,012137,Venegono Superiore,Lombardia
 node/3752867431,Tecnolibro,,,8.6962137,45.7222626,012138,Vergiate,Lombardia
 node/1883878346,,,,8.6893513,45.7478039,012138,Vergiate,Lombardia
 relation/10701737,Giunti al Punto,Giunti al Punto,,9.3712985,45.503635,015237,Vignate,Lombardia
@@ -1377,12 +1421,11 @@ node/10621052746,Acme Comics,,,13.5165315,43.6181818,042002,Ancona,Marche
 node/12401692627,Affinità Elettive,,,13.518865,43.614722,042002,Ancona,Marche
 node/11440067644,Clua,,,13.5169867,43.6198456,042002,Ancona,Marche
 node/4006513784,Gagliardini,Zanichelli,,13.5020835,43.5974394,042002,Ancona,Marche
+node/14070798926,Giuffrè,,,13.5156119,43.6181875,042002,Ancona,Marche
 node/6399647077,Giunti al Punto,Giunti al Punto,,13.5149496,43.5538012,042002,Ancona,Marche
 node/1643882770,La Feltrinelli,La Feltrinelli,,13.5114006,43.6184082,042002,Ancona,Marche
-node/4006513786,Ldn Libri Srl,,,13.5072926,43.5939662,042002,Ancona,Marche
 node/12318622159,Libreria Baldini,,,13.5076677,43.5723833,042002,Ancona,Marche
 node/5930272459,Libreria Fogola,,,13.5160059,43.6177016,042002,Ancona,Marche
-node/4340538433,Libreria Gulliver Mondadori,Mondadori,,13.511185,43.6187942,042002,Ancona,Marche
 node/620656459,Libreria Ragni,,,13.5065367,43.6041769,042002,Ancona,Marche
 node/11468998050,Libreria Sonnino,,yes,13.517835,43.61673,042002,Ancona,Marche
 node/4395473475,Libreria del benessere,,,13.5214889,43.6174024,042002,Ancona,Marche
@@ -1393,8 +1436,8 @@ node/12531398282,Mondadori,Mondadori,,13.7097222,42.8576255,044007,Ascoli Piceno
 node/7924866512,Mondadori,Mondadori,,13.6234811,42.8454191,044007,Ascoli Piceno,Marche
 node/627795339,Rinascita,,,13.5755795,42.8534739,044007,Ascoli Piceno,Marche
 node/1614693599,"Cartolibreria ""PassatoPresente""",,,13.2259506,43.1380277,043006,Caldarola,Marche
-node/12741748360,Mondadori,Mondadori,,13.5246878,43.5224995,042006,Camerano,Marche
 node/13362412686,Ignatius,,,13.0637792,43.1466867,043007,Camerino,Marche
+node/14352468009,Mary Lennox,,,13.3264769,43.6028344,042014,Chiaravalle,Marche
 node/11694719728,Mondadori,Mondadori,,13.3269955,43.5990328,042014,Chiaravalle,Marche
 node/11234075701,Motivi,,,13.3236576,43.6042939,042014,Chiaravalle,Marche
 way/1207229760,Giunti al Punto,Giunti al Punto,,13.7012236,43.2928795,043013,Civitanova Marche,Marche
@@ -1417,7 +1460,6 @@ node/7419310293,Stacciaminaccia,,,13.011699,43.8260305,041013,Fano,Marche
 node/12124767372,Mondadori,Mondadori,,13.717109,43.1620294,109006,Fermo,Marche
 node/4394956701,Libri fumetti usati,,,12.7528341,43.967716,041019,Gabicce Mare,Marche
 node/13196225139,Giunti Al Punto,Giunti al Punto,,13.2394288,43.5202095,042021,Jesi,Marche
-node/13198471829,Libreria Cattolica,,,13.2398953,43.5203288,042021,Jesi,Marche
 node/13196225138,Mondadori,Mondadori,,13.2395418,43.5202752,042021,Jesi,Marche
 node/5458552022,Casa Editrice ELI La Spiga,,,13.5814454,43.4298338,042022,Loreto,Marche
 node/7214620037,Libreria Santa Casa,,,13.6100726,43.4413113,042022,Loreto,Marche
@@ -1431,16 +1473,17 @@ node/1463829602,Jolly Libreria,,,13.4537453,43.2991429,043023,Macerata,Marche
 node/6896322177,La Feltrinelli,La Feltrinelli,,13.4529136,43.2999663,043023,Macerata,Marche
 node/4346998410,Tabaccheria cartoleria,,,13.4306141,43.2981392,043023,Macerata,Marche
 node/13662309199,libreria universitaria,,,13.4541136,43.3004994,043023,Macerata,Marche
-node/4976995921,Raffaello Editore,,,13.3050684,43.5844317,042030,Monte San Vito,Marche
+node/4976995921,Gruppo Editoriale Raffaello,,,13.3050684,43.5844317,042030,Monte San Vito,Marche
+node/14087177076,Music Performance,,,13.5897435,43.2707789,043033,Morrovalle,Marche
+node/7390775301,Sekai D. Manga,,,13.5820903,43.3151834,043033,Morrovalle,Marche
 node/1904010225,Guidarelli,,,12.8363331,43.5625599,041043,Pergola,Marche
 node/7439804884,Il Catalogo,,,12.9123534,43.9119016,041044,Pesaro,Marche
 node/13307230701,Librerie COOP,,,12.9109653,43.9085534,041044,Pesaro,Marche
-node/7439804880,Librerie.coop,,,12.9119101,43.9107118,041044,Pesaro,Marche
 node/7439804881,Mondadori,Mondadori,,12.9134785,43.9105688,041044,Pesaro,Marche
 node/7439804882,Nuova FIMlibro,,,12.9117485,43.9077901,041044,Pesaro,Marche
+node/14064550196,,,,13.4005231,43.5250554,042038,Polverigi,Marche
 node/11999170053,Libri D'aMare,,,13.6647747,43.4308133,043042,Porto Recanati,Marche
 node/11351376995,Giunti al Punto,Giunti al Punto,,13.7359778,43.2880771,109034,Porto Sant'Elpidio,Marche
-node/5497258373,Riganelli Libreria,,,13.5486974,43.4031694,043044,Recanati,Marche
 node/7877818516,Mondadori,Mondadori,,13.8829001,42.9519865,044066,San Benedetto del Tronto,Marche
 node/12323575194,Libreria Luciano Piermattei,,,12.8500214,43.4411308,042044,Sassoferrato,Marche
 node/13672963030,Giunti al Punto,Giunti al Punto,,13.2096414,43.709518,042045,Senigallia,Marche
@@ -1482,6 +1525,7 @@ node/2278916094,Alphabeta,,,8.2034484,44.9045807,005005,Asti,Piemonte
 node/12161999466,Giunti al Punto,Giunti al Punto,,8.2058133,44.8991231,005005,Asti,Piemonte
 node/1472011264,Goggia,,,8.2034136,44.8999244,005005,Asti,Piemonte
 node/1470051914,Il Pellicano Nuova Libreria Cattolica,,,8.200965,44.8994024,005005,Asti,Piemonte
+node/14352942240,Libraccio,Libraccio,,8.2074939,44.900989,005005,Asti,Piemonte
 node/13475701242,Libreria Pietre e armonia,,,8.2039795,44.8972858,005005,Asti,Piemonte
 node/5126001058,Marchia – Libreria Mondadori,,,8.2023318,44.8997461,005005,Asti,Piemonte
 node/4954937775,Mondadori,Mondadori,,8.2265719,44.9151118,005005,Asti,Piemonte
@@ -1504,7 +1548,7 @@ node/13245938011,Libreria Ubik,,,8.2799033,45.7145575,002016,Borgosesia,Piemonte
 node/4343767966,Book & Book,,,7.85,44.6974694,004029,Bra,Piemonte
 node/13414561338,Libreria Crocicchio,,,7.8532149,44.6944063,004029,Bra,Piemonte
 node/4343767867,Premiata Libreria Marconi,,,7.8517434,44.6967568,004029,Bra,Piemonte
-node/4588659442,Segnavia,,,7.3712315,44.5688798,004033,Brossasco,Piemonte
+node/14352129755,Segnavia - Porta di Valle,,,7.3712262,44.5688275,004033,Brossasco,Piemonte
 node/12850826801,Libreria Belleville,,,7.4651592,45.0202964,001038,Bruino,Piemonte
 node/7629363291,Mondadori Point,,,8.6999383,46.0623815,103017,Cannobio,Piemonte
 node/13047706801,Book Crossing punto,,,7.3963424,45.3444536,001054,Cantoira,Piemonte
@@ -1516,7 +1560,6 @@ node/1705891034,Labirinto,,,8.4539792,45.1368276,006039,Casale Monferrato,Piemon
 node/1725437368,Libreria Mondadori,,,8.4503647,45.1338254,006039,Casale Monferrato,Piemonte
 node/5406720757,Libro Idea,,,8.4498948,45.1367566,006039,Casale Monferrato,Piemonte
 node/5178942089,Giunti al Punto,Giunti al Punto,,7.6443343,45.1914584,001063,Caselle Torinese,Piemonte
-node/9167612870,Giunti al Punto,Giunti al Punto,,7.6437804,45.1913451,001063,Caselle Torinese,Piemonte
 node/3058069233,Libreria dell'Orco,,,7.2322116,45.4323778,001073,Ceresole Reale,Piemonte
 node/10212167476,Libreria della Torre,,,7.8237697,45.0132008,001078,Chieri,Piemonte
 node/1739758977,Libricadabra,,,7.8265874,45.0080773,001078,Chieri,Piemonte
@@ -1559,19 +1602,21 @@ node/5909599621,Libreria Paoline,,,8.6178927,45.446749,003106,Novara,Piemonte
 node/11934637476,Mondadori,Mondadori,,8.6003319,45.4466558,003106,Novara,Piemonte
 node/11018722295,Ubik,Ubik,,8.6199912,45.4467598,003106,Novara,Piemonte
 node/11018722276,starshop,,,8.6160274,45.4470219,003106,Novara,Piemonte
-node/5456602198,,,,8.6099151,45.4438264,003106,Novara,Piemonte
 node/12259589345,,,,8.6220591,45.4514731,003106,Novara,Piemonte
+node/5456602198,,,,8.6099151,45.4438264,003106,Novara,Piemonte
+node/1561814875,Libreria I Girasoli - Ubik Novi Ligure,Ubik,,8.7858294,44.7612438,006114,Novi Ligure,Piemonte
 node/465188373,,,,8.408781,45.8753482,103050,Omegna,Piemonte
 node/12127349197,Laboratorio Libri Usati,,,6.8338953,45.0327078,001175,Oulx,Piemonte
+node/13993680237,,,,8.6440636,44.6384057,006121,Ovada,Piemonte
 node/2077505643,Gianoglio,,,7.3293854,44.887692,001191,Pinerolo,Piemonte
 node/4498506409,Libreria Volare,,,7.3323836,44.8848861,001191,Pinerolo,Piemonte
 node/6929659172,Libreria 55,,,7.4637898,44.9900501,001194,Piossasco,Piemonte
-node/2966782754,,,,8.2121018,45.6753131,096050,Pray,Piemonte
 node/2966782526,,,,8.2097884,45.6754856,096050,Pray,Piemonte
+node/2966782754,,,,8.2121018,45.6753131,096050,Pray,Piemonte
 node/1988122294,Bomber Comics,,,7.7226656,45.3323079,001217,Rivarolo Canavese,Piemonte
 node/1962295959,Il Punto,,,7.7250121,45.3294065,001217,Rivarolo Canavese,Piemonte
 node/2940602732,Librerie Ubik,,,7.5165039,45.0714397,001219,Rivoli,Piemonte
-node/2940599538,Panassi,,,7.5158328,45.0710777,001219,Rivoli,Piemonte
+node/10300175025,Mondadori Bookstore Panassi Librerie,,,7.5199767,45.0718244,001219,Rivoli,Piemonte
 node/3437811254,Robe da Elfi,,,7.5347204,45.0723327,001219,Rivoli,Piemonte
 node/3217647226,Panassi,,,7.3590187,45.0995293,001255,Sant'Ambrogio di Torino,Piemonte
 node/5054438623,,,,8.4652418,46.1359104,103062,Santa Maria Maggiore,Piemonte
@@ -1579,11 +1624,11 @@ node/11700962147,Mondadori,Mondadori,,7.656245,44.646894,004215,Savigliano,Piemo
 node/13506992001,Libreria Alicante,,,7.7741891,45.1390396,001265,Settimo Torinese,Piemonte
 node/8757742817,Isola Bella BookShop,,,8.5266456,45.8948333,103064,Stresa,Piemonte
 node/4936500330,Leone,,,8.5397763,45.883638,103064,Stresa,Piemonte
-node/9081798448,,,,8.538673,45.910723,103064,Stresa,Piemonte
+node/9081798448,,,,8.5386408,45.9107174,103064,Stresa,Piemonte
 node/2903469874,Libreria Panassi,,,7.0491084,45.1375068,001270,Susa,Piemonte
 node/4443907290,Arethusa di caputo,,,7.6853817,45.0658392,001272,Torino,Piemonte
 node/12165781921,Asino d'Oro,,,7.6573895,45.0758522,001272,Torino,Piemonte
-node/4736054454,Bardotto,,,7.6912579,45.0663945,001272,Torino,Piemonte
+node/3342111100,Beethoven Haus,,,7.684071,45.0628323,001272,Torino,Piemonte
 node/3221869504,Belgravia,,,7.6404823,45.0690871,001272,Torino,Piemonte
 node/9482060600,Belleville Comics,,,7.6734384,45.0574748,001272,Torino,Piemonte
 node/13332635683,Binaria - Centro Commensale,,,7.6389539,45.0671008,001272,Torino,Piemonte
@@ -1613,17 +1658,17 @@ node/12165839582,Il Librificio,,,7.6514161,45.0772936,001272,Torino,Piemonte
 node/4083267692,Il Ponte sulla Dora,,,7.6947609,45.0749705,001272,Torino,Piemonte
 node/4734597632,La Bancarella Aeronautica,,,7.6254166,45.0724069,001272,Torino,Piemonte
 node/4086221762,La Bussola Sas Di Carretta Mauro & C.,,,7.687926,45.0697565,001272,Torino,Piemonte
-node/11402841227,La Feltrinelli,La Feltrinelli,,7.6785851,45.0615305,001272,Torino,Piemonte
-node/13431374955,La Feltrinelli,La Feltrinelli,,7.6665393,45.0334628,001272,Torino,Piemonte
 node/10271190536,La Feltrinelli,La Feltrinelli,,7.6867795,45.0698018,001272,Torino,Piemonte
 node/2018127843,La Feltrinelli,La Feltrinelli,,7.6820146,45.0662462,001272,Torino,Piemonte
+node/11402841227,La Feltrinelli,La Feltrinelli,,7.6785851,45.0615305,001272,Torino,Piemonte
+node/13431374955,La Feltrinelli,La Feltrinelli,,7.6665393,45.0334628,001272,Torino,Piemonte
 node/10286321942,La Gang del Pensiero,,,7.6252525,45.0772932,001272,Torino,Piemonte
 node/13186221250,La Libreria dei Ragazzi,,,7.6763559,45.071669,001272,Torino,Piemonte
 node/4734923097,La ciurma,,,7.6489868,45.0496763,001272,Torino,Piemonte
 node/6813785882,La farfalla di Snipe,,,7.697652,45.0681013,001272,Torino,Piemonte
 node/5387299726,Levrotto & Bella,,,7.65918,45.060638,001272,Torino,Piemonte
-node/11020032854,Libraccio,Libraccio,,7.6809621,45.0690349,001272,Torino,Piemonte
 node/12995552841,Libraccio,Libraccio,,7.6466809,45.0645522,001272,Torino,Piemonte
+node/11020032854,Libraccio,Libraccio,,7.6809621,45.0690349,001272,Torino,Piemonte
 node/11280677238,Libraccio,Libraccio,,7.676053,45.0454483,001272,Torino,Piemonte
 node/6851337785,Libreria Antiquaria,,,7.6878954,45.0698404,001272,Torino,Piemonte
 node/8909017817,Libreria Antiquaria Pregliasco,,,7.6898356,45.0672513,001272,Torino,Piemonte
@@ -1640,7 +1685,7 @@ node/2020779106,Libreria Dante Alighieri,,,7.6804234,45.0642104,001272,Torino,Pi
 node/7685944985,Libreria Eleste,,,7.6547074,45.0240005,001272,Torino,Piemonte
 node/2068581631,Libreria Fontana,,,7.6794092,45.0707912,001272,Torino,Piemonte
 node/3355745053,Libreria Golem,,,7.69433,45.0721865,001272,Torino,Piemonte
-node/3757077077,Libreria La Montagna,,,7.6749931,45.0595769,001272,Torino,Piemonte
+node/3757077077,Libreria La Montagna,,,7.6747053,45.0593358,001272,Torino,Piemonte
 node/9694330265,Libreria Maramay,,,7.6403542,45.0239905,001272,Torino,Piemonte
 node/13374144560,Libreria Palazzo di Giustizia,,,7.655514,45.0725786,001272,Torino,Piemonte
 node/2282435632,Libreria Paoline,,,7.6763352,45.0656837,001272,Torino,Piemonte
@@ -1664,6 +1709,7 @@ way/799504859,Luna'sTorta,,,7.677595,45.0523234,001272,Torino,Piemonte
 node/3051586633,Luxemburg - Libreria Internazionale,,,7.6862459,45.0692663,001272,Torino,Piemonte
 node/12165839576,Mondadori,Mondadori,,7.652868,45.0774124,001272,Torino,Piemonte
 node/13602544254,Mondadori,Mondadori,,7.6735296,45.0905012,001272,Torino,Piemonte
+node/2068316268,Mondadori,Mondadori,,7.6841413,45.0705721,001272,Torino,Piemonte
 node/13790344564,Mondadori,Mondadori,,7.7168406,45.1189377,001272,Torino,Piemonte
 node/4734603324,Mondadori Bookstore,,,7.6505707,45.0639862,001272,Torino,Piemonte
 node/9307355181,Nora Book & Coffee,,,7.6796418,45.075859,001272,Torino,Piemonte
@@ -1673,15 +1719,16 @@ node/10879183731,Pirola,,,7.6698302,45.0715482,001272,Torino,Piemonte
 node/12165781945,Pressato,,,7.6813414,45.0749531,001272,Torino,Piemonte
 node/4735800230,Psiche,,,7.6782537,45.0512768,001272,Torino,Piemonte
 node/12974289002,San Paolo,,,7.6769612,45.0746825,001272,Torino,Piemonte
-node/3741441915,Setsu-bun,,,7.6696145,45.0732631,001272,Torino,Piemonte
+node/14213880514,Sancho Panza (Bookbox),,,7.6239944,45.0378247,001272,Torino,Piemonte
+node/3741441915,Setsu-bun,,,7.6697398,45.0732734,001272,Torino,Piemonte
 node/11888585008,Simone,,,7.6610826,45.0712828,001272,Torino,Piemonte
 node/2068273497,Touring club italiano,,,7.6806042,45.0720661,001272,Torino,Piemonte
 node/3440598130,Trebisonda,,,7.6807414,45.05859,001272,Torino,Piemonte
 node/13446484914,Trouvaille,,,7.6826694,45.0712095,001272,Torino,Piemonte
 node/10846172543,Ubik,Ubik,,7.6754417,45.074609,001272,Torino,Piemonte
-node/10237531609,,,yes,7.6401846,45.0226324,001272,Torino,Piemonte
 node/1835607799,Claudiana,,,7.2244577,44.8209972,001275,Torre Pellice,Piemonte
 node/10617411545,Giunti al Punto,Giunti al Punto,,8.8793041,44.9068237,006174,Tortona,Piemonte
+node/14022160410,San Marziano,,,8.8648777,44.8987662,006174,Tortona,Piemonte
 node/12726046154,,,,8.8628715,44.8945017,006174,Tortona,Piemonte
 node/11379407445,Libreria Mondadori,,,8.744984,45.4371968,003149,Trecate,Piemonte
 node/13053109901,Centro libri,,,8.2520601,45.8158289,002156,Varallo,Piemonte
@@ -1697,7 +1744,6 @@ node/1650264657,Libreria Giovannacci,,,8.4218414,45.3248508,002158,Vercelli,Piem
 node/2429524358,Libreria Sant'Andrea,,,8.4196641,45.3280439,002158,Vercelli,Piemonte
 node/7130955573,Libreria dello Spirito,,,8.42414,45.3260984,002158,Vercelli,Piemonte
 node/2429524294,Mondadori,Mondadori,,8.422712,45.3249668,002158,Vercelli,Piemonte
-node/11016225959,Sanfymania,,,8.4158317,45.3186018,002158,Vercelli,Piemonte
 node/11195045306,"Studio Bibliografico ""Il piacere e il dovere""",,,8.4172978,45.3229724,002158,Vercelli,Piemonte
 node/13151839249,nuinui bookshop,,,8.4268916,45.319962,002158,Vercelli,Piemonte
 node/7792521139,Mondadori,Mondadori,,8.4587865,45.4677574,003159,Vicolungo,Piemonte
@@ -1709,8 +1755,8 @@ node/11969004086,Athena,,yes,16.8666729,41.1233174,072006,Bari,Puglia
 node/12765577143,Erica e le Storte Storie,,,16.7539957,41.1613914,072006,Bari,Puglia
 node/11950373970,Fumettolandia,,,16.8669371,41.1226175,072006,Bari,Puglia
 node/2660984262,Kurama Shop,,yes,16.876167,41.1123548,072006,Bari,Puglia
-node/11187718881,La Feltrinelli,La Feltrinelli,,16.8283859,41.0985024,072006,Bari,Puglia
 node/4407114789,La Feltrinelli,La Feltrinelli,,16.8712829,41.1225422,072006,Bari,Puglia
+node/11187718881,La Feltrinelli,La Feltrinelli,,16.8283859,41.0985024,072006,Bari,Puglia
 node/12785366300,La Libreria,,,16.7491669,41.1635518,072006,Bari,Puglia
 node/12766358402,Libreria 101,,,16.8671358,41.1227851,072006,Bari,Puglia
 node/1143445514,Libreria Cacucci,,,16.867476,41.1213311,072006,Bari,Puglia
@@ -1722,8 +1768,8 @@ node/3899019165,Libreria Roma,,,16.8702677,41.1192346,072006,Bari,Puglia
 way/418005421,Libreria Universitaria,,,16.8805628,41.1077307,072006,Bari,Puglia
 node/3105981708,Libri & Libri,,only,16.8696165,41.1212935,072006,Bari,Puglia
 node/11833907099,Mondadori,Mondadori,,16.868439,41.1197063,072006,Bari,Puglia
-node/1762937644,Neverland,,,16.8729079,41.1132206,072006,Bari,Puglia
 node/11303008010,Neverland,,,16.8689777,41.1187481,072006,Bari,Puglia
+node/1762937644,Neverland,,,16.8729079,41.1132206,072006,Bari,Puglia
 node/13065327757,Piccinni 100,,,16.8678568,41.1251486,072006,Bari,Puglia
 node/6409212421,Prinz Zaum,,,16.8758862,41.1216486,072006,Bari,Puglia
 node/13319056767,San Paolo,,,16.867887,41.1213524,072006,Bari,Puglia
@@ -1745,8 +1791,8 @@ node/12131010610,Libreria Raffaello,,yes,16.6898871,41.1085606,072011,Bitonto,Pu
 node/12182246932,Libreria del Teatro,,yes,16.6920129,41.106467,072011,Bitonto,Puglia
 node/11081503577,Cartolibreria Sciarnamei,,,17.9383655,40.6380384,074001,Brindisi,Puglia
 node/11081503573,Centro Libri,,,17.9339534,40.6378082,074001,Brindisi,Puglia
-node/11378022882,Giunti al Punto,Giunti al Punto,,17.9017672,40.6185538,074001,Brindisi,Puglia
 node/9609261811,Giunti al Punto,Giunti al Punto,,17.9464788,40.6375703,074001,Brindisi,Puglia
+node/11378022882,Giunti al Punto,Giunti al Punto,,17.9017672,40.6185538,074001,Brindisi,Puglia
 node/6088245385,La Feltrinelli,La Feltrinelli,,17.9415745,40.6351468,074001,Brindisi,Puglia
 node/6090482217,Libreria Indipendenza,,,17.9411925,40.6336338,074001,Brindisi,Puglia
 node/6127105772,Libreria Paoline,,,17.9333916,40.6299985,074001,Brindisi,Puglia
@@ -1762,6 +1808,7 @@ node/3686164292,Libreria Dante,,,15.5458242,41.4631653,071024,Foggia,Puglia
 node/2134710130,Maggioli Point,,,15.5415488,41.4591291,071024,Foggia,Puglia
 node/2134546432,Simone,,,15.5558195,41.4589631,071024,Foggia,Puglia
 node/9871768986,Ubik,Ubik,,15.5510718,41.4620492,071024,Foggia,Puglia
+node/14112207224,La Francavillese,,,17.5816806,40.5307875,074008,Francavilla Fontana,Puglia
 node/12531943237,Mondadori,Mondadori,,17.5834657,40.5265219,074008,Francavilla Fontana,Puglia
 node/7837346385,Fiordilibro,,,18.1707002,40.173841,075029,Galatina,Puglia
 node/2547630194,Il Cantastorie,,,18.1671732,40.1731189,075029,Galatina,Puglia
@@ -1784,19 +1831,27 @@ node/4157038489,Libreria Pensa,,,18.1734975,40.3497164,075035,Lecce,Puglia
 node/12706383921,Libreria del Sole,,,18.1716871,40.3542194,075035,Lecce,Puglia
 node/4232108505,Mondadori Bookstore,,,18.1767726,40.3523576,075035,Lecce,Puglia
 node/6077388786,Mondi Sommersi,,,18.176825,40.3519534,075035,Lecce,Puglia
+node/14420467059,Semi Minimi,,,18.1765513,40.3597614,075035,Lecce,Puglia
 node/12989372568,L'Approdo,,,17.331271,40.7535343,072025,Locorotondo,Puglia
 node/10043281987,Libreria L'Angolo Retto,,yes,17.3287471,40.7533774,072025,Locorotondo,Puglia
+way/423985205,Libreria Caforio,Ubik,,17.6322068,40.3902679,073012,Manduria,Puglia
+node/14322886557,Libreria Caforio,,,17.6286044,40.3991478,073012,Manduria,Puglia
+node/14089888649,Mondadori,Mondadori,,17.6329909,40.3996858,073012,Manduria,Puglia
+node/14065933401,Il Covo del Nerd - Manfredonia,,,15.9150055,41.6263402,071029,Manfredonia,Puglia
 node/13227153301,Mondadori Bookstore,,,17.3424315,40.703,073013,Martina Franca,Puglia
 node/592016540,Storie in Corso,,,17.3394707,40.7030385,073013,Martina Franca,Puglia
+way/423786279,Mezzabotta,,,17.5643402,40.298723,073014,Maruggio,Puglia
 node/10186670301,Giunti al Punto,Giunti al Punto,,17.8359407,40.580606,074010,Mesagne,Puglia
 node/6708299087,Libreria Lettera 22,,,17.8078899,40.5602435,074010,Mesagne,Puglia
 node/11476409163,Giunti al Punto,Giunti al Punto,,16.5530717,41.2060502,072029,Molfetta,Puglia
-node/12059848069,Mondadori Bookstore,,,17.2969264,40.9513433,072030,Monopoli,Puglia
+node/14023933794,,,,16.5479269,41.2152048,072029,Molfetta,Puglia
+node/12059848069,Mondadori,Mondadori,,17.2970494,40.951384,072030,Monopoli,Puglia
 node/12053027569,Shinigami Starship - Fumetti,,,17.2980746,40.9502759,072030,Monopoli,Puglia
 node/10301938833,Mondadori Point,,,18.0327544,40.1800616,075052,Nardò,Puglia
+node/13920680902,Bottega del Libro,,,17.5779831,40.7322775,074012,Ostuni,Puglia
 node/4248769716,Mondadori,Mondadori,,17.578169,40.7261353,074012,Ostuni,Puglia
-node/11083929437,,,,17.5777897,40.7325726,074012,Ostuni,Puglia
 way/904015031,Librelanda,,,18.0895023,39.9609121,075063,Racale,Puglia
+node/14421968109,Odusia Libreria & Giocattoleria,,,17.0068355,41.0061015,072037,Rutigliano,Puglia
 node/597397194,Libreria Agorà,,,16.4877856,41.1159296,072038,Ruvo di Puglia,Puglia
 node/6049526625,Libreria Padre Pio,,,15.7062435,41.7075959,071046,San Giovanni Rotondo,Puglia
 node/6482957537,S. Maria delle Grazie,,,15.7083373,41.7080531,071046,San Giovanni Rotondo,Puglia
@@ -1808,11 +1863,13 @@ node/9729944518,Libriamo,,,16.7537007,40.7947733,072041,Santeramo in Colle,Pugli
 node/9860268895,Giunti al Punto,Giunti al Punto,,17.2920482,40.5167754,073027,Taranto,Puglia
 node/11314835688,Giurare Francis Lefebvre,,,17.2424049,40.4691373,073027,Taranto,Puglia
 node/12020070141,La Feltrinelli,La Feltrinelli,,17.245538,40.4709151,073027,Taranto,Puglia
-node/6475242284,Liberia Mondadori,,,17.2409435,40.4711244,073027,Taranto,Puglia
+node/6475242284,Libreria Mondadori,Mondadori,,17.2409435,40.4711244,073027,Taranto,Puglia
 node/11346452092,Mandese,,,17.2413324,40.4714813,073027,Taranto,Puglia
 node/9860173621,Mondadori,Mondadori,,17.3004283,40.4603997,073027,Taranto,Puglia
-node/11114612927,Ubik,,,17.2456845,40.4715815,073027,Taranto,Puglia
-node/13391627895,Djeco,Mondadori,,16.5506199,41.1301067,072043,Terlizzi,Puglia
+node/11114612927,Ubik,Ubik,,17.2456845,40.4715815,073027,Taranto,Puglia
+node/14165147753,Libreria Antica Roma,,,18.087242,39.9820965,075085,Taviano,Puglia
+node/13391627895,Mondadori,Mondadori,,16.5506196,41.1301038,072043,Terlizzi,Puglia
+node/14049634460,Studio bibliografico Idrometra,,,16.5399895,41.1304134,072043,Terlizzi,Puglia
 node/13378899755,Un panda sulla Luna,,,16.5424315,41.1288841,072043,Terlizzi,Puglia
 node/4248717759,La bottega dei Miracoli,,,15.2929316,41.6884746,071056,Torremaggiore,Puglia
 node/12549038065,Mondadori,Mondadori,,16.4228101,41.2749429,110009,Trani,Puglia
@@ -1820,6 +1877,7 @@ node/3182576987,Il Mondo di Fanny,,,18.0716676,40.4053288,075087,Trepuzzi,Puglia
 node/11429183394,Logos,,,18.3528124,39.9302928,075088,Tricase,Puglia
 node/11200126315,Mondadori,Mondadori,,18.3601331,39.9299149,075088,Tricase,Puglia
 way/1223788152,Giunti al Punto,Giunti al Punto,,16.9465025,41.0832701,072046,Triggiano,Puglia
+node/14131207366,Cyrano,,,8.2959789,40.6306979,112001,Alghero,Sardegna
 node/11241167238,Il Labirinto,,,8.3143074,40.556783,112001,Alghero,Sardegna
 node/4473484699,Libreria Vademecum,,yes,8.3135662,40.5574522,112001,Alghero,Sardegna
 node/2857308205,Libreria-Vineria Cirano,,,8.3160493,40.5588771,112001,Alghero,Sardegna
@@ -1827,36 +1885,41 @@ node/12250223276,Bookshop di Su Nuraxi,,no,8.9926776,39.7054068,117002,Barumini,
 node/4508882840,L'Arcobaleno,,,9.6643347,40.0308029,116003,Baunei,Sardegna
 node/5119620221,,,,9.6872464,39.9879585,116003,Baunei,Sardegna
 node/1723370207,Libreria Amadori,,,9.7007226,40.707914,113009,Budoni,Sardegna
+node/14157682506,A tutto volume,,yes,9.125035,39.2254613,118006,Cagliari,Sardegna
 node/4229630162,Cocco Libreria,,,9.1156952,39.2158767,118006,Cagliari,Sardegna
 node/8277757427,Dessì Cartoleria Libreria,,,9.1248147,39.2195315,118006,Cagliari,Sardegna
 node/12441497099,Games Academy,,,9.1225154,39.2174367,118006,Cagliari,Sardegna
-node/4228964323,Giunti al Punto,Giunti al Punto,,9.1193938,39.2170451,118006,Cagliari,Sardegna
 node/10794982652,Giunti al Punto,Giunti al Punto,,9.0920144,39.2312141,118006,Cagliari,Sardegna
+node/4228964323,Giunti al Punto,Giunti al Punto,,9.1193938,39.2170451,118006,Cagliari,Sardegna
 node/12478371432,Hobby,,yes,9.1253792,39.2180394,118006,Cagliari,Sardegna
-node/11175496105,La Feltrinelli,La Feltrinelli,,9.1148387,39.2126829,118006,Cagliari,Sardegna
-node/4229609197,La Feltrinelli,La Feltrinelli,,9.1133153,39.2136004,118006,Cagliari,Sardegna
 node/4229029104,La Feltrinelli,La Feltrinelli,,9.1229351,39.2197778,118006,Cagliari,Sardegna
+node/4229609197,La Feltrinelli,La Feltrinelli,,9.1133153,39.2136004,118006,Cagliari,Sardegna
+node/11175496105,La Feltrinelli,La Feltrinelli,,9.1148387,39.2126829,118006,Cagliari,Sardegna
 node/11171381746,La bottega dello studente,,,9.1140232,39.2156682,118006,Cagliari,Sardegna
 node/4099962529,Libreria Il Bastione,,,9.1164588,39.2154842,118006,Cagliari,Sardegna
+node/4229512769,Libreria Murru,,yes,9.1284955,39.2257996,118006,Cagliari,Sardegna
 node/8277757428,Libreria Muscas,,,9.1216738,39.2177757,118006,Cagliari,Sardegna
+node/14296298311,Libreria Paoline,,,9.1182212,39.2161303,118006,Cagliari,Sardegna
 node/12652837502,Libreria Tiziano,,,9.1243638,39.2224828,118006,Cagliari,Sardegna
 node/4229019654,Libreria Ubik,,,9.121154,39.2175191,118006,Cagliari,Sardegna
 node/4449240591,Libreria Universitaria Bonilli,,,9.111911,39.2194608,118006,Cagliari,Sardegna
 node/4229623504,Loriga Fumetti,,,9.1215976,39.2196866,118006,Cagliari,Sardegna
 node/11171806948,Mieleamaro,,,9.1138671,39.2167324,118006,Cagliari,Sardegna
 node/13050046258,Mondadori,Mondadori,,9.1139377,39.2166848,118006,Cagliari,Sardegna
-node/4229005318,Mondadori,Mondadori,,9.1101337,39.2185612,118006,Cagliari,Sardegna
 node/4229013524,Mondadori,Mondadori,,9.1225311,39.2188448,118006,Cagliari,Sardegna
 node/4229030430,Mondadori,,,9.1009806,39.2372488,118006,Cagliari,Sardegna
+node/4229005318,Mondadori,Mondadori,,9.1101337,39.2185612,118006,Cagliari,Sardegna
 node/4100072905,Succa,,,9.1220904,39.2161028,118006,Cagliari,Sardegna
 node/13563581101,Tuttestorie libreria per ragazzi,,,9.1200573,39.2177446,118006,Cagliari,Sardegna
+node/13998498721,Mondadori,Mondadori,,8.712845,40.9137737,112016,Castelsardo,Sardegna
 node/2093909148,Cartotecnos,,,9.227297,40.0086808,114010,Desulo,Sardegna
 node/2256258346,Bluoffice,,,9.5848631,40.28975,114011,Dorgali,Sardegna
+node/14065988914,Mondadori,Mondadori,,9.0647325,39.2583356,118014,Elmas,Sardegna
 node/4447667923,Libreria,,,8.5338987,39.3138173,119009,Iglesias,Sardegna
 node/11431701367,Mondadori,Mondadori,,9.1081265,39.7409347,118024,Isili,Sardegna
 node/11428497064,Nuova Godot Caffè Letterario,,,9.1075314,39.7432561,118024,Isili,Sardegna
-node/1653751575,,,,8.7759105,40.267701,114023,Macomer,Sardegna
 node/1653820516,,,,8.7727039,40.2587812,114023,Macomer,Sardegna
+node/1653751575,,,,8.7759105,40.267701,114023,Macomer,Sardegna
 node/2517885034,,,,9.2837219,40.2141611,114024,Mamoiada,Sardegna
 node/2134160052,,,,8.6386225,39.7508176,115030,Marrubiu,Sardegna
 node/2614774722,,,,8.7751317,39.6818931,115035,Mogoro,Sardegna
@@ -1864,6 +1927,7 @@ node/4207259072,Libreria Novecento,,,9.3320012,40.3192646,114027,Nuoro,Sardegna
 node/4207372225,MieleAmaro Libri&Musica,,,9.3341468,40.3212887,114027,Nuoro,Sardegna
 node/4207320324,edicolè,Mondadori,,9.3191151,40.3194353,114027,Nuoro,Sardegna
 node/13169221601,Giunti al Punta Librerie,,,9.5013057,40.9237882,113017,Olbia,Sardegna
+node/13976088984,La Feltrinelli,La Feltrinelli,,9.5151212,40.9025174,113017,Olbia,Sardegna
 node/1780109641,,,,9.3494785,40.2063275,114035,Orgosolo,Sardegna
 relation/7621404,Giunti al Punto,Giunti al Punto,,8.5854622,39.9158211,115045,Oristano,Sardegna
 node/3275220579,Libreria Canu,,,8.5908678,39.9051641,115045,Oristano,Sardegna
@@ -1881,15 +1945,18 @@ node/4489078533,Mondadori point,,,8.4505655,39.0699176,119020,Sant'Antioco,Sarde
 node/535066217,Cartolibreria Roggero,,,9.1901279,41.2419186,113022,Santa Teresa Gallura,Sardegna
 node/6955933128,,,,8.8226511,39.6111151,117016,Sardara,Sardegna
 node/13379167134,Biblia,,yes,8.5600311,40.7210919,112050,Sassari,Sardegna
+node/13984187882,Giunti al Punto,Giunti al Punto,,8.5626602,40.7248749,112050,Sassari,Sardegna
 node/2274981828,Koinè,Ubik,,8.5699587,40.7194173,112050,Sassari,Sardegna
 node/5792742285,Messaggerie Sarde,,,8.5623216,40.7264614,112050,Sassari,Sardegna
 node/8118353738,Mondadori,Mondadori,,8.5622452,40.7269293,112050,Sassari,Sardegna
 node/4469771187,Nerd y Caffè,,,8.5671425,40.7234904,112050,Sassari,Sardegna
-node/2862577916,Terre di confine,,,8.5676325,40.717832,112050,Sassari,Sardegna
-node/10239868170,Mondadori,Mondadori,,9.0663264,39.3039325,118053,Sestu,Sardegna
+node/13989848639,Terre di confine,,,8.5675738,40.7177876,112050,Sassari,Sardegna
+node/14235546394,OnGames,,,9.1699127,39.2536305,118048,Selargius,Sardegna
+node/10239868170,MA Bookstore,Mondadori,,9.0663264,39.3039325,118053,Sestu,Sardegna
 node/6620834485,,,,9.0925716,39.2990692,118053,Sestu,Sardegna
 node/7674340320,Libreria,,,9.7489275,40.6078253,114048,Siniscola,Sardegna
 node/1609792222,,,,9.7769256,40.5809752,114048,Siniscola,Sardegna
+node/4485121703,libreria bardamù - ubik,,,9.1039226,40.9029229,113025,Tempio Pausania,Sardegna
 node/4394929593,Libreria del Corso,,,9.6591197,39.9261714,116017,Tortolì,Sardegna
 node/4497986664,Libreria Hemingway,,,9.5202015,39.1423905,118070,Villasimius,Sardegna
 node/11697309227,Libreria Ubik,,,15.1677409,37.6188735,087004,Acireale,Sicilia
@@ -1899,14 +1966,15 @@ node/11640093807,Libreria L'Isola Che C'È,,,14.8327035,37.6612683,087006,Adrano
 node/11158785003,Cartolibreria Tuttolomondo,,,13.5822907,37.32019,084001,Agrigento,Sicilia
 node/11482488142,Giunti al Punto,Giunti al Punto,,13.5545205,37.2991481,084001,Agrigento,Sicilia
 node/13432908437,Il mercante di libri,,,13.5830803,37.3104791,084001,Agrigento,Sicilia
+node/11875182942,Libreria Open Book,,,15.2192147,37.2305206,089001,Augusta,Sicilia
 node/12294141327,Mondadori Bookstore,Mondadori,,15.2204438,37.2284709,089001,Augusta,Sicilia
 node/12073704465,Giunti al Punto,Giunti al Punto,,15.1178098,36.9017718,089002,Avola,Sicilia
 node/5959839626,Mondadori Bookstore,Mondadori,,15.1388079,36.9102571,089002,Avola,Sicilia
 node/7369356828,Books libreria,,,13.5112191,38.0786927,082006,Bagheria,Sicilia
 node/2405976297,Libreria 95,,,13.5005665,38.0835402,082006,Bagheria,Sicilia
 node/13727272183,Mondadori,Mondadori,,13.5055594,38.0866701,082006,Bagheria,Sicilia
-node/1871572734,,,,13.5126755,38.0795451,082006,Bagheria,Sicilia
 node/7449661074,,,,13.5171381,38.0796261,082006,Bagheria,Sicilia
+node/1871572734,,,,13.5126755,38.0795451,082006,Bagheria,Sicilia
 node/5276941878,Giannetto,,,15.2141745,38.1494918,083005,Barcellona Pozzo di Gotto,Sicilia
 node/5691212476,Guntenberg,,,15.2146103,38.1462744,083005,Barcellona Pozzo di Gotto,Sicilia
 node/10309751561,Libreria Dovilio,,,14.5238681,37.2225138,087011,Caltagirone,Sicilia
@@ -1928,7 +1996,7 @@ node/8957972932,I Collezionisti del Fumetto,,,15.080175,37.5162713,087015,Catani
 node/8927051436,La Feltrinelli,La Feltrinelli,,15.0848145,37.5126338,087015,Catania,Sicilia
 node/8349857982,La Goliardica,,,15.0804251,37.5105549,087015,Catania,Sicilia
 node/12376096702,Legatoria Prampolini,,,15.0810953,37.5019983,087015,Catania,Sicilia
-node/8988402963,Libreria Culc,,,15.0893033,37.5163936,087015,Catania,Sicilia
+node/8988402963,Libreria Culc,,yes,15.0893033,37.5163936,087015,Catania,Sicilia
 node/5628772580,Libreria Editrice Torre,,,15.0840167,37.506471,087015,Catania,Sicilia
 node/6465323726,Libreria Fenice,,yes,15.0817735,37.5011054,087015,Catania,Sicilia
 node/8927051455,Libreria Lapaglia,,,15.0841807,37.5153278,087015,Catania,Sicilia
@@ -1936,9 +2004,9 @@ node/8997248710,Libreria Torre,,,15.0793549,37.5090078,087015,Catania,Sicilia
 node/9005475906,Libreria Vicolo Stretto,,,15.086493,37.5105524,087015,Catania,Sicilia
 node/8957972997,Libreria dello Studente 2,,,15.0672005,37.5337369,087015,Catania,Sicilia
 node/9480888421,Lunaria,,,15.0844885,37.5002561,087015,Catania,Sicilia
-node/8731422738,Mondadori,Mondadori,,15.0859438,37.5080245,087015,Catania,Sicilia
-node/8766158727,Mondadori,Mondadori,,15.0889132,37.5061961,087015,Catania,Sicilia
 node/8927051444,Mondadori,Mondadori,,15.0835475,37.5134295,087015,Catania,Sicilia
+node/8766158727,Mondadori,Mondadori,,15.0889132,37.5061961,087015,Catania,Sicilia
+node/8731422738,Mondadori,Mondadori,,15.0859438,37.5080245,087015,Catania,Sicilia
 node/8398485285,Olimpya,,,15.0888504,37.5169688,087015,Catania,Sicilia
 node/13282653320,San Paolo,,,15.0883299,37.5029533,087015,Catania,Sicilia
 node/13039147158,Misuraca,,,14.0217177,38.0363042,082027,Cefalù,Sicilia
@@ -1950,12 +2018,13 @@ node/1661102689,La bottega del libro,,,12.589328,38.036708,081008,Erice,Sicilia
 node/6515530332,Cartolibreria Quaranta,,,13.6558845,37.3077489,084017,Favara,Sicilia
 node/5265782556,Libreria Pirola Maggioli di Tedesco Francesca-Affiliato Buffetti,,,13.6621837,37.3138054,084017,Favara,Sicilia
 node/5488737645,Mondadori Store,,,14.2495252,37.0663741,085007,Gela,Sicilia
+node/14079061607,Libreria Del Corso,,,15.1865273,37.727466,087017,Giarre,Sicilia
 node/11513850150,Mondadori,Mondadori,,15.1843885,37.726446,087017,Giarre,Sicilia
 node/11496931435,Funside,Funside,,15.0696988,37.5511365,087019,Gravina di Catania,Sicilia
 node/11496951449,Mondadori,Mondadori,,15.0679943,37.5515545,087019,Gravina di Catania,Sicilia
 node/9971346777,,,,14.9547546,38.4686372,083041,Lipari,Sicilia
 node/11559736505,Giunti al Punto,Giunti al Punto,,12.4328444,37.8006194,081011,Marsala,Sicilia
-node/2889073425,Mondadori,Mondadori,,12.4348651,37.7995447,081011,Marsala,Sicilia
+node/2889073425,Mondadori Bookstore,Mondadori,,12.4348651,37.7995447,081011,Marsala,Sicilia
 node/1204085015,Il Colombre,,,12.5909677,37.6516246,081012,Mazara del Vallo,Sicilia
 node/11568996851,Lettera22 Books,,,12.5891386,37.6525799,081012,Mazara del Vallo,Sicilia
 node/3722786544,La Feltrinelli,La Feltrinelli,,15.2291828,37.1117589,089012,Melilli,Sicilia
@@ -1981,10 +2050,11 @@ node/12294141357,Mondadori Point,Mondadori,,14.7655695,36.8411377,088006,Modica,
 node/11652824986,Zazie Books,,,14.7590885,36.8640698,088006,Modica,Sicilia
 node/9165771969,Mondadori Point,,,15.0897171,36.715841,089014,Pachino,Sicilia
 node/7576139145,Al Teknodrome S.n.c. di Beninati Marco & Nonnato Marco,,,13.3514499,38.1366708,082053,Palermo,Sicilia
-node/7576050480,Compro Fumetti,,,13.3557139,38.1077623,082053,Palermo,Sicilia
+node/7576050480,Compro Fumetti Shop,,,13.3557139,38.1077623,082053,Palermo,Sicilia
+node/11509276083,Funside,Funside,,13.3072666,38.1843075,082053,Palermo,Sicilia
 node/11626498244,Giunti al Punto,Giunti al Punto,,13.3623753,38.1187536,082053,Palermo,Sicilia
-node/11509272608,La Feltrinelli,La Feltrinelli,,13.3090405,38.1827329,082053,Palermo,Sicilia
 node/5429709777,La Feltrinelli,La Feltrinelli,,13.3587166,38.1216742,082053,Palermo,Sicilia
+node/11509272608,La Feltrinelli,La Feltrinelli,,13.3090405,38.1827329,082053,Palermo,Sicilia
 node/7089190586,La stanza di carta,,,13.361766,38.1150035,082053,Palermo,Sicilia
 node/5476722774,Liberia Forense,,,13.3622921,38.1145314,082053,Palermo,Sicilia
 node/5457347290,Libreria Alaimo,,,13.3602992,38.1151397,082053,Palermo,Sicilia
@@ -1995,25 +2065,25 @@ node/5457347438,Libreria Luigi Portinaio,,,13.3579978,38.1142113,082053,Palermo,
 node/2723568843,Libreria Macaione - Spazio Cultura,,,13.3494818,38.1380875,082053,Palermo,Sicilia
 node/8728694242,Libreria Nuova Europa,,,13.3333079,38.1488369,082053,Palermo,Sicilia
 node/9935766526,Libreria Nuova Ipsa,,,13.3420306,38.1474351,082053,Palermo,Sicilia
-node/9935660415,Libreria Paoline,,,13.345927,38.1329078,082053,Palermo,Sicilia
 node/5457347452,Libreria Paoline,,,13.3570484,38.1138068,082053,Palermo,Sicilia
+node/9935660415,Libreria Paoline,,,13.345927,38.1329078,082053,Palermo,Sicilia
 node/7564037565,Libreria Sciuti,,,13.3388982,38.1398277,082053,Palermo,Sicilia
 node/13143939601,Libreria Tramontana,,,13.3284743,38.1514895,082053,Palermo,Sicilia
-node/8415597769,Libreria Vaccaro,,,13.3573881,38.1141226,082053,Palermo,Sicilia
-node/5457347312,Libreria Zacco,,,13.3585113,38.1145695,082053,Palermo,Sicilia
+node/8415597769,Libreria Vaccaro,,,13.3573803,38.1141159,082053,Palermo,Sicilia
+node/5457347312,Libreria Zacco,,,13.3585306,38.1145808,082053,Palermo,Sicilia
 node/5457347318,Libreria del Corso,,,13.3606094,38.1152665,082053,Palermo,Sicilia
-node/9711449217,Libreria del Popolo,,yes,13.3527153,38.1192843,082053,Palermo,Sicilia
+node/9711449217,Libreria del Popolo,,yes,13.3527421,38.1192882,082053,Palermo,Sicilia
 node/5995931988,Libreria del mare,,,13.3688668,38.1189019,082053,Palermo,Sicilia
 node/9935676983,Modusvivendi,,,13.3546984,38.1269028,082053,Palermo,Sicilia
+node/7872538229,Mondadori,Mondadori,,13.3628744,38.1177704,082053,Palermo,Sicilia
 node/9280017848,Mondadori,Mondadori,,13.3554236,38.122174,082053,Palermo,Sicilia
 node/8999192719,Mondadori,Mondadori,,13.4113753,38.0883965,082053,Palermo,Sicilia
-node/7872538229,Mondadori,Mondadori,,13.3628331,38.1177881,082053,Palermo,Sicilia
 node/10068628496,Mondadori,Mondadori,,13.3172873,38.1653639,082053,Palermo,Sicilia
 node/8631197219,Multiservices,,,13.3556307,38.1077361,082053,Palermo,Sicilia
 node/10073471328,Sicilia Libri,,,13.3309987,38.1545039,082053,Palermo,Sicilia
 node/5130934357,Zona di trafico librario,,,13.3619731,38.120974,082053,Palermo,Sicilia
-node/13473722101,,,,13.3550473,38.1145671,082053,Palermo,Sicilia
 node/11601978505,,,,13.3622117,38.1143383,082053,Palermo,Sicilia
+node/13473722101,,,,13.3550473,38.1145671,082053,Palermo,Sicilia
 node/7581123789,Centro d’arte Libreria Valenza,,,11.9403532,36.8310494,081014,Pantelleria,Sicilia
 way/430201451,,,,11.9715076,36.7664602,081014,Pantelleria,Sicilia
 node/5140311517,Capitolo 18,,,14.9691669,38.1396961,083066,Patti,Sicilia
@@ -2023,20 +2093,21 @@ node/10052425349,Mosca - La bottega del lettore,,,14.9658037,38.1409479,083066,P
 node/11684739101,Mondadori,Mondadori,,14.3712911,37.3888742,086014,Piazza Armerina,Sicilia
 node/5253844239,Mondadori Bookstore,Mondadori,,14.8471169,36.7269294,088008,Pozzallo,Sicilia
 node/4675178810,Parnaso,,,14.8415088,36.7237058,088008,Pozzallo,Sicilia
+node/13905930623,Didattica Libri Eirene,,,14.713643,36.9301357,088009,Ragusa,Sicilia
 node/5026530072,Giunti al Punto,Giunti al Punto,no,14.7204977,36.9075428,088009,Ragusa,Sicilia
 node/11182163744,Libreria Flaccavento,,,14.7305278,36.9257318,088009,Ragusa,Sicilia
 node/12542407240,Libreria Ubik,,,14.7448902,36.9259932,088009,Ragusa,Sicilia
 node/6181697220,Samarcanda,,,14.7434928,36.9262435,088009,Ragusa,Sicilia
 node/3763085334,Ubik,Ubik,,14.5551118,36.7830389,088009,Ragusa,Sicilia
 node/11438395348,Giunti al Punto,Giunti al Punto,,15.1760202,37.7012881,087039,Riposto,Sicilia
-node/11508118458,Giunti al Punto,Giunti al Punto,,13.9982122,37.4735301,085016,San Cataldo,Sicilia
+node/11508118458,Giunti al Punto,Giunti al Punto,,13.998195,37.4734318,085016,San Cataldo,Sicilia
 node/3622177434,Arcobaleno,,,12.7337603,38.1752449,081020,San Vito Lo Capo,Sicilia
 node/8842636102,Libreria Don Chisciotte,,,14.7041982,36.7939845,088011,Scicli,Sicilia
 node/7161420169,Austeria,,,15.2962917,37.060286,089017,Siracusa,Sicilia
 node/8040206176,Casa del Libro,,,15.2947189,37.0609009,089017,Siracusa,Sicilia
 node/8060548646,Giuffrè Francis Lefebvre,,,15.2815224,37.0843173,089017,Siracusa,Sicilia
-node/6546231362,Giunti al Punto,Giunti al Punto,,15.2617097,37.0690324,089017,Siracusa,Sicilia
 node/9583548355,Giunti al Punto,Giunti al Punto,,15.2932571,37.0620469,089017,Siracusa,Sicilia
+node/6546231362,Giunti al Punto,Giunti al Punto,,15.2617097,37.0690324,089017,Siracusa,Sicilia
 node/11331408963,Kromics,,,15.293387,37.084157,089017,Siracusa,Sicilia
 node/11414992119,Laugh Tale,,,15.2851709,37.0731947,089017,Siracusa,Sicilia
 node/6199350581,Libreria Diana,,,15.2832907,37.0706115,089017,Siracusa,Sicilia
@@ -2063,15 +2134,17 @@ node/6388948984,Giunti al Punto,Giunti al Punto,,11.8817311,43.4640261,051002,Ar
 node/3726356182,Giunti al Punto,Giunti al Punto,,11.8684149,43.4788316,051002,Arezzo,Toscana
 node/10285337518,Il Viaggatore Immaginario,,,11.8779519,43.4620513,051002,Arezzo,Toscana
 node/3855512296,La Casa sull'Albero,,,11.8809055,43.4642574,051002,Arezzo,Toscana
+node/14331147930,Libreria Paoline,Edizioni Paoline,no,11.8793567,43.4637665,051002,Arezzo,Toscana
 node/2477337041,Libri usati,,,11.8765053,43.4615495,051002,Arezzo,Toscana
-node/1962273529,Mondadori,Mondadori,,11.8794648,43.4619709,051002,Arezzo,Toscana
 node/6764273724,Mondadori,Mondadori,,11.8790698,43.4625207,051002,Arezzo,Toscana
+node/1962273529,Mondadori,Mondadori,,11.8794648,43.4619709,051002,Arezzo,Toscana
 node/10699369205,Quelli dei Libri,,,11.8471338,43.4614697,051002,Arezzo,Toscana
 node/5113166472,,,,11.858177,43.4720217,051002,Arezzo,Toscana
 node/11878332218,Tempolibri,,,11.1726232,43.5606542,048054,Barberino Tavarnelle,Toscana
 node/5030891243,Giunti al Punto,Giunti al Punto,,11.215963,43.9849119,048002,Barberino di Mugello,Toscana
 node/11092426038,,,,11.2403203,44.002019,048002,Barberino di Mugello,Toscana
 node/4361799349,Amrita Remainder's,,,10.5302929,43.247375,049001,Bibbona,Toscana
+node/14397326418,Parigi e oltre,,,11.3871739,43.954781,048004,Borgo San Lorenzo,Toscana
 node/4061790972,Libreria Michelotti,,,10.7294238,43.8793234,047003,Buggiano,Toscana
 node/2381963202,Edicola l'articolo,,,10.2569526,43.9178042,046005,Camaiore,Toscana
 way/1516646862,I libri del borgo,,,10.6169889,43.0593564,049002,Campiglia Marittima,Toscana
@@ -2089,7 +2162,9 @@ node/12896384602,Libri & persone*,,,10.9698138,43.6049802,048010,Castelfiorentin
 node/8045496000,Nocentini,,,11.9223084,43.3426676,051012,Castiglion Fiorentino,Toscana
 node/8729418939,Mondadori bookstore,,,10.8806764,42.7628333,053006,Castiglione della Pescaia,Toscana
 node/6778162993,Pensieri belli,,,10.8810063,42.7641352,053006,Castiglione della Pescaia,Toscana
-node/4853591024,Mondadori,Mondadori,,10.5175942,43.3111819,049007,Cecina,Toscana
+node/14074874867,Libreria Lucarelli,,,10.5168549,43.3123002,049007,Cecina,Toscana
+node/4853591024,Mondadori,Mondadori,,10.5175527,43.3111373,049007,Cecina,Toscana
+node/14072351848,Mondadori,Mondadori,,10.5182576,43.3110426,049007,Cecina,Toscana
 node/12926617181,Remainders,,,10.4939445,43.2977263,049007,Cecina,Toscana
 node/12547576415,L'Ornitorinco,,,11.1267302,43.4219927,052012,Colle di Val d'Elsa,Toscana
 node/1489922302,La Martinella,,,11.1259211,43.4235208,052012,Colle di Val d'Elsa,Toscana
@@ -2106,25 +2181,30 @@ node/972064782,Campus,,,11.2309351,43.7927199,048017,Firenze,Toscana
 node/6391884342,Curiosa Mente,,,11.2596345,43.7755446,048017,Firenze,Toscana
 node/10607096663,Deanna Baragatti Libreria Occasioni,,,11.2644732,43.7695947,048017,Firenze,Toscana
 node/2361733522,Galleria immaginaria – punto Einaudi,,,11.2565135,43.7770455,048017,Firenze,Toscana
-node/13175429611,Giunti Odeon,Giunti al Punto,,11.2525895,43.7709955,048017,Firenze,Toscana
-node/9981489676,Giunti al Punto,Giunti al Punto,,11.2011998,43.8026741,048017,Firenze,Toscana
-node/4222794743,Giunti al Punto,Giunti al Punto,,11.2512568,43.7666647,048017,Firenze,Toscana
-node/11171349478,Giunti al Punto,Giunti al Punto,,11.2286898,43.7911646,048017,Firenze,Toscana
 node/13302264739,Giunti al Punto,Giunti al Punto,,11.2465562,43.8036087,048017,Firenze,Toscana
+node/9981489676,Giunti al Punto,Giunti al Punto,,11.2011998,43.8026741,048017,Firenze,Toscana
+node/11171349478,Giunti al Punto,Giunti al Punto,,11.2286898,43.7911646,048017,Firenze,Toscana
+node/13175429611,Giunti al Punto,Giunti al Punto,,11.2525895,43.7709955,048017,Firenze,Toscana
+node/4222794743,Giunti al Punto,Giunti al Punto,,11.2512568,43.7666647,048017,Firenze,Toscana
 node/9973376118,Il Magnifico,,,11.2593972,43.7757912,048017,Firenze,Toscana
 node/7473881921,Italia Shobo,,,11.2408794,43.763569,048017,Firenze,Toscana
 node/13144511927,L'Angolo del Libro,,,11.294865,43.7557794,048017,Firenze,Toscana
 node/13388220202,L'ornitorinco,,,11.2410107,43.7684026,048017,Firenze,Toscana
-way/1153231361,La Feltrinelli,La Feltrinelli,,11.2485219,43.7763363,048017,Firenze,Toscana
-node/2361770238,La Feltrinelli,La Feltrinelli,,11.2534431,43.7718055,048017,Firenze,Toscana
+way/1153231361,La Feltrinelli,La Feltrinelli,,11.2485744,43.7763363,048017,Firenze,Toscana
 node/2246172752,La Feltrinelli,La Feltrinelli,,11.2532829,43.7735252,048017,Firenze,Toscana
-node/2246172746,Libraccio,,yes,11.2541128,43.7735455,048017,Firenze,Toscana
+node/2361770238,La Feltrinelli,La Feltrinelli,,11.2534431,43.7718055,048017,Firenze,Toscana
+node/13428859662,La Gioberti,,,11.2336721,43.7872927,048017,Firenze,Toscana
+node/13911727803,La piccola libreria,,,11.2440442,43.7898589,048017,Firenze,Toscana
 node/13727526687,Libraccio,Libraccio,,11.2412292,43.7962099,048017,Firenze,Toscana
+node/2246172746,Libraccio,Libraccio,yes,11.2541128,43.7735455,048017,Firenze,Toscana
 node/4715083311,Librairie française,,,11.2452473,43.7723099,048017,Firenze,Toscana
 node/8889097976,Libreria,,,11.2628713,43.7742531,048017,Firenze,Toscana
+node/14408930001,Libreria Alfani,,,11.2578868,43.7765283,048017,Firenze,Toscana
 node/11700299359,Libreria Antiquaria Sacchi,,,11.2544834,43.7688971,048017,Firenze,Toscana
 node/7485085148,Libreria Art & Libri,,,11.2484128,43.7716936,048017,Firenze,Toscana
+node/14214439174,Libreria Brunelleschi,,,11.2550137,43.7736627,048017,Firenze,Toscana
 node/6332021289,Libreria Chiari,,,11.2657988,43.7839623,048017,Firenze,Toscana
+node/14323483940,Libreria Claudiana,,,11.2451417,43.7665135,048017,Firenze,Toscana
 node/4715082982,Libreria Claudiana,,,11.2473446,43.7713899,048017,Firenze,Toscana
 node/9970608379,Libreria Florida,,,11.2411021,43.7948138,048017,Firenze,Toscana
 node/10804728998,Libreria Ginori,,,11.2559708,43.7769133,048017,Firenze,Toscana
@@ -2142,22 +2222,24 @@ node/4219549829,Libreria San Paolo,,,11.2575741,43.7733836,048017,Firenze,Toscan
 node/13134659334,Libreria Toscana,,,11.2838975,43.7673281,048017,Firenze,Toscana
 node/6331705712,Libreria Via Laura,,,11.2619621,43.7767218,048017,Firenze,Toscana
 node/12175216119,Libreria caffè vintage Retrogusto,,,11.2433414,43.7699,048017,Firenze,Toscana
+node/11506357828,Librerie Centro Libri,,,11.2660685,43.7713826,048017,Firenze,Toscana
 node/9810514148,Libri liberi,,,11.2564995,43.7776549,048017,Firenze,Toscana
 node/11600715738,Mandragora,,,11.2578239,43.7731893,048017,Firenze,Toscana
+node/14293236501,MangaMania,,,11.2379308,43.7875127,048017,Firenze,Toscana
 node/10804728977,Mondadori,Mondadori,,11.2552211,43.7754646,048017,Firenze,Toscana
 node/2307049045,Paperback Exchange,,yes,11.2565581,43.7721986,048017,Firenze,Toscana
-node/7233145800,Piccola Farmacia Letteratia,,,11.2786674,43.763036,048017,Firenze,Toscana
+node/14354971558,Piccola Farmacia Letteraria,,,11.2596133,43.7750544,048017,Firenze,Toscana
+node/7233145800,Piccola Farmacia Letteratia,,,11.2786831,43.7630356,048017,Firenze,Toscana
 node/7485085119,Todo Modo,,,11.248083,43.7715453,048017,Firenze,Toscana
-node/13428859662,la GIOBERTI,,,11.2336721,43.7872927,048017,Firenze,Toscana
 node/5961867988,libreria del teatro Niccolini,,,11.2562531,43.7738819,048017,Firenze,Toscana
-node/11059209005,,,,11.2786626,43.7630239,048017,Firenze,Toscana
-node/13305963402,,,,11.2477156,43.768741,048017,Firenze,Toscana
-node/13674777101,,,,11.2556483,43.7752001,048017,Firenze,Toscana
-node/972064727,,,,11.2295808,43.7899924,048017,Firenze,Toscana
+node/14165906224,,,,11.2556698,43.7858645,048017,Firenze,Toscana
 node/12728924670,,,,11.2483203,43.7760274,048017,Firenze,Toscana
-node/11506357828,,,,11.2660685,43.7713826,048017,Firenze,Toscana
-node/4209783329,Mondadori,Mondadori,,10.7575052,42.9230292,053009,Follonica,Toscana
+node/972064727,,,,11.2295808,43.7899924,048017,Firenze,Toscana
+node/13674777101,,,,11.2556483,43.7752001,048017,Firenze,Toscana
+node/13305963402,,,,11.2477156,43.768741,048017,Firenze,Toscana
+node/14212376513,Giunti al Punto,Giunti al Punto,,11.7996569,43.2260421,051018,Foiano della Chiana,Toscana
 node/6493249750,Mondadori,Mondadori,,10.7583849,42.922179,053009,Follonica,Toscana
+node/4209783329,Mondadori,Mondadori,,10.7575052,42.9230292,053009,Follonica,Toscana
 node/12364460277,Giunti al Punto,Giunti al Punto,,10.1680185,43.9603033,046013,Forte dei Marmi,Toscana
 node/4677215189,BarbaBook Cartolibreria,,,11.0997095,42.7719581,053011,Grosseto,Toscana
 node/12833969941,Libreria Mondadori,Mondadori,,11.1133736,42.7604935,053011,Grosseto,Toscana
@@ -2169,14 +2251,15 @@ node/2055120737,Edizioni Paoline,,,10.3107154,43.5470973,049009,Livorno,Toscana
 node/2980869490,Giunti al Punto,Giunti al Punto,,10.3083773,43.5505985,049009,Livorno,Toscana
 node/1725130163,La Feltrinelli,La Feltrinelli,,10.3104011,43.5494432,049009,Livorno,Toscana
 node/13802738017,La bottega dei talenti,,,10.3249799,43.5155546,049009,Livorno,Toscana
-node/11196390775,Librerie Coop,,,10.3026284,43.5447153,049009,Livorno,Toscana
 node/3281212760,Librerie Coop,,,10.340784,43.5513629,049009,Livorno,Toscana
+node/11196390775,Librerie Coop,,,10.3026284,43.5447153,049009,Livorno,Toscana
 node/8857741108,Mondadori bookstore,Mondadori,,10.3069754,43.5498661,049009,Livorno,Toscana
 node/3526860531,Raugi,,yes,10.31653,43.546915,049009,Livorno,Toscana
-node/13289723492,,,,10.3146587,43.5541132,049009,Livorno,Toscana
 node/7152098817,,,yes,10.3144368,43.5539304,049009,Livorno,Toscana
+node/13289723492,,,,10.3146587,43.5541132,049009,Livorno,Toscana
 node/8963392605,Magnacomix,,,11.6336498,43.5931553,051020,Loro Ciuffenna,Toscana
 node/9123925630,Amrita Remainder's,,,10.5070571,43.8464876,046017,Lucca,Toscana
+node/11824163146,Casa del Libro,,,10.4920313,43.8427671,046017,Lucca,Toscana
 node/13524799864,Funside,,,10.5021185,43.8419321,046017,Lucca,Toscana
 node/8209878620,Il Collezionista,,,10.5039225,43.842037,046017,Lucca,Toscana
 node/13403985101,La Feltrinelli,,,10.5031134,43.8421489,046017,Lucca,Toscana
@@ -2185,8 +2268,12 @@ node/1463859737,Mondadori,Mondadori,,10.5038242,43.8426235,046017,Lucca,Toscana
 node/4657651610,Pacini Fazzi Editori,,,10.5052086,43.8436571,046017,Lucca,Toscana
 node/9134975188,Pensieribelli,,,10.5018464,43.8404598,046017,Lucca,Toscana
 node/5571353428,Sapiens,,,10.5071092,43.8513621,046017,Lucca,Toscana
+way/1562048127,,,yes,10.5033052,43.8420132,046017,Lucca,Toscana
 node/13850662904,,,,10.5035781,43.8422561,046017,Lucca,Toscana
 node/2236783461,,,,10.1992879,42.8053769,049011,Marciana Marina,Toscana
+node/14184366283,Giunti Al Punto,,,10.1406246,44.035951,045010,Massa,Toscana
+node/14184247374,Serendipity,,,10.1426841,44.0375634,045010,Massa,Toscana
+node/14124457866,Jomo,,,11.4896849,43.0594523,052037,Montalcino,Toscana
 node/6597345040,,,,11.7255396,43.3312673,051025,Monte San Savino,Toscana
 node/1719823215,Mondadori,Mondadori,,10.7712433,43.8835204,047011,Montecatini-Terme,Toscana
 node/1719824245,Vezzani,,,10.771869,43.8822698,047011,Montecatini-Terme,Toscana
@@ -2213,7 +2300,7 @@ way/185309580,Libreria Fornese Marchese,,,10.405816,43.7167701,050026,Pisa,Tosca
 node/3481884834,Libreria Ghibellina,,,10.4021282,43.7176213,050026,Pisa,Toscana
 node/8468861104,Libreria Guarguaglini,,,10.390988,43.7250763,050026,Pisa,Toscana
 node/7920974566,Libreria Musetti Stefano,,,10.4036207,43.716767,050026,Pisa,Toscana
-node/8504521309,Libreria Pellegrini,,,10.3999669,43.7183207,050026,Pisa,Toscana
+node/8504521309,Libreria Pellegrini,,,10.3999339,43.7179282,050026,Pisa,Toscana
 node/5206176743,Libreria Testi Universitari Guarguaglini,,,10.3970411,43.7180436,050026,Pisa,Toscana
 way/303452762,Libreria dei Ragazzi,,,10.4032183,43.7181791,050026,Pisa,Toscana
 node/5993465385,Orsa Minore,,,10.4028419,43.7174781,050026,Pisa,Toscana
@@ -2243,6 +2330,7 @@ node/13243452834,Libreria Equilibri,,,10.6383182,43.6647005,050029,Pontedera,Tos
 node/406629209,Libreria Roma,,,10.6350105,43.6625082,050029,Pontedera,Toscana
 node/13109368903,Mondadori,Mondadori,,10.6366325,43.6637458,050029,Pontedera,Toscana
 node/13168183703,Non Solo Fumetto Tre,,,10.6363757,43.6650857,050029,Pontedera,Toscana
+node/13947213683,Scuola Usato Pontedera,,,10.642024,43.6643405,050029,Pontedera,Toscana
 node/13174287875,Segui Le Tue Parole,,,10.6422895,43.6659799,050029,Pontedera,Toscana
 node/7824251082,Fiera del Libro,,,9.8827033,44.3771007,045014,Pontremoli,Toscana
 node/12647412871,Libreria del Monastero di Camaldoli,,,11.820537,43.793233,051031,Poppi,Toscana
@@ -2262,6 +2350,7 @@ node/11749261253,Libreria UPIE,,,10.4209557,43.7266963,050031,San Giuliano Terme
 node/7056597349,Salesiana Libri Di Somigli Andrea,,,10.4657696,43.7233497,050031,San Giuliano Terme,Toscana
 node/1565489484,Edicola,,,10.8489383,44.052084,047024,San Marcello Piteglio,Toscana
 node/12073491162,Libreria Marzia,,,10.7914967,44.0559883,047024,San Marcello Piteglio,Toscana
+node/6983179639,Librorcia,,,11.6178543,43.0279515,052030,San Quirico d'Orcia,Toscana
 node/2180144919,Arca dei Libri,,,12.1398656,43.5721385,051034,Sansepolcro,Toscana
 node/1367232037,,,,12.1449882,43.5719657,051034,Sansepolcro,Toscana
 node/12797433601,Al Fumetto,,,11.1795331,43.7577157,048041,Scandicci,Toscana
@@ -2269,17 +2358,16 @@ node/12634040717,Centrolibro,,,11.1821831,43.7585185,048041,Scandicci,Toscana
 node/6715864785,Libreria La Cometa,,,11.1839849,43.7589498,048041,Scandicci,Toscana
 node/7306758428,Libreria Liblab,,no,11.1990748,43.8348598,048043,Sesto Fiorentino,Toscana
 node/2209912899,Libreria Rinascita Sesto Fiorentino S. R. L.,,,11.2018862,43.8332094,048043,Sesto Fiorentino,Toscana
-node/8255967521,La Feltrinelli,La Feltrinelli,,11.33094,43.3206865,052032,Siena,Toscana
-node/8255967520,La Feltrinelli,La Feltrinelli,,11.3311337,43.3204053,052032,Siena,Toscana
+node/8255967520,La Feltrinelli,La Feltrinelli,,11.3311113,43.3204057,052032,Siena,Toscana
+node/8255967521,La Feltrinelli,La Feltrinelli,,11.330924,43.3206367,052032,Siena,Toscana
 node/11973540551,Libreria Rebecca,,,11.3364003,43.3172687,052032,Siena,Toscana
-node/8839426102,Volta la Carta,,,11.3182526,43.305676,052032,Siena,Toscana
 node/13058305855,,,,11.2855555,43.2579012,052034,Sovicille,Toscana
-node/13242997253,Giunti al Punto,,,10.2487234,43.8677661,046033,Viareggio,Toscana
+node/13242997253,Giunti al Punto,Giunti al Punto,,10.2487653,43.8677144,046033,Viareggio,Toscana
 node/9982305441,Libreria Lungomare,,yes,10.2384847,43.8749454,046033,Viareggio,Toscana
-node/722546938,Mondadori,Mondadori,,10.2428423,43.8674849,046033,Viareggio,Toscana
+node/722546938,Mondadori,Mondadori,,10.2428254,43.8674849,046033,Viareggio,Toscana
 node/1809794499,Athesia Buch&Papier,,,11.2587418,46.4557483,021004,Appiano sulla strada del vino/Eppan an der Weinstraße,Trentino-Alto Adige/Südtirol
 node/508788280,Bookshop Arco Il castello,,,10.8876001,45.9221299,022006,Arco,Trentino-Alto Adige/Südtirol
-node/6452895204,Libreria Cartoleria Cazzaniga,,,10.8863347,45.9194037,022006,Arco,Trentino-Alto Adige/Südtirol
+node/2496659272,Libreria Cazzaniga,,,10.8860411,45.9194976,022006,Arco,Trentino-Alto Adige/Südtirol
 node/5418327407,Athesia,,,11.3540459,46.4995629,021008,Bolzano/Bozen,Trentino-Alto Adige/Südtirol
 node/5702785186,Athesia Buch,,,11.3360445,46.4866327,021008,Bolzano/Bozen,Trentino-Alto Adige/Südtirol
 node/4415523355,Giunti,Giunti al Punto,,11.3524775,46.4981137,021008,Bolzano/Bozen,Trentino-Alto Adige/Südtirol
@@ -2296,6 +2384,7 @@ node/621451549,A. Weger,,,11.6575975,46.7171507,021011,Bressanone/Brixen,Trentin
 node/8755949975,Athesia,,,11.6577206,46.7166648,021011,Bressanone/Brixen,Trentino-Alto Adige/Südtirol
 node/767946629,Bücherwurm,,,11.661213,46.708308,021011,Bressanone/Brixen,Trentino-Alto Adige/Südtirol
 way/106494302,Athesia Buch,,,11.9400236,46.7954601,021013,Brunico/Bruneck,Trentino-Alto Adige/Südtirol
+node/14070877936,Buchladen am Rienztor,,,11.94003,46.7957471,021013,Brunico/Bruneck,Trentino-Alto Adige/Südtirol
 node/10855627479,Leimgruber,,,11.244594,46.4134634,021015,Caldaro sulla strada del vino/Kaltern an der Weinstraße,Trentino-Alto Adige/Südtirol
 node/6574523146,Libreria Moby Dick,,,11.2628362,45.9916583,022034,Caldonazzo,Trentino-Alto Adige/Südtirol
 node/10106929879,Kosmea Beauty,,,11.5613957,46.5445363,021019,Castelrotto/Kastelruth,Trentino-Alto Adige/Südtirol
@@ -2314,11 +2403,11 @@ node/1111843208,Giunti al Punto,Giunti al Punto,,11.2239137,46.0679845,022139,Pe
 node/479237286,Libreria Athena,,,11.2415765,46.0603421,022139,Pergine Valsugana,Trentino-Alto Adige/Südtirol
 node/4455040043,,,,11.233578,46.0640454,022139,Pergine Valsugana,Trentino-Alto Adige/Südtirol
 node/12134409044,Libreria Lagorai,,,11.6016851,46.3094498,022147,Predazzo,Trentino-Alto Adige/Südtirol
-node/2394661700,Mostra del libro,,,11.8293532,46.1758042,022245,Primiero San Martino di Castrozza,Trentino-Alto Adige/Südtirol
+node/14336037793,Bianconiglio,,,11.8291941,46.1757892,022245,Primiero San Martino di Castrozza,Trentino-Alto Adige/Südtirol
 node/3283832452,,,,11.8027117,46.2626416,022245,Primiero San Martino di Castrozza,Trentino-Alto Adige/Südtirol
 node/2487104574,Giunti al Punto,Giunti al Punto,,10.8418924,45.8863514,022153,Riva del Garda,Trentino-Alto Adige/Südtirol
 node/9922032806,Libreria Porte Vecchie,,,10.8401794,45.88628,022153,Riva del Garda,Trentino-Alto Adige/Südtirol
-node/9176581961,Mondadori,Mondadori,,10.8535289,45.8828659,022153,Riva del Garda,Trentino-Alto Adige/Südtirol
+node/9176581961,Mondadori,Mondadori,,10.8535264,45.8829057,022153,Riva del Garda,Trentino-Alto Adige/Südtirol
 node/2874077223,Studio Bibliografico Benacense,,,10.8408306,45.8861155,022153,Riva del Garda,Trentino-Alto Adige/Südtirol
 way/710054173,Arcadia,,,11.0397226,45.8905576,022161,Rovereto,Trentino-Alto Adige/Südtirol
 node/2159368440,Biblioteca Rosminiana,,,11.041986,45.8908446,022161,Rovereto,Trentino-Alto Adige/Südtirol
@@ -2389,7 +2478,7 @@ node/1712575647,La Scolastica,,,12.3757181,43.1147087,054039,Perugia,Umbria
 node/4529104022,Libreria Cavour Esoterica,,,12.3913669,43.1063671,054039,Perugia,Umbria
 node/4243765260,Libreria Filosofi,,,12.3917066,43.1014699,054039,Perugia,Umbria
 node/1628199159,Libreria Morlacchi,,,12.3875153,43.1130887,054039,Perugia,Umbria
-node/11881806676,Libreria delle volte,,,12.3885552,43.1123015,054039,Perugia,Umbria
+node/11881806676,Libreria delle volte,,,12.3885398,43.1123245,054039,Perugia,Umbria
 node/11916238769,Mannaggia - libri da un altro mondo,,,12.3909389,43.1122261,054039,Perugia,Umbria
 node/3252591061,Margiacchi lib. universitaria,,,12.3879104,43.1149826,054039,Perugia,Umbria
 node/2443483233,Mondadori Bookstore,,,12.3667479,43.1073925,054039,Perugia,Umbria
@@ -2410,11 +2499,14 @@ node/4581702789,Ubik,Ubik,,12.4056109,42.7809152,054052,Todi,Umbria
 node/2447971254,Cartoleria,,,12.7374531,42.8755989,054054,Trevi,Umbria
 node/11730615471,Alibù,,,12.3425443,43.2998714,054056,Umbertide,Umbria
 node/5143336362,Cartolibreria Brivio,,,7.3248798,45.7383578,007003,Aosta,Valle d'Aosta/Vallée d'Aoste
-node/13393652712,Giunti al Punto,Giunti al Punto,,7.3176823,45.7365683,007003,Aosta,Valle d'Aosta/Vallée d'Aoste
+node/13393652712,Giunti al Punto,Giunti al Punto,,7.3176971,45.7365634,007003,Aosta,Valle d'Aosta/Vallée d'Aoste
 node/5143336353,Il Fumetto,,,7.3245093,45.7383527,007003,Aosta,Valle d'Aosta/Vallée d'Aoste
+node/14004944801,Libreria Aubert,,,7.3157368,45.7358892,007003,Aosta,Valle d'Aosta/Vallée d'Aoste
+node/14141612597,Libreria Briviodue,,,7.3199762,45.7366267,007003,Aosta,Valle d'Aosta/Vallée d'Aoste
+node/14205962530,Libreria à La Page - Livres et Cafè,,,7.321818,45.7375184,007003,Aosta,Valle d'Aosta/Vallée d'Aoste
 node/5111206452,Libri usati,,yes,7.3279761,45.7381833,007003,Aosta,Valle d'Aosta/Vallée d'Aoste
 node/1289266341,Livres Et Mousique,,,7.7259544,45.8311134,007007,Ayas,Valle d'Aosta/Vallée d'Aoste
-node/1746633402,Bookshop del Forte,,,7.745109,45.6083138,007009,Bard,Valle d'Aosta/Vallée d'Aoste
+node/14024284459,Bookshop del Forte,,,7.7450735,45.6082446,007009,Bard,Valle d'Aosta/Vallée d'Aoste
 node/4819851065,Il Grillo Parlante,,,7.7331206,45.7581728,007012,Brusson,Valle d'Aosta/Vallée d'Aoste
 node/6849401934,Librerie-Papeterie,,,7.7322921,45.7581681,007012,Brusson,Valle d'Aosta/Vallée d'Aoste
 node/7742091654,Montagne di Carta,,,7.3554417,45.6097727,007021,Cogne,Valle d'Aosta/Vallée d'Aoste
@@ -2426,11 +2518,13 @@ node/3368367476,Cartolibreria Astubasty,,,7.6927638,45.6678849,007073,Verrès,Va
 node/11391985550,Leggi e Sogna,,,11.7830732,45.3508968,028001,Abano Terme,Veneto
 node/1596154487,,,,12.6822434,45.7943136,027001,Annone Veneto,Veneto
 node/3690110203,Giunti al Punto,Giunti al Punto,,11.5096744,45.8738428,024009,Asiago,Veneto
-node/1644002323,Cartolibreria,,,11.9202816,45.7896369,026003,Asolo,Veneto
+node/14084988047,Libreria Libri Perduti,,,11.509715,45.8722611,024009,Asiago,Veneto
 node/1546266985,Cartolibreria,,,11.9132898,45.8022187,026003,Asolo,Veneto
+node/1644002323,Cartolibreria,,,11.9202816,45.7896369,026003,Asolo,Veneto
 node/6460981286,Mostra del libro,,,12.4405583,46.5522082,025005,Auronzo di Cadore,Veneto
 node/6460979586,Pensieri Belli,,,12.4411794,46.5520578,025005,Auronzo di Cadore,Veneto
 node/7959901319,Antica Rampa Libreria Caffè,,,11.489956,45.094507,029004,Badia Polesine,Veneto
+node/14174910495,Atom Plastic,,,11.736007,45.7667695,024012,Bassano del Grappa,Veneto
 node/1561405123,Cartoleria la Bassanese,,,11.7377918,45.7671124,024012,Bassano del Grappa,Veneto
 node/1402613232,Cartolibreria-Tabacchi,,,11.7403306,45.7645877,024012,Bassano del Grappa,Veneto
 node/1421179487,La Bassanese,,,11.7378514,45.7673063,024012,Bassano del Grappa,Veneto
@@ -2440,12 +2534,11 @@ node/8444940367,Dream Comics Fumetteria,,,12.2137999,46.1409065,025006,Belluno,V
 node/8450021777,Libreria Le Due Zitelle,,,12.2158987,46.140468,025006,Belluno,Veneto
 node/8444940359,Libreria Tarantola,,,12.2146897,46.1402722,025006,Belluno,Veneto
 node/8476827173,Mondadori,Mondadori,,12.2187238,46.1381825,025006,Belluno,Veneto
-node/10304865171,,,,11.0301292,45.6221396,023011,Bosco Chiesanuova,Veneto
+node/10304865171,Pensieri belli,,,11.0301292,45.6221396,023011,Bosco Chiesanuova,Veneto
 node/10796133147,Cornaro,,,12.884487,45.5978207,027005,Caorle,Veneto
 node/10995346602,Ubik,Ubik,,12.8868654,45.5986371,027005,Caorle,Veneto
-node/11107800671,,,,12.8527205,45.5848394,027005,Caorle,Veneto
-node/13146977672,,,,12.8529871,45.5881084,027005,Caorle,Veneto
 node/13188858000,,,,12.8869366,45.5988154,027005,Caorle,Veneto
+node/11107800671,,,,12.8527205,45.5848394,027005,Caorle,Veneto
 node/13188800861,,,,12.8883918,45.5991598,027005,Caorle,Veneto
 node/2305979340,Giramonti Patrizia,,,10.7581978,45.5994259,023018,Caprino Veronese,Veneto
 node/11805836248,Idee Regalo,,,11.9121344,45.3191323,028028,Casalserugo,Veneto
@@ -2472,16 +2565,17 @@ node/12087132155,Sovilla,,,12.1361821,46.5382515,025016,Cortina d'Ampezzo,Veneto
 node/1728872530,,,,11.4803534,45.5316902,024036,Creazzo,Veneto
 node/1728872506,,,,11.4796788,45.531833,024036,Creazzo,Veneto
 node/9802448477,Ronzani Editore,,,11.5719118,45.626311,024038,Dueville,Veneto
+node/13153006832,Libreria Montesel,,,12.758019,45.5468926,027013,Eraclea,Veneto
 node/12364390986,La Gatta Del Petrarca,,,11.6554927,45.227989,028037,Este,Veneto
 node/951512093,Libreria Gregoriana Estense,,,11.6542061,45.2298778,028037,Este,Veneto
 node/951512084,Libreria Gregoriana Estense Junior,,,11.6558156,45.2279829,028037,Este,Veneto
-node/10814580426,Pagine Misteriose,,,11.6553599,45.2272312,028037,Este,Veneto
+node/14352823235,Pagine Misteriose Libri & Fumetti,,,11.6557329,45.2274657,028037,Este,Veneto
 node/1574484718,Buffet Stazione,,,11.9115861,46.0131281,025021,Feltre,Veneto
 node/7079795772,Giunti al Punto,Giunti al Punto,,11.905152,46.0165974,025021,Feltre,Veneto
 node/2806166332,Libreria Agorà,,,11.9067167,46.0160342,025021,Feltre,Veneto
 node/7079820904,Libreria Pilotto,,,11.9027311,46.0180381,025021,Feltre,Veneto
 node/6610384289,Libreria il Morto da Feltre,,,11.9062268,46.0171714,025021,Feltre,Veneto
-node/1570887121,Cartolibreria,,,11.8633456,45.8008546,026029,Fonte,Veneto
+node/1570887121,Il calamio,,,11.8633456,45.8008546,026029,Fonte,Veneto
 node/1930479975,,,,11.6588597,45.5174145,024047,Grumolo delle Abbadesse,Veneto
 node/11120537922,Libreria Ubik,,,12.6404475,45.504512,027019,Jesolo,Veneto
 node/12034968011,Mondadori,Mondadori,,12.6423696,45.5050099,027019,Jesolo,Veneto
@@ -2505,19 +2599,21 @@ node/4533952891,Kissa Shop,,,11.883478,45.4091027,028060,Padova,Veneto
 node/1473162128,La Feltrinelli,La Feltrinelli,,11.8779167,45.4062312,028060,Padova,Veneto
 node/11241833927,La Feltrinelli,La Feltrinelli,,11.9065809,45.4110203,028060,Padova,Veneto
 node/7432651198,La Volpe Volante,,,11.888225,45.3957,028060,Padova,Veneto
-node/4533906293,Libraccio,Libraccio,,11.8829914,45.4096904,028060,Padova,Veneto
+node/12878746501,LibrOsteria,,,11.8678613,45.4116002,028060,Padova,Veneto
 node/4864164623,Libraccio,Libraccio,,11.8810519,45.4085622,028060,Padova,Veneto
+node/4533906293,Libraccio,Libraccio,,11.8829914,45.4096904,028060,Padova,Veneto
 node/3990703200,Librati - Libreria delle donne,,,11.8722939,45.403547,028060,Padova,Veneto
 node/1459105592,Libreria Altrevoci,,,11.877511,45.4100995,028060,Padova,Veneto
 node/1459280053,Libreria Pangea,,,11.8725837,45.4059608,028060,Padova,Veneto
-node/2679484862,Libreria Progetto VIa Bassi,,,11.8899968,45.4127312,028060,Padova,Veneto
+node/2679484862,Libreria Progetto VIa Bassi,,,11.8900337,45.4128114,028060,Padova,Veneto
 node/2679484863,Libreria Progetto Via Gradenigo,,,11.8929479,45.4095064,028060,Padova,Veneto
+node/6297247118,Libreria Raganella,,,11.8825801,45.4080027,028060,Padova,Veneto
 node/1459065098,Libreria San Paolo Gregoriana,,,11.8722678,45.4061353,028060,Padova,Veneto
 node/2679496111,Libreria Universitaria,,,11.877077,45.4070969,028060,Padova,Veneto
 node/1459046387,Libreria dei ragazzi,,,11.8742322,45.4068802,028060,Padova,Veneto
 node/6376318240,Libreriauniversitaria,,,11.8927712,45.4092875,028060,Padova,Veneto
-node/10863457818,Mondadori,Mondadori,,11.8778016,45.4088932,028060,Padova,Veneto
 node/1459309049,Mondadori,Mondadori,,11.8752508,45.4090703,028060,Padova,Veneto
+node/10863457818,Mondadori,Mondadori,,11.8778016,45.4088932,028060,Padova,Veneto
 node/3882026798,Ubik,Ubik,no,11.8807491,45.4172829,028060,Padova,Veneto
 node/12775774200,,,,11.8810623,45.4008566,028060,Padova,Veneto
 node/6984715185,,,,11.8757716,45.4057911,028060,Padova,Veneto
@@ -2531,17 +2627,16 @@ node/7188047210,Giunti al Punto,Giunti al Punto,,11.7868431,45.0711482,029041,Ro
 node/6869209749,Libraccio,,,11.7893161,45.0704705,029041,Rovigo,Veneto
 node/6869176471,Ubik,Ubik,,11.7904101,45.070868,029041,Rovigo,Veneto
 node/9024426242,Giunti al Punto,Giunti al Punto,no,11.8248718,45.4175118,028072,Rubano,Veneto
-node/13789914410,L'Ottovolante,,,12.1090031,45.5230763,027032,Salzano,Veneto
 node/10802061283,Giunti al Punto,Giunti al Punto,,12.3376422,45.6774693,026071,San Biagio di Callalta,Veneto
 node/6731344094,Bonturi,,,11.2702165,45.3960345,023069,San Bonifacio,Veneto
 node/2066397231,La Piramide,,,11.2727286,45.3985034,023069,San Bonifacio,Veneto
-node/3268127702,Libreria Manzoni,,,12.5656561,45.629616,027033,San Donà di Piave,Veneto
+node/3268127702,Libreria Manzoni,,,12.5657175,45.6296307,027033,San Donà di Piave,Veneto
 node/4945731722,Libreria Moderna,,,12.5676368,45.6304643,027033,San Donà di Piave,Veneto
 node/10132106556,Libreria Raggiungibile,,,12.5657049,45.6315157,027033,San Donà di Piave,Veneto
 node/9965944470,Librerie.coop,,,12.5980623,45.6393402,027033,San Donà di Piave,Veneto
-node/12951360101,Il compralibro,,yes,13.0505551,45.6351483,027034,San Michele al Tagliamento,Veneto
+node/12951360101,Il Compralibro,,yes,13.0505551,45.6351483,027034,San Michele al Tagliamento,Veneto
+node/6738670686,Tempo Libro,,,13.0508013,45.6360633,027034,San Michele al Tagliamento,Veneto
 node/13711325802,La Libreria del Gattile,,,12.3724222,45.8651446,026076,San Vendemiano,Veneto
-node/11089415984,Libreria Dolomiti,,,12.2050688,46.4621726,025051,San Vito di Cadore,Veneto
 node/9007730027,Alpina Itinera,,,12.0427352,46.0849387,025048,Santa Giustina,Veneto
 node/4646756414,Bortoloso,,,11.3588235,45.7144279,024100,Schio,Veneto
 node/5067283188,"Il Colore del Grano - Libri, corsi e giochi",,,11.3526796,45.707807,024100,Schio,Veneto
@@ -2567,47 +2662,55 @@ way/255255057,De Franceschi,,,11.3017936,45.6508983,024111,Valdagno,Veneto
 node/13454071901,Liberalibro,,,11.2994402,45.6453772,024111,Valdagno,Veneto
 node/2701653195,Libreria Buona Stampa,,,11.3000273,45.6458707,024111,Valdagno,Veneto
 node/5135580022,Bruno,,,12.3242762,45.4326985,027042,Venezia,Veneto
-node/12108247315,Ca Foscarina 3,,,12.3255856,45.4341871,027042,Venezia,Veneto
+node/12108247315,Ca Foscarina 3,,,12.3256211,45.4341085,027042,Venezia,Veneto
 node/2488163237,Cafoscarina Economia,,,12.3193282,45.4462465,027042,Venezia,Veneto
 node/9776677918,Electa,,,12.3587562,45.429498,027042,Venezia,Veneto
 node/11992742675,Feltrinelli,,,12.3288964,45.4390337,027042,Venezia,Veneto
 node/10298091213,Filippi,,,12.3400889,45.4363234,027042,Venezia,Veneto
 node/13090619516,Funside,Funside,,12.2137214,45.4586527,027042,Venezia,Veneto
 node/1313854305,Galleria del Libro,,,12.2396376,45.4930367,027042,Venezia,Veneto
-node/4857557095,Giunti al Punto,Giunti al Punto,,12.3198091,45.439707,027042,Venezia,Veneto
 node/8300001338,Giunti al Punto,Giunti al Punto,,12.2319745,45.4823759,027042,Venezia,Veneto
+node/14319475978,Giunti al Punto,Giunti al Punto,,12.2420384,45.4941605,027042,Venezia,Veneto
+node/4857557095,Giunti al Punto,Giunti al Punto,,12.3198091,45.439707,027042,Venezia,Veneto
 node/12343573419,Heimat,,,12.2239771,45.4757539,027042,Venezia,Veneto
-node/12455886330,Il Giralibri,,,12.2362402,45.4919686,027042,Venezia,Veneto
 node/12909877438,Il Giralibri,,,12.2401389,45.4920883,027042,Venezia,Veneto
+node/12455886330,Il Giralibri,,,12.2362402,45.4919686,027042,Venezia,Veneto
 node/3123060951,Il Pinocchio libreria dell'arte,,yes,12.3293203,45.4442732,027042,Venezia,Veneto
-node/13367776651,Karass,,,12.3407672,45.4396891,027042,Venezia,Veneto
+node/13367776651,Karass,,,12.3407719,45.4396943,027042,Venezia,Veneto
 node/3883895943,La Bottega di Manuzio,,,12.2511546,45.487722,027042,Venezia,Veneto
 node/9842531093,La Feltrinelli,La Feltrinelli,,12.2432024,45.4928612,027042,Venezia,Veneto
 node/2164522229,La Toletta,,yes,12.3257978,45.4319423,027042,Venezia,Veneto
+node/13952546255,La casa di Leo,,,12.3335152,45.4350735,027042,Venezia,Veneto
 node/4844247730,"Libreria ""Ca' Foscarina""",,,12.3181288,45.4445448,027042,Venezia,Veneto
-node/676820117,Libreria Acqua Alta,,,12.3422748,45.437971,027042,Venezia,Veneto
+node/676820117,Libreria Acqua Alta,,,12.3422689,45.4380556,027042,Venezia,Veneto
 node/4237130302,Libreria Bertoni,,,12.332754,45.4345561,027042,Venezia,Veneto
-node/6528128348,Libreria Editrice Cafoscarina,,,12.3258108,45.434358,027042,Venezia,Veneto
+node/6528128348,Libreria Editrice Cafoscarina,,,12.325818,45.4343659,027042,Venezia,Veneto
+node/13946275214,Libreria Emiliana Antiquaria,,,12.3266741,45.4363179,027042,Venezia,Veneto
 node/5135348222,Libreria Goldoni Ubik,Ubik,,12.3356597,45.4362737,027042,Venezia,Veneto
 node/5131762737,Libreria Marcopolo,,yes,12.3225779,45.4335732,027042,Venezia,Veneto
-node/3396925560,Libreria Mare di Carta,,,12.3214435,45.438591,027042,Venezia,Veneto
+node/3396925560,Libreria Mare di Carta,,,12.3214595,45.4385969,027042,Venezia,Veneto
 node/1668794205,Libreria Miracoli,,,12.339131,45.4399304,027042,Venezia,Veneto
-node/4217838132,Libreria Studium,,no,12.3403356,45.4352109,027042,Venezia,Veneto
+node/4217838132,Libreria Studium,,no,12.3403386,45.4351954,027042,Venezia,Veneto
+node/14319475923,Librerie.Coop,,,12.2406951,45.4935408,027042,Venezia,Veneto
+node/13952543656,Linea d'Acqua,,,12.3338036,45.4350878,027042,Venezia,Veneto
 node/10126045817,MagiaNova Venezia,,,12.3330592,45.4417526,027042,Venezia,Veneto
 node/13087695795,Mondadori,Mondadori,,12.2127894,45.4585247,027042,Venezia,Veneto
 node/13650651202,Mondadori,Mondadori,,12.2400089,45.4946993,027042,Venezia,Veneto
 node/12513157576,Multiverse Comix,,,12.2436327,45.4910721,027042,Venezia,Veneto
+node/14014274386,Rupture Arts and Books,,,12.3295281,45.4405322,027042,Venezia,Veneto
 node/10090344777,Sullaluna,,,12.3323015,45.4444692,027042,Venezia,Veneto
+node/14165041625,Ubik,Ubik,,12.2402171,45.4925936,027042,Venezia,Veneto
 node/4237130491,,,,12.3320593,45.4376237,027042,Venezia,Veneto
-node/9441714412,,,,12.3263512,45.4387114,027042,Venezia,Veneto
+node/2164520713,,,,12.328732,45.4310425,027042,Venezia,Veneto
+node/14319475952,,,,12.2378119,45.4880134,027042,Venezia,Veneto
 node/13692404778,Atmosfera Fumetto,,,11.0433888,45.4335885,023091,Verona,Veneto
 node/10031638951,Bazzani Liberia Antiquaria,,,10.9938533,45.4402586,023091,Verona,Veneto
 node/2409800500,Cartolibreria Mameli,,,10.9871837,45.4525428,023091,Verona,Veneto
 node/13169997540,Edizioni il Frangente,,,11.0048474,45.4406403,023091,Verona,Veneto
 node/11351491069,Giunti,,,10.9825449,45.4533888,023091,Verona,Veneto
 way/1227411329,Giunti al Punto,Giunti al Punto,no,10.977797,45.4058594,023091,Verona,Veneto
-way/1155089667,Giunti al Punto,Giunti al Punto,no,10.9826024,45.4291419,023091,Verona,Veneto
 node/10562045408,Giunti al Punto,Giunti al Punto,,11.0002433,45.4400241,023091,Verona,Veneto
+way/1155089667,Giunti al Punto,Giunti al Punto,no,10.9826024,45.4291419,023091,Verona,Veneto
 node/10032080937,Il Gelso,,,10.9985823,45.4406633,023091,Verona,Veneto
 node/1229196962,Jolly,,,10.960832,45.4437147,023091,Verona,Veneto
 node/4553779609,L'Aquilone,,,10.9983681,45.4405338,023091,Verona,Veneto
@@ -2615,11 +2718,13 @@ node/9122819033,L'isola del tesoro,,,10.9859162,45.4359433,023091,Verona,Veneto
 node/3446479674,La Feltrinelli,La Feltrinelli,,10.9960162,45.4415271,023091,Verona,Veneto
 node/8824479221,Libraccio Catullo,,,10.9901355,45.4386887,023091,Verona,Veneto
 node/11250915255,Libreria Antiquaria Perini,,,10.9886794,45.4364022,023091,Verona,Veneto
+node/14381822002,Libreria Del Novecento,,,10.9992558,45.4439447,023091,Verona,Veneto
 node/3714347962,Libreria Gulliver,,,10.9977487,45.4412375,023091,Verona,Veneto
 node/9545723230,Libreria Il Minotauro,,,10.9988061,45.4413976,023091,Verona,Veneto
 node/3061884446,Libreria Salesiana,,,10.9845506,45.4401883,023091,Verona,Veneto
 node/5463763434,Libreria cortina editrice,,,11.0042667,45.4386043,023091,Verona,Veneto
 node/1857300892,Libropoli,,,11.0039515,45.4396055,023091,Verona,Veneto
+node/14280575501,Marchiotto,,,10.9965978,45.4351238,023091,Verona,Veneto
 node/4553749320,Mercatino del Libro Usato,,,11.0088122,45.4396843,023091,Verona,Veneto
 node/2463644829,Mondadori,Mondadori,no,10.9970852,45.4438435,023091,Verona,Veneto
 node/10751879553,Pagina Dodici,,,10.9957635,45.4435731,023091,Verona,Veneto
@@ -2634,7 +2739,6 @@ node/2598778949,Galla+Libraccio,,,11.5410266,45.5458669,024116,Vicenza,Veneto
 node/1580946888,Giunti,,,11.5428702,45.5467163,024116,Vicenza,Veneto
 node/534244371,Libreria Librarsi,,,11.5465504,45.5476896,024116,Vicenza,Veneto
 node/3100552460,Libreria San Paolo,,,11.5336714,45.558834,024116,Vicenza,Veneto
-node/1573858966,Libreria Sangiorgi,,,11.5607076,45.5590899,024116,Vicenza,Veneto
 node/534244386,Libreria Traverso,,,11.5482155,45.5489218,024116,Vicenza,Veneto
 node/4526573201,Musica Musica,,,11.5490934,45.5466605,024116,Vicenza,Veneto
 node/8223089193,Outlet del Libro,,yes,11.5465486,45.5484361,024116,Vicenza,Veneto

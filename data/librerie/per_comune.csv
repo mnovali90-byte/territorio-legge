@@ -92,7 +92,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 001266,Settimo Vittone,Piemonte,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 001269,Strambino,Piemonte,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 001270,Susa,Piemonte,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
-001272,Torino,Piemonte,0,0,0,41,21,4,124,12,0,1,0,35,2,12,159,1,0,3,42,0,49,22
+001272,Torino,Piemonte,0,0,0,41,21,4,124,12,0,1,0,35,2,12,161,1,0,3,42,0,48,22
 001273,Torrazza Piemonte,Piemonte,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 001275,Torre Pellice,Piemonte,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 001280,Trofarello,Piemonte,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
@@ -123,7 +123,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 002135,Scopello,Piemonte,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 002148,Trino,Piemonte,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
 002156,Varallo,Piemonte,0,0,0,1,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
-002158,Vercelli,Piemonte,0,0,0,3,1,0,1,2,0,0,0,1,0,0,9,0,0,0,1,0,2,3
+002158,Vercelli,Piemonte,0,0,0,3,1,0,1,2,0,0,0,1,0,0,8,0,0,0,1,0,2,3
 003008,Arona,Piemonte,0,0,0,0,1,0,0,0,0,0,0,1,0,0,2,0,0,0,0,0,2,1
 003016,Bellinzago Novarese,Piemonte,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 003019,Boca,Piemonte,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -228,7 +228,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 006133,Pontestura,Piemonte,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 006160,Serravalle Scrivia,Piemonte,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
 006167,Stazzano,Piemonte,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-006174,Tortona,Piemonte,0,0,0,1,0,0,1,0,0,0,0,0,0,0,4,0,0,0,1,0,1,1
+006174,Tortona,Piemonte,0,0,0,1,0,0,1,0,0,0,0,0,0,0,5,0,0,0,1,0,1,1
 006177,Valenza,Piemonte,0,0,0,2,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 006180,Vignole Borbera,Piemonte,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 006181,Viguzzolo,Piemonte,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -281,7 +281,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 009022,Celle Ligure,Liguria,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 009023,Cengio,Liguria,0,0,0,0,0,0,1,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
 009024,Ceriale,Liguria,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-009029,Finale Ligure,Liguria,0,0,0,1,0,0,0,0,0,0,0,0,1,1,5,0,0,0,1,0,1,1
+009029,Finale Ligure,Liguria,0,0,0,1,0,0,0,0,0,0,0,0,1,1,6,0,0,0,1,0,0,1
 009033,Laigueglia,Liguria,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 009034,Loano,Liguria,0,0,0,0,0,0,1,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
 009038,Millesimo,Liguria,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0
@@ -497,7 +497,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 015076,Cesate,Lombardia,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 015077,Cinisello Balsamo,Lombardia,0,0,0,1,0,2,10,2,0,0,0,2,1,1,2,0,0,0,0,0,0,3
 015078,Cisliano,Lombardia,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-015081,Cologno Monzese,Lombardia,0,0,0,0,0,0,3,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0
+015081,Cologno Monzese,Lombardia,0,0,0,0,0,0,3,0,0,0,0,0,0,2,2,1,0,0,0,0,0,0
 015085,Corbetta,Lombardia,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
 015086,Cormano,Lombardia,0,0,0,1,2,0,3,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
 015087,Cornaredo,Lombardia,0,0,0,2,0,0,1,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0
@@ -520,7 +520,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 015139,Mediglia,Lombardia,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 015140,Melegnano,Lombardia,0,0,0,2,1,0,2,0,0,0,0,0,0,0,3,0,0,0,0,0,2,0
 015142,Melzo,Lombardia,0,0,0,1,0,0,2,0,0,0,0,1,0,1,2,0,0,0,0,0,0,0
-015146,Milano,Lombardia,1,0,1,28,30,8,188,13,0,1,0,28,1,25,231,1,2,1,68,0,63,30
+015146,Milano,Lombardia,1,0,1,28,30,8,188,13,0,1,0,28,1,25,234,1,2,1,68,0,62,30
 015151,Motta Visconti,Lombardia,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 015154,Nerviano,Lombardia,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1
 015157,Novate Milanese,Lombardia,0,0,0,1,1,0,2,0,0,0,0,1,0,2,1,0,0,0,0,0,1,0
@@ -530,7 +530,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 015168,Parabiago,Lombardia,0,0,0,1,0,0,1,0,0,0,0,1,0,0,2,0,0,0,1,0,0,0
 015169,Paullo,Lombardia,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 015170,Pero,Lombardia,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
-015171,Peschiera Borromeo,Lombardia,0,0,0,0,0,0,4,0,0,0,0,0,0,0,3,0,0,0,0,0,0,2
+015171,Peschiera Borromeo,Lombardia,0,0,0,0,0,0,4,0,0,0,0,0,0,0,4,0,0,0,0,0,0,2
 015172,Pessano con Bornago,Lombardia,0,0,0,0,0,0,2,0,0,0,0,0,0,4,0,0,0,0,0,0,0,1
 015173,Pieve Emanuele,Lombardia,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 015175,Pioltello,Lombardia,0,0,0,0,1,0,4,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2
@@ -871,7 +871,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 021004,Appiano sulla strada del vino/Eppan an der Weinstraße,Trentino-Alto Adige/Südtirol,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 021008,Bolzano/Bozen,Trentino-Alto Adige/Südtirol,0,0,0,1,6,0,9,0,0,0,0,3,0,6,14,0,0,2,3,0,3,6
 021011,Bressanone/Brixen,Trentino-Alto Adige/Südtirol,0,0,0,1,1,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0,1,0
-021013,Brunico/Bruneck,Trentino-Alto Adige/Südtirol,0,0,0,0,1,0,2,0,0,0,0,0,0,0,1,0,0,0,2,0,1,0
+021013,Brunico/Bruneck,Trentino-Alto Adige/Südtirol,0,0,0,0,1,0,2,0,0,0,0,0,0,0,2,0,0,0,2,0,0,0
 021015,Caldaro sulla strada del vino/Kaltern an der Weinstraße,Trentino-Alto Adige/Südtirol,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 021017,Campo Tures/Sand in Taufers,Trentino-Alto Adige/Südtirol,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 021019,Castelrotto/Kastelruth,Trentino-Alto Adige/Südtirol,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
@@ -1176,7 +1176,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 027028,Pianiga,Veneto,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 027029,Portogruaro,Veneto,0,0,0,1,1,0,6,0,0,0,0,0,0,0,4,0,0,0,0,0,0,2
 027031,Quarto d'Altino,Veneto,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-027032,Salzano,Veneto,0,0,0,2,1,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+027032,Salzano,Veneto,0,0,0,2,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0
 027033,San Donà di Piave,Veneto,0,0,0,0,3,0,3,0,0,0,0,2,0,0,8,0,0,0,0,0,1,1
 027034,San Michele al Tagliamento,Veneto,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
 027035,Santa Maria di Sala,Veneto,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1
@@ -1185,7 +1185,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 027038,Spinea,Veneto,0,0,0,1,1,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1
 027039,Stra,Veneto,0,0,0,0,0,0,2,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0
 027040,Teglio Veneto,Veneto,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-027042,Venezia,Veneto,0,0,1,4,5,0,16,2,0,0,0,8,0,1,55,1,0,1,5,0,9,4
+027042,Venezia,Veneto,0,0,1,4,5,0,16,2,0,0,0,8,0,1,57,1,0,1,5,0,8,4
 027043,Vigonovo,Veneto,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 027044,Cavallino-Treporti,Veneto,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1
 028001,Abano Terme,Veneto,0,0,0,3,0,1,5,0,0,0,0,0,0,0,2,0,0,0,0,0,0,2
@@ -1416,7 +1416,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 036020,Marano sul Panaro,Emilia-Romagna,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 036021,Medolla,Emilia-Romagna,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 036022,Mirandola,Emilia-Romagna,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,0,0,0,0,0,1,3
-036023,Modena,Emilia-Romagna,0,0,0,4,7,0,14,3,0,0,0,4,0,2,30,1,0,0,9,0,11,8
+036023,Modena,Emilia-Romagna,0,0,0,4,7,0,14,3,0,0,0,4,0,2,32,1,0,0,9,0,9,8
 036026,Montese,Emilia-Romagna,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 036027,Nonantola,Emilia-Romagna,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 036028,Novi di Modena,Emilia-Romagna,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
@@ -1433,7 +1433,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 037001,Anzola dell'Emilia,Emilia-Romagna,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,1
 037002,Argelato,Emilia-Romagna,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 037005,Bentivoglio,Emilia-Romagna,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-037006,Bologna,Emilia-Romagna,0,0,0,7,11,3,33,2,0,0,0,14,0,6,82,1,0,1,21,0,27,13
+037006,Bologna,Emilia-Romagna,0,0,0,7,11,3,33,3,0,0,0,14,0,6,82,1,0,1,21,0,27,13
 037007,Borgo Tossignano,Emilia-Romagna,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 037008,Budrio,Emilia-Romagna,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1
 037009,Calderara di Reno,Emilia-Romagna,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
@@ -1505,7 +1505,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 039011,Fusignano,Emilia-Romagna,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
 039012,Lugo,Emilia-Romagna,0,0,0,2,2,0,1,0,0,0,1,1,0,0,3,0,0,0,1,0,0,1
 039013,Massa Lombarda,Emilia-Romagna,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-039014,Ravenna,Emilia-Romagna,0,0,0,7,4,3,13,0,0,0,0,2,0,2,22,0,0,1,3,0,3,2
+039014,Ravenna,Emilia-Romagna,0,0,0,7,4,3,13,0,0,0,0,2,0,2,23,0,0,1,3,0,2,2
 039015,Riolo Terme,Emilia-Romagna,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 039016,Russi,Emilia-Romagna,0,0,0,1,0,0,2,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 040001,Bagno di Romagna,Emilia-Romagna,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1552,8 +1552,8 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 041070,Terre Roveresche,Marche,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 041071,Sassocorvaro Auditore,Marche,0,0,0,1,0,0,2,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 042001,Agugliano,Marche,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-042002,Ancona,Marche,0,0,0,2,4,2,3,1,0,0,0,2,0,2,20,0,1,0,4,0,2,5
-042006,Camerano,Marche,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+042002,Ancona,Marche,0,0,0,2,4,2,3,1,0,0,0,2,0,2,21,0,1,0,4,0,1,5
+042006,Camerano,Marche,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 042007,Camerata Picena,Marche,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 042010,Castelfidardo,Marche,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,4,0,0,0
 042012,Castelplanio,Marche,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
@@ -1592,13 +1592,13 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 043029,Montefano,Marche,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 043030,Montelupone,Marche,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 043031,Monte San Giusto,Marche,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-043033,Morrovalle,Marche,0,0,0,4,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+043033,Morrovalle,Marche,0,0,0,4,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0
 043034,Muccia,Marche,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 043038,Pieve Torina,Marche,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 043041,Pollenza,Marche,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 043042,Porto Recanati,Marche,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,1,0
 043043,Potenza Picena,Marche,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0
-043044,Recanati,Marche,0,0,0,0,1,0,1,0,0,0,0,1,1,0,3,0,0,0,0,0,2,0
+043044,Recanati,Marche,0,0,0,0,1,0,1,0,0,0,0,1,1,0,2,0,0,0,0,0,3,0
 043046,San Ginesio,Marche,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 043047,San Severino Marche,Marche,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,1,0
 043048,Sant'Angelo in Pontano,Marche,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
@@ -1675,7 +1675,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 048012,Certaldo,Toscana,0,0,0,0,0,0,3,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
 048014,Empoli,Toscana,0,0,0,2,2,1,6,0,0,0,0,4,0,0,7,0,0,0,0,0,1,3
 048015,Fiesole,Toscana,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-048017,Firenze,Toscana,0,0,0,13,11,6,27,5,0,0,0,13,0,7,108,2,0,1,18,1,24,5
+048017,Firenze,Toscana,0,0,0,13,11,6,27,5,0,0,0,13,0,7,110,2,0,1,18,1,23,5
 048018,Firenzuola,Toscana,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 048019,Fucecchio,Toscana,0,0,0,0,1,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1
 048021,Greve in Chianti,Toscana,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
@@ -1726,7 +1726,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 050026,Pisa,Toscana,1,0,0,2,1,1,6,1,0,0,0,4,0,2,25,0,0,2,4,0,4,2
 050027,Pomarance,Toscana,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
 050028,Ponsacco,Toscana,0,0,0,1,1,0,3,0,0,0,0,0,0,0,1,0,0,0,0,0,2,1
-050029,Pontedera,Toscana,0,0,0,1,0,1,4,0,0,0,0,1,0,1,6,0,0,0,1,0,2,2
+050029,Pontedera,Toscana,0,0,0,1,0,1,4,0,0,0,0,1,0,1,7,0,0,0,1,0,1,2
 050031,San Giuliano Terme,Toscana,0,0,0,0,1,0,1,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0
 050032,San Miniato,Toscana,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 050033,Santa Croce sull'Arno,Toscana,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0
@@ -1772,7 +1772,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 052022,Poggibonsi,Toscana,0,0,0,3,0,0,4,0,0,0,0,0,0,1,1,0,0,0,0,0,2,0
 052030,San Quirico d'Orcia,Toscana,0,0,0,0,0,1,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
 052031,Sarteano,Toscana,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-052032,Siena,Toscana,0,0,0,1,0,0,3,2,0,0,0,0,0,2,18,0,0,1,1,0,2,1
+052032,Siena,Toscana,0,0,0,1,0,0,3,2,0,0,0,0,0,2,17,0,0,1,1,0,3,1
 052033,Sinalunga,Toscana,0,0,0,1,0,0,5,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
 052034,Sovicille,Toscana,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 052035,Torrita di Siena,Toscana,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
@@ -2473,7 +2473,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 072025,Locorotondo,Puglia,0,0,0,2,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0
 072027,Modugno,Puglia,0,0,0,3,0,2,1,0,0,0,0,1,0,0,5,0,0,0,0,0,2,1
 072028,Mola di Bari,Puglia,0,0,0,2,0,0,2,0,0,0,0,0,0,0,2,0,0,0,0,0,1,0
-072029,Molfetta,Puglia,0,0,0,10,0,2,8,0,0,0,0,1,0,0,5,0,0,0,1,0,1,3
+072029,Molfetta,Puglia,0,0,0,10,0,2,8,0,0,0,0,1,0,0,6,0,0,0,1,0,1,3
 072030,Monopoli,Puglia,0,0,0,3,0,0,0,0,0,0,0,2,0,0,4,0,0,0,1,0,0,2
 072031,Noci,Puglia,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0
 072032,Noicattaro,Puglia,0,0,0,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
@@ -2501,7 +2501,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 073011,Lizzano,Puglia,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 073012,Manduria,Puglia,0,0,0,3,0,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0
 073013,Martina Franca,Puglia,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0,0,1,0,4,3
-073014,Maruggio,Puglia,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+073014,Maruggio,Puglia,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 073015,Massafra,Puglia,0,0,0,5,0,0,2,0,0,0,0,1,0,0,2,0,0,0,0,0,1,0
 073016,Monteiasi,Puglia,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 073019,Mottola,Puglia,0,0,0,0,0,0,2,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1
@@ -2554,7 +2554,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 075029,Galatina,Puglia,0,0,0,1,1,0,1,0,0,0,0,1,0,1,7,0,0,0,0,0,0,2
 075030,Galatone,Puglia,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,1,1
 075031,Gallipoli,Puglia,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,1,0
-075035,Lecce,Puglia,0,0,0,3,1,1,10,1,0,0,0,3,0,2,22,0,0,0,7,0,5,3
+075035,Lecce,Puglia,0,0,0,3,1,1,10,1,0,0,0,3,0,2,23,0,0,0,7,0,4,3
 075036,Lequile,Puglia,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 075037,Leverano,Puglia,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0
 075038,Lizzanello,Puglia,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
@@ -2820,7 +2820,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 082049,Monreale,Sicilia,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 082050,Montelepre,Sicilia,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 082051,Montemaggiore Belsito,Sicilia,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-082053,Palermo,Sicilia,0,0,1,33,4,6,25,5,0,0,0,13,1,4,73,1,0,0,7,0,22,23
+082053,Palermo,Sicilia,0,0,1,33,4,6,25,5,0,0,0,13,1,4,74,1,0,0,7,0,22,23
 082054,Partinico,Sicilia,0,0,0,2,0,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0,1,0
 082057,Piana degli Albanesi,Sicilia,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 082059,Pollina,Sicilia,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -3244,7 +3244,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 110008,Spinazzola,Puglia,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 110009,Trani,Puglia,0,0,0,5,2,0,3,2,0,0,0,4,0,0,5,0,0,0,0,0,4,4
 110010,Trinitapoli,Puglia,0,0,0,2,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,2,0
-112001,Alghero,Sardegna,0,0,0,5,0,0,7,0,0,0,0,1,1,0,6,0,0,0,1,0,2,1
+112001,Alghero,Sardegna,0,0,0,5,0,0,7,0,0,0,0,1,1,0,7,0,0,0,1,0,2,1
 112016,Castelsardo,Sardegna,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 112020,Cossoine,Sardegna,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 112025,Illorai,Sardegna,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -3345,7 +3345,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 118009,Decimomannu,Sardegna,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 118010,Decimoputzu,Sardegna,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
 118011,Dolianova,Sardegna,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
-118014,Elmas,Sardegna,0,0,0,1,1,2,0,0,0,0,0,0,0,0,2,0,0,0,1,0,1,0
+118014,Elmas,Sardegna,0,0,0,1,1,2,0,0,0,0,0,0,0,0,3,0,0,0,1,0,1,0
 118019,Gergei,Sardegna,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 118023,Guasila,Sardegna,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 118024,Isili,Sardegna,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
@@ -3361,7 +3361,7 @@ pro_com,comune,regione,altro,articoli religiosi,biblioteca (non è una libreria)
 118044,San Sperate,Sardegna,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
 118045,San Vito,Sardegna,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 118047,Sarroch,Sardegna,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-118048,Selargius,Sardegna,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+118048,Selargius,Sardegna,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,1
 118050,Senorbì,Sardegna,0,0,0,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 118052,Serri,Sardegna,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 118053,Sestu,Sardegna,0,0,0,0,0,0,2,0,0,0,0,0,0,0,3,0,0,0,0,0,0,3
