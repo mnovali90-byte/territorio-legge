@@ -111,6 +111,11 @@ except Exception as e:  # primo giro o storico non disponibile
 vp = subprocess.run([sys.executable, "scripts/verifica_pagina.py"], capture_output=True, text=True)
 esito("OK" if vp.returncode == 0 else "ERRORE", "Numeri della pagina tutti dai dati", vp.stdout.strip().splitlines()[-1] if vp.stdout else vp.stderr[-300:])
 
+# 9. le regole danno ancora l'esito atteso sui casi di riferimento (docs/criteri.md)
+pr = subprocess.run([sys.executable, "scripts/prova_regole.py"], capture_output=True, text=True)
+esito("OK" if pr.returncode == 0 else "ERRORE", "Casi di riferimento delle regole",
+      " ".join(pr.stdout.strip().splitlines()) if pr.stdout else pr.stderr[-300:])
+
 # rapporto
 ora = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 json.dump({"data": ora, "esiti": esiti}, open("sito/verifica.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

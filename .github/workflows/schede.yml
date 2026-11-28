@@ -13,6 +13,9 @@ on:
       - "sito/citazioni.json"
       - "scripts/unifica_librerie.py"
       - "data/librerie/correzioni.csv"
+      - "scripts/regole.py"
+      - "scripts/prova_regole.py"
+      - "data/casi_riferimento.json"
   workflow_run:
     workflows: ["Scarica fonti ufficiali", "Librerie dalle mappe aperte"]
     types: [completed]

@@ -22,6 +22,8 @@ import zipfile
 from collections import defaultdict
 from datetime import datetime, timezone
 
+from regole import LIBRERIE, STATI_ESCLUSI, TIPI_APERTI, ENTI_PUBBLICI, VICINO_MIN, LONTANO_MIN
+
 G = "data/grezzi"
 OUT = "data/schede"
 os.makedirs(OUT, exist_ok=True)
@@ -74,12 +76,7 @@ estrazione_iccu = bib["metadati"].get("data-estrazione")
 # Biblioteca aperta a tutti: di pubblica lettura, ma anche di conservazione, «importante non specializzata»
 # e nazionale (es. la Biblioteca provinciale di Matera è registrata come «di conservazione»), purché
 # attiva e con accesso non riservato. Le specializzate, scolastiche e universitarie restano fuori.
-TIPI_APERTI = {"Pubblica", "Di conservazione", "Importante non specializzata", "Nazionale"}
-# Le non «pubbliche» contano solo se gestite da un ente pubblico territoriale o dallo Stato: così entra la
-# Provinciale di Matera, ma restano fuori biblioteche di diocesi, fondazioni private, ospedali e centri di ricerca.
-ENTI_PUBBLICI = {"Comune", "Provincia", "Città metropolitana", "Regione", "Ministero della Cultura",
-                 "Direzione generale Biblioteche e istituti culturali",
-                 "Consorzio e/o associazioni di regioni, province, comuni e comunità montane"}
+# Quali biblioteche contano: regola B1 in scripts/regole.py (TIPI_APERTI, ENTI_PUBBLICI).
 bib_per_comune = defaultdict(list)
 pubbliche_per_comune = defaultdict(int)
 luogo = {}
@@ -96,7 +93,7 @@ for b in bib["biblioteche"]:
             pubbliche_per_comune[pc(com["istat"])] += 1
 
 # ---------------------------------------------------------------- librerie (mappe aperte)
-GRUPPI_LIBRERIA = ["libreria", "libreria dell'usato", "libreria universitaria"]
+GRUPPI_LIBRERIA = list(LIBRERIE)  # scripts/regole.py
 lib_per_comune = {}
 regione_lib = {}
 for r in csv.DictReader(open("data/librerie/per_comune.csv", encoding="utf-8")):
@@ -106,7 +103,7 @@ for r in csv.DictReader(open("data/librerie/per_comune.csv", encoding="utf-8")):
         lib_per_comune[pc(r["pro_com"])] = n
 nomi_librerie = defaultdict(list)
 for r in csv.DictReader(open("data/librerie/punti_vendita.csv", encoding="utf-8")):
-    if r["gruppo"] in GRUPPI_LIBRERIA and r["stato"] not in ("permanently_closed", "doppione") and r["nome"]:
+    if r["gruppo"] in GRUPPI_LIBRERIA and r["stato"] not in STATI_ESCLUSI and r["nome"]:
         nomi_librerie[pc(r["pro_com"])].append(r["nome"])
 
 # I confini 2026 usano i codici delle nuove province sarde, il file degli abitanti ancora quelli vecchi:
@@ -209,8 +206,8 @@ with open(f"{OUT}/comuni.csv", "w", newline="", encoding="utf-8") as f:
 
 # ---------------------------------------------------------------- sintesi
 def classi(chiave):
-    fasce = [("nel proprio comune", lambda t: t == 0), ("1-15 minuti", lambda t: 0 < t <= 15),
-             ("16-30 minuti", lambda t: 15 < t <= 30), ("oltre 30 minuti", lambda t: t > 30)]
+    fasce = [("nel proprio comune", lambda t: t == 0), ("1-15 minuti", lambda t: 0 < t <= VICINO_MIN),
+             ("16-30 minuti", lambda t: VICINO_MIN < t <= LONTANO_MIN), ("oltre 30 minuti", lambda t: t > LONTANO_MIN)]
     out = []
     for nome, fn in fasce:
         sel = [r for r in righe if r[chiave] is not None and fn(r[chiave])]

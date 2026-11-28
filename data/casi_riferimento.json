@@ -1,0 +1,18 @@
+{
+  "nota": "Casi veri che hanno fatto nascere o confermato una regola. scripts/prova_regole.py li ricontrolla a ogni giro: se uno non torna, il giro si ferma. Ogni regola nuova porta con sé almeno un caso (docs/criteri.md).",
+  "nome": [
+    {"nome": "Libreria Homo Ludens", "categoria": "video_game_store", "su_osm": false, "atteso": "libreria", "regola": "N4", "data": "2026-11-28", "caso": "Alzano Lombardo: libreria vera classificata «videogiochi» da Overture (verifica sul posto di Marco)"},
+    {"nome": "Mondadori Bookstore", "categoria": "music_and_dvd_store", "su_osm": false, "atteso": "libreria", "regola": "N4", "data": "2026-11-28", "caso": "Mondadori finiti tra i negozi di musica (Terni, Roma, Sassari)"},
+    {"nome": "Edicola Libreria Stella", "categoria": "newspaper_and_magazines_store", "su_osm": false, "atteso": "negozio misto con libri", "regola": "N4", "data": "2026-11-28", "caso": "Santa Sofia: edicola che vende libri, secondo livello"},
+    {"nome": "Stregomics Comic Book Shop", "categoria": "comic_books_store", "su_osm": false, "atteso": "fumetteria", "regola": "N4", "data": "2026-11-28", "caso": "Benevento: «book shop» nel nome ma è una fumetteria"},
+    {"nome": "Cartolibreria Bano", "categoria": "comic_books_store", "su_osm": false, "atteso": "cartolibreria o cartoleria", "regola": "N4", "data": "2026-11-28", "caso": "Campodarsego: cartolibreria classificata fumetteria"},
+    {"nome": "Cartolibreria Nani", "categoria": "bookstore", "su_osm": false, "atteso": "cartolibreria o cartoleria", "regola": "N1", "data": "2026-11-08", "caso": "Alzano Lombardo: cartolibreria registrata come «bookstore»"},
+    {"nome": "Biblioteca comunale", "categoria": "bookstore", "su_osm": false, "atteso": "biblioteca (non è una libreria)", "regola": "N1", "data": "2026-11-08", "caso": "biblioteche registrate come «bookstore»"},
+    {"nome": "Mr.Book - Software gestionale per librerie", "categoria": "bookstore", "su_osm": false, "atteso": "altro", "regola": "N1", "data": "2026-11-28", "caso": "Roma: azienda di software contata come libreria (audit del 28/11)"},
+    {"nome": "Giuffrè Francis Lefebvre Agenzia", "categoria": "bookstore", "su_osm": false, "atteso": "editore, agenzia o distributore (non è una libreria)", "regola": "N2", "data": "2026-11-08", "caso": "agenzie di editori registrate come «bookstore»"},
+    {"nome": "Libreria Editrice Fiorentina", "categoria": "bookstore", "su_osm": false, "atteso": "libreria", "regola": "N2", "data": "2026-11-08", "caso": "una «Libreria Editrice» è un negozio vero: la regola sugli editori non vale se il nome dice «librer»"},
+    {"nome": "Amazon Hub Locker", "categoria": "bookstore", "su_osm": false, "atteso": "altro", "regola": "N2", "data": "2026-11-08", "caso": "punti di ritiro Amazon registrati come «bookstore»"},
+    {"nome": "Peter Pan", "categoria": "bookstore", "su_osm": false, "atteso": "possibile libreria (non verificabile dal nome)", "regola": "N5", "data": "2026-11-09", "caso": "Alanno: dal nome non si capisce se vende libri (prova sul campo del 9/11: un negozio di regali su tre)"},
+    {"nome": "Peter Pan", "categoria": "bookstore", "su_osm": true, "atteso": "libreria", "regola": "N5", "data": "2026-11-09", "caso": "lo stesso nome, ma segnato come libreria su OpenStreetMap da chi conosce il posto"}
+  ]
+}
