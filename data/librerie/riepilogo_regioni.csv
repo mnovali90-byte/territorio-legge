@@ -1,22 +1,21 @@
-regione,osm_shop_books,overture_categoria_book,overture_categoria_book_affidabili,overture_solo_nome_libreria
-Abruzzo,61,458,327,71
-Basilicata,19,157,115,32
-Calabria,48,531,345,83
-Campania,147,1577,1121,250
-Emilia-Romagna,263,1531,1063,92
-Friuli-Venezia Giulia,83,399,295,24
-Lazio,251,2087,1399,160
-Liguria,123,564,388,33
-Lombardia,423,3002,2060,213
-Marche,81,537,383,69
-Molise,8,80,55,17
-Piemonte,241,1568,1139,118
-Puglia,130,1208,886,173
-Sardegna,82,529,357,57
-Sicilia,163,1455,1050,183
-Toscana,243,1416,1028,115
-Trentino-Alto Adige/Südtirol,76,279,192,9
-Umbria,57,318,229,47
-Valle d'Aosta/Vallée d'Aoste,17,49,37,4
-Veneto,234,1520,1098,168
-,2,,,
+regione,overture_categoria_book,overture_categoria_book_affidabili,overture_solo_nome_libreria
+Abruzzo,458,327,71
+Basilicata,157,115,32
+Calabria,531,345,83
+Campania,1577,1121,250
+Emilia-Romagna,1531,1063,92
+Friuli-Venezia Giulia,399,295,24
+Lazio,2087,1399,160
+Liguria,564,388,33
+Lombardia,3002,2060,213
+Marche,537,383,69
+Molise,80,55,17
+Piemonte,1568,1139,118
+Puglia,1208,886,173
+Sardegna,529,357,57
+Sicilia,1455,1050,183
+Toscana,1416,1028,115
+Trentino-Alto Adige/Südtirol,279,192,9
+Umbria,318,229,47
+Valle d'Aosta/Vallée d'Aoste,49,37,4
+Veneto,1520,1098,168
